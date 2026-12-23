@@ -1,6 +1,6 @@
 ---
 title: Suse
-txmn_id: 421
+txmn_id: 436
 species: Wood Wolfcat
 types:
 - Wood

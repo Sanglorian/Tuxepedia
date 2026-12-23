@@ -1,5 +1,6 @@
 ---
 title: Siren
+txmn_id: 284
 blurb: They attempt to lure the target to their doom, even at cost to themself.
 completed:
 - Complete

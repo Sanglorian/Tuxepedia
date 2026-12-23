@@ -1,5 +1,6 @@
 ---
 title: Heavy Metal
+txmn_id: 285
 blurb: They unleash harsh music and jarring notes, waking up sleeping listeners but also jolting them out of positive effects.
 completed:
 - Complete
