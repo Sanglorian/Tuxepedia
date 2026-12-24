@@ -1,0 +1,19 @@
+file: /files/Heroine front (game).png
+illustrates:
+  trainers:
+  - heroine
+kinds:
+- Front Sprite
+sizes:
+- 64px
+game_files:
+- gfx/sprites/player/heroine.png#front
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/heroine.png`.
+
+
+  Added by Jaskrendix. Artist not recorded.'
+mime: image/png
+bytes: 1709
+width: 64
+height: 64

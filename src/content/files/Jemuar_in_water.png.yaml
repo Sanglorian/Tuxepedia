@@ -1,0 +1,19 @@
+file: /files/Jemuar in water.png
+illustrates:
+  monsters:
+  - jemuar
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+game_files:
+- sprites_obj/water_jemuar.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/sprites_obj/water_jemuar.png`.
+
+
+  Added by Jaskrendix, 2026. Artist not recorded.'
+mime: image/png
+bytes: 725
+width: 16
+height: 16

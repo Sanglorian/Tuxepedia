@@ -1,0 +1,16 @@
+file: /files/Shade tiles.gif
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/shade.gif
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/shade.gif`.
+
+
+  Added by Sanglorian, 2017. Blank image.'
+mime: image/gif
+bytes: 80
+width: 32
+height: 16

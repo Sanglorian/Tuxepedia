@@ -1,0 +1,14 @@
+file: /files/Buildings tiles.png
+kinds:
+- Tilesheet
+game_files:
+- gfx/tilesets/buildings.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/buildings.png`.
+
+
+  Added by tamashihoshi, 2016. Artist not recorded.'
+mime: image/png
+bytes: 8406
+width: 575
+height: 381

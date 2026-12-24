@@ -1,0 +1,24 @@
+file: /files/Light base body.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/light.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/sprites/light.png`.
+
+
+  Added by Jaskrendix, 2026. Artist not recorded.'
+mime: image/png
+bytes: 1480
+width: 48
+height: 128

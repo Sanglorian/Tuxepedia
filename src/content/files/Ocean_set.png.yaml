@@ -1,0 +1,16 @@
+file: /files/Ocean set.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/oceanset_outside.tiles.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/oceanset_outside.tiles.png`.
+
+
+  Added by Jaskrendix, 2026. Artist not recorded.'
+mime: image/png
+bytes: 148943
+width: 256
+height: 1800

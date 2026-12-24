@@ -1,0 +1,16 @@
+file: /files/Prototyping outdoor.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/prototyping_outdoor.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/prototyping_outdoor.png`.
+
+
+  Added by rubberduck, 2022. Artist not recorded.'
+mime: image/png
+bytes: 40580
+width: 512
+height: 1024

@@ -1,0 +1,14 @@
+file: /files/Game icon (128px).png
+kinds:
+- Interface Art
+game_files:
+- gfx/icon_128.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/icon_128.png`.
+
+
+  Similar to [Game icon (32px).png](/files/Game%20icon%20(32px).png). Added by Martin Marmsoler, 2022. Artist not recorded.'
+mime: image/png
+bytes: 8219
+width: 128
+height: 128

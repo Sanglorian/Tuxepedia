@@ -1,0 +1,16 @@
+file: /files/Items tiles.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/items.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/items.png`.
+
+
+  Added by Nathan Hare, 2015. Artist not recorded.'
+mime: image/png
+bytes: 348
+width: 48
+height: 32

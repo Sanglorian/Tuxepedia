@@ -1,0 +1,14 @@
+file: /files/Tuxemon colour palette.png
+kinds:
+- Tilesheet
+game_files:
+- gfx/tuxemon_wip_colorpalette.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tuxemon_wip_colorpalette.png`.
+
+
+  Added by rubberduck, 2022. Artist not recorded.'
+mime: image/png
+bytes: 22143
+width: 512
+height: 512

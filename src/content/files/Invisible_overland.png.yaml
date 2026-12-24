@@ -1,0 +1,24 @@
+file: /files/Invisible overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/invisible.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/sprites/invisible.png`.
+
+
+  Added by Jaskrendix, 2026. Blank image.'
+mime: image/png
+bytes: 104
+width: 48
+height: 128

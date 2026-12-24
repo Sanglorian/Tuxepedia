@@ -1,0 +1,16 @@
+file: /files/Shade tiles.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/shade.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/shade.png`.
+
+
+  Plain black. Added by Sanglorian, 2017. Artist not recorded.'
+mime: image/png
+bytes: 120
+width: 32
+height: 16

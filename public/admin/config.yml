@@ -2034,6 +2034,7 @@ collections:
       - XYG-1.1
       - GPL
       - Fair-use
+      - Unknown
     - name: license_stated
       label: Licence stated
       hint: Tick if the source or the description states this licence. Leave unticked if it's only the wiki-wide license (CC BY-SA 3.0).

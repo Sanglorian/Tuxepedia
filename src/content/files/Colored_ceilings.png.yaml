@@ -1,0 +1,16 @@
+file: /files/Colored ceilings.png
+kinds:
+- Tilesheet
+sizes:
+- 16px
+game_files:
+- gfx/tilesets/Colored_ceilings_16x16.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/tilesets/Colored_ceilings_16x16.png`.
+
+
+  Added by Leif Theden, 2020. Artist not recorded.'
+mime: image/png
+bytes: 1224
+width: 336
+height: 256

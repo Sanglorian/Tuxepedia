@@ -1,0 +1,19 @@
+file: /files/Party animation 5.png
+kinds:
+- Other Sprite
+sizes:
+- 16px
+animation:
+  columns: 10
+  rows: 1
+game_files:
+- animations/tileset/party5.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/animations/tileset/party5.png`.
+
+
+  Added by Jaskrendix, 2026. Artist not recorded.'
+mime: image/png
+bytes: 141
+width: 160
+height: 16

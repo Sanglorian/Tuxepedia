@@ -1,0 +1,14 @@
+file: /files/Experience bar.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/monster/exp_bar.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/ui/monster/exp_bar.png`.
+
+
+  Added by Mircea Kitsune, 2020. Artist not recorded.'
+mime: image/png
+bytes: 7608
+width: 30
+height: 12

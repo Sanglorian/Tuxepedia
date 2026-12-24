@@ -1,0 +1,14 @@
+file: /files/Transparent island sheet.png
+kinds:
+- Island Sheet
+game_files:
+- gfx/ui/island_sheet/transparent_island_sheet.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/ui/island_sheet/transparent_island_sheet.png`.
+
+
+  Added by Jaskrendix, 2026. Blank image.'
+mime: image/png
+bytes: 121
+width: 192
+height: 57

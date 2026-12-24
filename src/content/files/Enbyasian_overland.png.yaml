@@ -1,0 +1,24 @@
+file: /files/Enbyasian overland.png
+kinds:
+- Overland Sprite
+sizes:
+- 16px
+animation:
+  columns: 3
+  rows: 4
+  sequence:
+  - 0
+  - 1
+  - 2
+  - 1
+game_files:
+- sprites/enbyasian.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/sprites/enbyasian.png`.
+
+
+  Added by HippasusTwo, 2024. Artist not recorded.'
+mime: image/png
+bytes: 2171
+width: 48
+height: 128

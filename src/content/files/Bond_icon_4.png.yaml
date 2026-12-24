@@ -1,0 +1,18 @@
+file: /files/Bond icon 4.png
+kinds:
+- Interface Art
+game_files:
+- gfx/ui/icons/bond/bond4.png
+credits:
+- ZaninDevelopers
+- Sanglorian
+license: CC0-1.0
+license_stated: true
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/bond/bond4.png`.
+
+
+  Adapted by Sanglorian from [Simple pixel hearts](https://opengameart.org/content/simple-pixel-hearts) by ZaninDevelopers (CC0).'
+mime: image/png
+bytes: 3155
+width: 9
+height: 8

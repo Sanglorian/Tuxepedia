@@ -1,0 +1,21 @@
+file: /files/Grass animation red.png
+kinds:
+- Other Sprite
+animation:
+  columns: 2
+  rows: 1
+game_files:
+- animations/tileset/grass_red.png
+based_on:
+- /files/Grass animation.png
+credits:
+- William Edwards
+license: CC-BY-SA-3.0
+description: 'From the game: `mods/tuxemon/animations/tileset/grass_red.png`.
+
+
+  Recoloured from [Grass animation.png](/files/Grass%20animation.png). Added by Jaskrendix, 2026. Adapter not recorded.'
+mime: image/png
+bytes: 238
+width: 32
+height: 16

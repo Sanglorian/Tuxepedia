@@ -1,0 +1,19 @@
+file: /files/Heroine black (game).png
+illustrates:
+  trainers:
+  - heroine
+kinds:
+- Front Sprite
+sizes:
+- 64px
+game_files:
+- gfx/sprites/player/heroine_black.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/sprites/player/heroine_black.png`.
+
+
+  Same outline as [Heroine Brown front.png](/files/Heroine%20Brown%20front.png). Added by Jaskrendix, 2024. Artist not recorded.'
+mime: image/png
+bytes: 1612
+width: 128
+height: 64

@@ -8,6 +8,7 @@ import { UNUSED_KINDS, unsorted } from '../../lib/unused';
 
 const files = await getCollection('files');
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
+const uncreditedCount = files.filter((f) => !f.data.credits.length).length;
 const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 'Kind / size'], ['credits', 'Credits'], ['licence', 'Licence']];
 ---
 <Base title="Files" search={false}>
@@ -18,6 +19,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
     {' '}<small class="muted">· Unused ones of these kinds have lists of their own:{' '}
       {UNUSED_KINDS.map((k, i) => <>{i > 0 && ', '}<a href={url(`/unused/${k.slug}/`)}>{k.title.replace(/^Unused /, '')}</a></>)}.
       Tilesheets are on <a href={url('/pages/tilesheets/')}>their own page</a>.</small></p>
+  <p><label><input id="uncredited" type="checkbox" /> Only files with no credit ({uncreditedCount})</label></p>
   <p id="shown" class="muted" role="status">Loading…</p>
   <noscript><p>This list needs JavaScript. <a href={url('/category/')}>Browse files by category</a> instead.</p></noscript>
   <table id="files" class="cards" data-src={url('/data/files.json')} data-base={url('/')}>
@@ -34,12 +36,13 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
   };
   const BATCH = 100;
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-  const input = $<HTMLInputElement>('fq'), only = $<HTMLInputElement>('unsorted'), more = $<HTMLButtonElement>('more');
+  const input = $<HTMLInputElement>('fq'), only = $<HTMLInputElement>('unsorted'), uncredited = $<HTMLInputElement>('uncredited'), more = $<HTMLButtonElement>('more');
   const table = $<HTMLTableElement>('files'), shown = $('shown'), body = table.tBodies[0];
   const base = table.dataset.base!;
   const params = new URLSearchParams(location.search);
   const subject = params.get('illustrates');
   only.checked = params.has('unsorted');
+  uncredited.checked = params.has('uncredited');
   if (params.get('q')) input.value = params.get('q')!;
 
   const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...kids: (Node | string)[]) => {
@@ -58,7 +61,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
     const cells: (Node | string)[][] = [
       preview,
       [el('a', { href: page }, f.name), el('br'), el('small', { className: 'muted' }, [f.mime, f.kb && `${f.kb} KB`, f.size].filter(Boolean).join(' '))],
-      pages, ...[f.kind, f.credits, f.licence].map((t) => (t ? [el('small', {}, t)] : [])),
+      pages, ...[f.kind, f.credits || el('strong', {}, 'Uncredited'), f.licence].map((t) => (t ? [el('small', {}, t)] : [])),
     ];
     // Labels and classes for the phone card layout (see Base.astro).
     return el('tr', {}, ...cells.map((c, i) => {
@@ -81,7 +84,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
   };
   const apply = () => {
     const q = input.value.toLowerCase().trim();
-    found = all.filter((f) => f.q.includes(q) && (!subject || f.pages.some(([id]) => id === subject)) && (!only.checked || f.unsorted));
+    found = all.filter((f) => f.q.includes(q) && (!subject || f.pages.some(([id]) => id === subject)) && (!only.checked || f.unsorted) && (!uncredited.checked || !f.credits));
     if (sort) {
       const { key, dir } = sort;
       // Empty cells go last either way, as in the site's other tables.
@@ -108,6 +111,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
   }));
   input.addEventListener('input', apply);
   only.addEventListener('change', apply);
+  uncredited.addEventListener('change', apply);
   try {
     const res = await fetch(table.dataset.src!);
     if (!res.ok) throw new Error(String(res.status));

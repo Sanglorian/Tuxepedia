@@ -1,0 +1,16 @@
+file: /files/Status icon faint.png
+kinds:
+- Interface Art
+sizes:
+- 9px
+game_files:
+- gfx/ui/icons/status/icon_faint.png
+license: Unknown
+description: 'From the game: `mods/tuxemon/gfx/ui/icons/status/icon_faint.png`.
+
+
+  Added by Jaskrendix, 2025. Blank image.'
+mime: image/png
+bytes: 128
+width: 9
+height: 9
