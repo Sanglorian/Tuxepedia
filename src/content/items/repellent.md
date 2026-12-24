@@ -19,7 +19,7 @@ behaviors:
   requires_monster_menu: false
 sources:
 - Sanglorian
-- JaskRendix
+- Jaskrendix
 source_explanation: Effect programmed by JaskRendix.
 contributors:
 - Sanglorian

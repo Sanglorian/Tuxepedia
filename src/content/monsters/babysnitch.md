@@ -43,10 +43,10 @@ terrains:
   - Mountains
 tags:
 - Universal
-  - Bite
-  - Claws
-  - Fury
-  - Ground
+- Bite
+- Claws
+- Fury
+- Ground
 fusion_first: Baby
 fusion_second: snitch
 evolutions:

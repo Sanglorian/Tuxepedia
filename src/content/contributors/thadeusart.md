@@ -1,6 +1,6 @@
 ---
 title: Thadeusart
-main_website: fiverr DOT com/thadeusart
+main_website: https://www.fiverr.com/thadeusart
 contributor_types:
 - Commissioned to create
 contributors:

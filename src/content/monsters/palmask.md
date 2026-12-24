@@ -33,7 +33,7 @@ fusion_second: ask
 sources:
 - Leo
 - Sanglorian
-- JaskRendix
+- Jaskrendix
 source_explanation: Design by Leo. Named by Sanglorian. Sprites by JaskRendix.
 name_origin: '*palm* + *mask*, also evoking *pall*'
 techniques:

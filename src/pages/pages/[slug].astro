@@ -1,6 +1,6 @@
 ---
 // Other wiki articles, and redirect pages for old names.
-import { markdown, linkResolver } from '../../lib/render';
+import { markdown, linkResolver, excerpt } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { url, categoryUrl, categoryIndex, slugify, pageIndex, articleHref, articleUrl } from '../../lib/wiki';
@@ -66,7 +66,7 @@ const templates = d?.old_templates.filter((t) => !t.startsWith('#')) ?? [];
 const ownFiles = p && !(d?.category && slugify(d.category) === p.id) ? cats.get(p.id)?.files.length ?? 0 : 0;
 ---
 {redirect ? <RedirectPage {...redirect} /> : d && p && (
-<Base title={d.title} crumbs={crumbsFor(d.section, d.subsection)}>
+<Base title={d.title} description={excerpt(html)} crumbs={crumbsFor(d.section, d.subsection)}>
   <h1>{d.title}{isProposed(d.categories) && <> <span class="badge-proposed" title="An idea for the game that hasn't been adopted yet">Proposed</span></>}</h1>
   {d.old_templates.length > 0 && (
     <aside class="note">

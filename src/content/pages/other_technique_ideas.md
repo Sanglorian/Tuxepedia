@@ -93,7 +93,7 @@ Main Moves:
 
 Agnite/Agnidon/Agnigon
 
-Powerful, but has alot of moves that damage itself.
+Powerful, but has a lot of moves that damage itself.
 
 Main Moves:
 

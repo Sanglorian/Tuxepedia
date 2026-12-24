@@ -56,7 +56,7 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
   <p>There are {done.length} completed {d.title}-element monsters.</p>
   {done.length > 0 && (
     <table class="cards">
-      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
+      <thead><tr><th>Name</th><th>Main image</th><th>Front sprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{done.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
           <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
@@ -71,7 +71,7 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
   <p>There are {todo.length} incomplete {d.title}-element monsters.</p>
   {todo.length > 0 && (
     <table class="cards">
-      <thead><tr><th></th><th>MainImage</th><th>FrontSprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
+      <thead><tr><th>Name</th><th>Main image</th><th>Front sprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{todo.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
           <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>

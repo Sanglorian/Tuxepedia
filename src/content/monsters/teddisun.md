@@ -40,7 +40,6 @@ gender_weights:
 sources:
 - LeogamesFun
 source_explanation: Leokids made this with help from Ultidonki.
-first_url: N/A
 name_origin: Teddy and Sun
 design_origin: Teddy Bears
 spyder_campaign: N/A

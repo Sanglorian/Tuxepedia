@@ -1,5 +1,5 @@
 // Exported page text (Markdown with wiki links, category tags and <x-ask>) to HTML.
-import { marked } from 'marked';
+import { Marked, Renderer } from 'marked';
 import { getCollection } from 'astro:content';
 import { resolveFilesInHtml } from './files.mjs';
 import {
@@ -128,7 +128,30 @@ export function resolveOldWikiUrls(html: string, resolve: (t: string) => Resolve
   });
 }
 
+// Tags that page text may use. Anything else in angle brackets is a placeholder someone typed
+// ("char_at <character>"), which a browser would take for a tag and hide: shown as text instead.
+const HTML_TAGS = new Set(('a abbr audio b big blockquote br caption center cite code col colgroup dd del details dfn div dl dt em '
+  + 'figcaption figure font h1 h2 h3 h4 h5 h6 hr i iframe img ins kbd li mark ol p picture pre q s samp small source span strike strong '
+  + 'sub summary sup table tbody td tfoot th thead tr track tt u ul var video wbr').split(' '));
+const escapePlaceholders = (html: string) => html.replace(/<\/?([a-z][\w-]*)[^>]*>/gi, (tag, name: string) =>
+  (HTML_TAGS.has(name.toLowerCase()) || name.startsWith('x-') ? tag : esc(tag)));
+const parser = new Marked({ renderer: {
+  html: ({ text }) => escapePlaceholders(text),
+  // A table wider than the page scrolls on its own.
+  table(token) { return `<div class="table-scroll">${Renderer.prototype.table.call(this, token)}</div>`; },
+} });
+
 const THUMBNAIL_OVER = 1000, THUMBNAIL_WIDTH = 300;
+
+/** The start of some page text, as plain text, for link previews and search engines. */
+export function excerpt(html: string, max = 160) {
+  for (const [, inner] of html.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
+    const text = decodeEntities(inner.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+    if (text.length < 25) continue;
+    return text.length <= max ? text : text.slice(0, max).replace(/\s+\S*$/, '') + '…';
+  }
+  return undefined;
+}
 
 /** A Markdown renderer for page text: files, wiki links, category tags and queries. */
 export async function markdown() {
@@ -149,12 +172,28 @@ export async function markdown() {
     html = html.replace(/<x-ask\b([^>]*)>(?:<\/x-ask>)?/g, (_, attrs: string) => runAsk(ctx, attrs));
     return resolveWikiLinks(resolveOldWikiUrls(html, resolve), resolve);
   };
-  // Headings get MediaWiki-style ids (Tags#Sound), unless they have one.
-  const anchors = (html: string) => html.replace(/<h([2-4])>(.*?)<\/h\1>/g, (all, n: string, inner: string) => {
-    const text = decodeEntities(inner.replace(/<[^>]+>/g, '')).trim();
-    return text ? `<h${n} id="${esc(text.replace(/ /g, '_'))}">${inner}</h${n}>` : all;
-  });
-  const md = (s?: string | null) => (s ? finish(anchors(marked.parse(s) as string)) : '');
-  md.inline = (s?: string | null) => (s ? finish(marked.parseInline(s) as string) : '');
+  // Headings get MediaWiki-style ids (Tags#Sound), unless they have one. Repeated headings are
+  // numbered, as on the wiki (Characters, Characters_2). The page's title is its only h1, so text
+  // that uses "# Heading" has all its headings moved down a level.
+  const anchors = (html: string) => {
+    const down = /<h1[ >]/.test(html) ? 1 : 0;
+    const seen = new Map<string, number>();
+    return html.replace(/<h([1-6])>(.*?)<\/h\1>/g, (_, n: string, inner: string) => {
+      const level = Math.min(6, Number(n) + down);
+      let id = decodeEntities(inner.replace(/<[^>]+>/g, '')).trim().replace(/ /g, '_');
+      if (!id) return `<h${level}>${inner}</h${level}>`;
+      const count = (seen.get(id) ?? 0) + 1;
+      seen.set(id, count);
+      if (count > 1) id += `_${count}`;
+      return `<h${level} id="${esc(id)}">${inner}</h${level}>`;
+    });
+  };
+  // Pictures the export captioned with nothing but their own file name: no caption. Pictures with
+  // no alt text get an empty one, so screen readers don't read out the file's address.
+  const pictures = (html: string) => html
+    .replace(/<figcaption[^>]*>\s*[^<>]+\.(?:png|gif|jpe?g|webp)\s*<\/figcaption>/gi, '')
+    .replace(/<img\b(?![^>]*\salt=)/g, '<img alt=""');
+  const md = (s?: string | null) => (s ? finish(pictures(anchors(parser.parse(s) as string))) : '');
+  md.inline = (s?: string | null) => (s ? finish(pictures(parser.parseInline(s) as string)) : '');
   return md;
 }

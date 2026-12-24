@@ -40,8 +40,8 @@ terrains:
   - Coastal
 tags:
 - Universal
-  - Sharp
-  - Toxic
+- Sharp
+- Toxic
 fusion_first: Poin
 fusion_second: chin
 evolutions:

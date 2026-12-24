@@ -359,7 +359,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   </table></div></>}
 
   {(d.first_url || d.sources.length > 0 || nonEmpty(d.source_explanation)) && <h2>Contributors</h2>}
-  {d.first_url && <p><strong>First Appeared:</strong> <a href={d.first_url}>{d.first_url}</a></p>}
+  {d.first_url && <p><strong>First Appeared:</strong> {/^https?:/.test(d.first_url) ? <a href={d.first_url}>{d.first_url}</a> : d.first_url}</p>}
   {d.sources.length > 0 && <p><Credits names={d.sources} /></p>}
   <Fragment set:html={md(d.source_explanation)} />
 

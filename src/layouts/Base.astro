@@ -82,6 +82,9 @@ const menus = await sectionMenus();
     header.site #search { margin-left:auto; min-width:12rem; flex:0 1 16rem;
       --pagefind-ui-scale:.8; --pagefind-ui-primary:var(--accent); --pagefind-ui-text:var(--fg); --pagefind-ui-background:var(--card);
       --pagefind-ui-border:var(--line); --pagefind-ui-tag:var(--bg); --pagefind-ui-border-radius:8px; }
+    header.site #search .pagefind-ui__search-input::placeholder { color:var(--muted); opacity:1; }
+    .skip { position:absolute; left:-999rem; }
+    .skip:focus { left:.5rem; top:.5rem; z-index:20; padding:.5rem .8rem; background:var(--card); border:2px solid var(--accent); border-radius:6px; }
     /* Phones: logo and search on one row, the menus wrapped below them. */
     @media (max-width: 700px) {
       header.site { gap:.5rem .9rem; }
@@ -92,12 +95,14 @@ const menus = await sectionMenus();
     }
     main { max-width:72rem; margin:0 auto; padding:1.5rem 1.25rem 4rem; overflow-wrap:break-word; }
     /* A table too wide for the screen scrolls on its own, not the whole page. */
-    .table-scroll { overflow-x:auto; }
+    .table-scroll, .scroll, main pre { overflow-x:auto; }
+    @media (max-width: 640px) { main table:not(.cards, .statsbox table) { display:block; max-width:100%; overflow-x:auto; } }
     footer.site { border-top:1px solid var(--line); background:var(--card); color:var(--muted); font-size:.85rem; padding:1.25rem; text-align:center; }
     footer.site nav { display:flex; justify-content:center; flex-wrap:wrap; gap:1.25rem; margin-bottom:.5rem; }
     table { border-collapse:collapse; width:100%; }
     th, td { text-align:left; padding:.4rem .6rem; border-bottom:1px solid var(--line); vertical-align:middle; }
     th { font-size:.85rem; font-weight:600; color:var(--muted); }
+    main figure img { max-width:100%; height:auto; }
     img.px { image-rendering: pixelated; }
     /* Pixel art (256px or smaller) is shown at its native size: the script below
        adds .native once an image has loaded and its real size is known, then sets
@@ -171,6 +176,7 @@ const menus = await sectionMenus();
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <a class="logo" href={url('/')}><img src={url('/favicon.png')} alt="" width="48" height="48" />Tuxepedia</a>
     <nav>
@@ -192,7 +198,7 @@ const menus = await sectionMenus();
         {crumbs.map((c) => <li>{c.href ? <a href={c.href}>{c.title}</a> : c.title}</li>)}
       </ol></nav>
     );
-    return search ? <main data-pagefind-body>{trail}<slot /></main> : <main>{trail}<slot /></main>;
+    return search ? <main id="main" data-pagefind-body>{trail}<slot /></main> : <main id="main">{trail}<slot /></main>;
   })()}
   <footer class="site">
     <nav>
@@ -205,11 +211,15 @@ const menus = await sectionMenus();
     Contributors are listed on each page.
   </footer>
   <script is:inline>
-    // Only one menu open at a time; a click elsewhere closes it.
+    // Only one menu open at a time; a click elsewhere or Escape closes it.
     (() => {
       const menus = [...document.querySelectorAll('header.site details.more')];
       menus.forEach((d) => d.addEventListener('toggle', () => { if (d.open) menus.forEach((o) => o !== d && (o.open = false)); }));
       document.addEventListener('click', (e) => menus.forEach((d) => { if (!d.contains(e.target)) d.open = false; }));
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        for (const d of menus) if (d.open) { d.open = false; if (d.contains(document.activeElement)) d.querySelector('summary').focus(); }
+      });
     })();
   </script>
   <script is:inline>

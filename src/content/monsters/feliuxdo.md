@@ -19,6 +19,6 @@ contributors:
 wiki_title: Feliuxdo
 ---
 
-They are very proud of their appearence, and will spend at least 3 hours grooming their fur at a time.
+They are very proud of their appearance, and will spend at least 3 hours grooming their fur at a time.
 
 They don't use their electric powers often - which is why so many trainers mistake them as being an Earth type.

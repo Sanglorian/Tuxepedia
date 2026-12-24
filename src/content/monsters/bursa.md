@@ -41,9 +41,9 @@ terrains:
   - Woodland
 tags:
 - Universal
-  - Mental
-  - Flame
-  - Food
+- Mental
+- Flame
+- Food
 fusion_first: Bur
 fusion_second: ursa
 evolutions:

@@ -84,7 +84,7 @@ Front Sprite: 64 x 64
 
 ## Items
 
-**For more information, please check out the \[Creating Items\](creating-items) guide.**
+**For more information, please check out the <a href="Creating_Items" class="wikilink" title="Creating Items">Creating Items</a> guide.**
 
 Item Sprite: 24 x 24
 

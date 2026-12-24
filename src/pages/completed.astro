@@ -13,18 +13,18 @@ const ms = (await allMonsters()).filter(isComplete).sort((a, b) => a.data.title.
 
   <h2>Main stats</h2>
   <div class="scroll"><table class="cards">
-    <thead><tr><th></th><th>FrontSprite</th><th>Tags</th><th>Species</th><th>Body Shape</th><th>Blurb</th><th>MainCall</th></tr></thead>
+    <thead><tr><th>Name</th><th>Front sprite</th><th>Tags</th><th>Species</th><th>Body Shape</th><th>Blurb</th><th>Call</th></tr></thead>
     <tbody>{ms.map((m) => { const f = sprite(m, 'front-sprite-64px'); const c = call(m); return (
       <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
         <td>{f && <img class="px cell" src={f} alt="" loading="lazy" />}</td>
-        <td class="small">{[...m.data.tags, 'Universal'].join(', ')}</td><td>{m.data.species}</td>
+        <td class="small">{[...new Set([...m.data.tags, 'Universal'])].join(', ')}</td><td>{m.data.species}</td>
         <td>{m.data.body_shape.join(', ')}</td><td class="small">{m.data.blurb}</td>
         <td>{c && <audio controls preload="none" src={c}></audio>}</td></tr>); })}</tbody>
   </table></div>
 
   <h2>Other stats</h2>
   <div class="scroll"><table class="cards">
-    <thead><tr><th></th><th>ID</th><th>Species</th><th>Body Shape</th><th>Terrain</th><th>Blurb</th><th>Height</th><th>Weight</th><th>Catch Rate</th><th>Catch Resistance</th></tr></thead>
+    <thead><tr><th>Name</th><th>ID</th><th>Species</th><th>Body Shape</th><th>Terrain</th><th>Blurb</th><th>Height</th><th>Weight</th><th>Catch Rate</th><th>Catch Resistance</th></tr></thead>
     <tbody>{ms.map((m) => (
       <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td><td>{m.data.txmn_id}</td><td>{m.data.species}</td>
         <td>{m.data.body_shape.join(', ')}</td><td class="small">{m.data.terrains.join(', ')}</td><td class="small">{m.data.blurb}</td>

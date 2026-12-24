@@ -11,4 +11,4 @@ Two trainers (two players or one player and an NPC) can trade one monster for an
 
 A traded monster brings across any <a href=":Category:Item" class="wikilink" title=":Category:Item">:Category:Item</a> it is holding.
 
-Instructions for adding a trade are on the <a href="Event_Reference#Trading" class="wikilink" title="Event Reference">Event Reference</a> page.
+Instructions for adding a trade are on the <a href="Event_Reference_Action#TradingAction" class="wikilink" title="Event Reference">Event Reference</a> page.

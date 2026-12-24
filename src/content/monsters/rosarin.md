@@ -41,9 +41,9 @@ terrains:
   - Woodland
 tags:
 - Universal
-  - Love
-  - Plant
-  - Toxic
+- Love
+- Plant
+- Toxic
 fusion_first: Rosa
 fusion_second: rin
 evolutions:

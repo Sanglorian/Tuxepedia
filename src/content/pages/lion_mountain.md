@@ -131,7 +131,7 @@ Event Snarlon Encounter (Lion Mountain - High):
 <a href="Miner" class="wikilink" title="Miner">Miner</a> Chhurim
 
 - I'm going to make the summit, I can actually make the summit.
-- <a href="Fribbit" class="wikilink" title="Fribbit">Fribbit</a> level 50, Propellercat\]\] level 50, Agnigon\]\] level 50
+- <a href="Fribbit" class="wikilink" title="Fribbit">Fribbit</a> level 50, <a href="Propellercat" class="wikilink" title="Propellercat">Propellercat</a> level 50, <a href="Agnigon" class="wikilink" title="Agnigon">Agnigon</a> level 50
 - Will there be anyone there?
 
 <a href="Miner" class="wikilink" title="Miner">Miner</a> Tom

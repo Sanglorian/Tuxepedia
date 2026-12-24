@@ -59,7 +59,7 @@ Here's an example of what you might get back as a condition you define in [Tiled
 `   'x': 1,`  
 `   'y': 3}`
 
-After creating your condition, you can now open up \[Tiled\](http://www.mapeditor.org) and create a new event with your condition!
+After creating your condition, you can now open up [Tiled](http://www.mapeditor.org) and create a new event with your condition!
 
 <http://i.imgur.com/9PVkLyZ.png>
 

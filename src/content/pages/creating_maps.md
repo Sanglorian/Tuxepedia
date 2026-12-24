@@ -69,7 +69,7 @@ So now we've created a pretty sweet looking room, but when you walk around, you 
 
 ### Setting Collision Areas
 
-If you don't want the player walking through walls, you'll need to set up some collision areas on the map to define where the player can or can't go. We can create these areas with the same \[Tiled\](http://www.mapeditor.org) map editor we used to create the map itself. So let's start adding some collision areas!
+If you don't want the player walking through walls, you'll need to set up some collision areas on the map to define where the player can or can't go. We can create these areas with the same [Tiled](http://www.mapeditor.org) map editor we used to create the map itself. So let's start adding some collision areas!
 
 1\. First, ensure that you have "Snap to grid" enabled by going to *View* -\> *Snap to grid*:
 

@@ -608,7 +608,7 @@ collections:
     fields:
       - { name: title, label: Name, widget: string }
       - { name: txmn_id, label: TXMN ID, widget: number, value_type: int, required: false }
-      - { name: positive_or_negative, label: Positive or negative, widget: select, required: false, options: [Positive, Negative] }
+      - { name: positive_or_negative, label: Positive or negative, widget: select, required: false, options: [Positive, Negative, Neither, N/A] }
       - { name: response_to_positive_condition, label: Response to positive condition, widget: select, required: false, options: [Replace, Remove, Stack, Block],
           hint: 'What happens to this condition when a positive condition is applied on top of it. Block: this one stays and the new one is refused.' }
       - { name: response_to_negative_condition, label: Response to negative condition, widget: select, required: false, options: [Replace, Remove, Stack, Block],
@@ -715,8 +715,7 @@ collections:
       options:
       - Modern
       - Sci-Fi
-      - Fantasy
-      - Historical
+      - Fantasy Historical
       - Gijinka
     - name: combat_type
       label: Combat type
@@ -724,8 +723,8 @@ collections:
       multiple: true
       required: false
       options:
-      - 1v1
-      - 2v2
+      - 1 vs 1
+      - 2 vs 2
     - name: variants
       label: Variants
       label_singular: Variant
@@ -1988,6 +1987,16 @@ collections:
       display_fields:
       - title
       multiple: true
+      required: false
+    - name: reverse_of
+      label: Reverse of
+      hint: 'For a sound played backwards from another: that file, e.g. /files/Bubble.ogg.'
+      widget: string
+      required: false
+    - name: sound_effect_slugs
+      label: Sound effect slugs
+      hint: 'For a sound: the game''s slugs for it, most specific first.'
+      widget: list
       required: false
     - name: music_slugs
       label: Music slugs
