@@ -50,6 +50,7 @@ failures). Check it before committing. `npm run export:fixtures` runs the export
 
 Other tools:
 
+- `tools/build_set_posters.py`: build the A3 poster (PDF and PNG) of each set. Run it again when a set changes.
 - `tools/evolutions.py`: convert old evolution phrases ("Time Night,30") to fields.
 - `tools/check_links.py`: after a build, ask the old wiki about links with no page here.
 - `tools/migrate_export.py`: update exports made before 20 November 2026.
