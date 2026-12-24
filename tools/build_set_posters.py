@@ -8,8 +8,9 @@
 
 Each completed tuxemon's 64px front sprite, in ID order, over its name in the colour of its
 types (two types: a blend). Contributors are everyone in the monsters' sources and the
-sprites' credits, those with most tuxemon in the set first. Also writes the posters' details
-to src/content/files, unless --out is given. Run again when a set, sprite or credit changes.
+sprites' credits, those with most tuxemon in the set first. Also makes the homepage's
+thumbnail of Set 1's poster, and writes the files' details to src/content/files, unless
+--out is given. Run again when a set, sprite or credit changes.
 """
 import argparse
 import re
@@ -51,6 +52,7 @@ TOP, GRID_BOTTOM = 56, 1360          # the rows are spread between these
 NAME_SIZE, NAME_GAP = 12, 15         # NAME_GAP: sprite's foot to the name's baseline
 MARGIN = 56
 PNG_SCALE = 3                        # 288 dpi
+THUMBNAIL = 512                      # width; the homepage shows Set 1's at about half this
 
 FONT_DIRS = ["/usr/share/fonts/truetype/crosextra", "/usr/share/fonts/truetype/dejavu"]
 FONTS = {"regular": "Carlito-Regular.ttf", "bold": "Carlito-Bold.ttf", "symbol": "DejaVuSans-Bold.ttf"}
@@ -276,9 +278,15 @@ def draw(number, monsters, sprites, names, fonts, outputs):
     centred("Creative Commons Attribution-ShareAlike 4.0 licensed", middle, y + 8, "bold", size, [BLACK])
 
 
-def write_details(path, number):
+def write_thumbnail(poster, path):
+    image = Image.open(poster).convert("RGB")
+    image = image.resize((THUMBNAIL, round(image.height * THUMBNAIL / image.width)), Image.LANCZOS)
+    image.quantize(128, dither=Image.Dither.NONE).save(path, optimize=True)
+
+
+def write_details(path, number, what="Printable A3 poster"):
     details = {"file": f"/files/{path.name}", "license": "CC-BY-SA-4.0", "license_stated": True,
-               "description": f"Printable A3 poster of Set {number}, made by `tools/build_set_posters.py` from the "
+               "description": f"{what} of Set {number}, made by `tools/build_set_posters.py` from the "
                               "tuxemon's front sprites. The contributors are listed on the poster.",
                "mime": "application/pdf" if path.suffix == ".pdf" else "image/png", "bytes": path.stat().st_size}
     if path.suffix == ".png":
@@ -310,6 +318,12 @@ def main():
             if not args.out:
                 write_details(o.path, number)
             print(f"{o.path}: {len(sets[number])} tuxemon, {o.path.stat().st_size // 1024} KB")
+        if number == 1:
+            thumbnail = out / f"{base} thumbnail.png"
+            write_thumbnail(out / f"{base}.png", thumbnail)
+            if not args.out:
+                write_details(thumbnail, number, "Homepage thumbnail of the poster")
+            print(f"{thumbnail}: {thumbnail.stat().st_size // 1024} KB")
 
 
 if __name__ == "__main__":

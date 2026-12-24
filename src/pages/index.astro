@@ -12,6 +12,7 @@ const set1 = ms.filter((m) => setOf(m) === 1).length;
 const files = await allFiles();
 const file = (name: string) => files.find((f) => f.name === name);
 const setPic = file('Set 1 poster.png');
+const setThumb = file('Set 1 poster thumbnail.png') ?? setPic;
 const banner = file('Tuxemon-banner.png');
 // Links to migrated pages (redirects followed), or to the old wiki until they're migrated.
 const page = await linkResolver().then((r) => (title: string) => r(title).href);
@@ -27,7 +28,7 @@ const about: [string, string][] = [
 <Base title="Home">
   <h1>Tuxepedia</h1>
   <figure class="set1">
-    <a href={url('/sets/1/')}>{setPic ? <img src={setPic.src} alt="Set 1" /> : <span class="noimg">Set 1</span>}</a>
+    <a href={url('/sets/1/')}>{setThumb ? <img src={setThumb.src} alt="Set 1" /> : <span class="noimg">Set 1</span>}</a>
     <figcaption><strong>Check out the {set1} completed tuxemon in <a href={url('/sets/1/')}>Set 1</a></strong>
       {setPic && <> · <a class="muted" href={setPic.page}>file</a></>}</figcaption>
   </figure>
