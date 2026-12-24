@@ -1,69 +1,126 @@
 ---
 // Every file, with its kind, size, credits and licence; each links to its file page.
+// The rows come from /data/files.json and are drawn a batch at a time: all of them at once is slow, above all on phones.
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { url, pageIndex, filePageUrl, LICENCE_NAMES, catsOf } from '../../lib/wiki';
-import { UNUSED_KINDS, HOMED_KINDS } from '../../lib/unused';
+import { url } from '../../lib/wiki';
+import { UNUSED_KINDS, unsorted } from '../../lib/unused';
 
-const files = (await getCollection('files')).sort((a, b) => a.data.file.localeCompare(b.data.file));
-const pages = await pageIndex();
-// Not linked to any page and in no category of its own: needs sorting. Overland sprites,
-// main sprites, technique animations and sound effects are left out: each has its own list
-// of unused ones. So are tilesheets, which have a page of their own.
-const unsorted = (d: (typeof files)[number]['data']) => !d.illustrates.length && !d.other_categories.length
-  && !d.kinds.some((k) => HOMED_KINDS.has(k));
+const files = await getCollection('files');
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
-const kb = (n?: number | null) => (n ? `${Math.max(1, Math.round(n / 1024))} KB` : '');
+const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 'Kind / size'], ['credits', 'Credits'], ['licence', 'Licence']];
 ---
 <Base title="Files" search={false}>
   <h1>Files <span class="muted">({files.length})</span></h1>
-  <p><input id="fq" type="search" placeholder="Filter by file name, page, credit or category" />
-    · <a href={url('/category/')}>Browse by category</a></p>
+  <p><input id="fq" type="search" aria-label="Filter files" placeholder="Filter by file name, page, credit or category" />
+    {' '}· <a href={url('/category/')}>Browse by category</a></p>
   <p><label><input id="unsorted" type="checkbox" /> Only files with no page and no category ({unsortedCount})</label>
-    <small class="muted">· Unused ones of these kinds have lists of their own:
+    {' '}<small class="muted">· Unused ones of these kinds have lists of their own:{' '}
       {UNUSED_KINDS.map((k, i) => <>{i > 0 && ', '}<a href={url(`/unused/${k.slug}/`)}>{k.title.replace(/^Unused /, '')}</a></>)}.
       Tilesheets are on <a href={url('/pages/tilesheets/')}>their own page</a>.</small></p>
-  <table id="files" class="cards" data-title-col="1">
-    <thead><tr><th></th><th>File</th><th>Illustrates</th><th>Kind / size</th><th>Credits</th><th>Licence</th></tr></thead>
-    <tbody>
-      {files.map((f) => {
-        const d = f.data;
-        const name = decodeURIComponent(d.file.split('/').pop() ?? '');
-        const isImg = d.mime?.startsWith('image/');
-        const page = filePageUrl(f.id);
-        return (
-          <tr data-unsorted={unsorted(d) ? '1' : undefined} data-illustrates={d.illustrates.join('|')} data-q={`${name} ${d.illustrates.join(' ')} ${catsOf(d).join(' ')}`.toLowerCase()}>
-            <td>{isImg ? <a href={page}><img class="px" src={url(d.file)} alt="" width="48" height="48" loading="lazy" /></a>
-              : d.mime?.includes('audio') || d.mime?.includes('ogg') ? <audio controls preload="none" src={url(d.file)}></audio> : null}</td>
-            <td><a href={page}>{name}</a><br /><small class="muted">{d.mime} {kb(d.bytes)} {d.width && `${d.width}×${d.height}`}</small></td>
-            <td>{d.illustrates.map((s, i) => { const pg = pages.get(s); return <>{i > 0 && ', '}{pg ? <a href={pg.href}>{pg.title}</a> : s}</>; })}</td>
-            <td><small>{[d.kinds.join(' + '), d.sizes.join(', '), d.status, d.variant ? 'variant' : null, d.ai_assisted ? 'AI' : null].filter(Boolean).join(' · ')}</small></td>
-            <td><small>{d.credits.join(', ')}</small></td>
-            <td><small>{d.license ? (LICENCE_NAMES[d.license]?.[0] ?? d.license) : ''}</small></td>
-          </tr>
-        );
-      })}
-    </tbody>
+  <p id="shown" class="muted" role="status">Loading…</p>
+  <noscript><p>This list needs JavaScript. <a href={url('/category/')}>Browse files by category</a> instead.</p></noscript>
+  <table id="files" class="cards" data-src={url('/data/files.json')} data-base={url('/')}>
+    <thead><tr>{columns.map(([key, label]) => <th>{key && <button type="button" class="sort" data-key={key}>{label}</button>}</th>)}</tr></thead>
+    <tbody></tbody>
   </table>
+  <p><button id="more" type="button" hidden>Show more</button></p>
 </Base>
 <script>
-  const input = document.getElementById('fq') as HTMLInputElement;
-  const rows = [...document.querySelectorAll<HTMLTableRowElement>('#files tbody tr')];
+  type Row = {
+    id: string; name: string; file?: string; mime?: string; kb?: number; size?: string;
+    pages: [string, string?, string?][]; kind: string; credits: string; licence: string; cats: string; unsorted?: true;
+    q: string;
+  };
+  const BATCH = 100;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const input = $<HTMLInputElement>('fq'), only = $<HTMLInputElement>('unsorted'), more = $<HTMLButtonElement>('more');
+  const table = $<HTMLTableElement>('files'), shown = $('shown'), body = table.tBodies[0];
+  const base = table.dataset.base!;
   const params = new URLSearchParams(location.search);
   const subject = params.get('illustrates');
-  const only = document.getElementById('unsorted') as HTMLInputElement;
   only.checked = params.has('unsorted');
   if (params.get('q')) input.value = params.get('q')!;
+
+  const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...kids: (Node | string)[]) => {
+    const e = Object.assign(document.createElement(tag), props);
+    e.append(...kids);
+    return e;
+  };
+  const labels = ['', 'File', 'Illustrates', 'Kind / size', 'Credits', 'Licence'];
+  const draw = (f: Row) => {
+    const page = `${base}file/${encodeURIComponent(f.id)}/`;
+    const src = base + (f.file ?? `/files/${f.name}`).slice(1).split('/').map(encodeURIComponent).join('/');
+    const preview = f.mime?.startsWith('image/')
+      ? [el('a', { href: page }, el('img', { className: 'px', loading: 'lazy', alt: '', width: 48, height: 48, src }))]
+      : /audio|ogg/.test(f.mime ?? '') ? [el('audio', { controls: true, preload: 'none', src })] : [];
+    const pages = f.pages.flatMap(([id, title, href], i) => [...(i ? [', '] : []), href ? el('a', { href }, title!) : id]);
+    const cells: (Node | string)[][] = [
+      preview,
+      [el('a', { href: page }, f.name), el('br'), el('small', { className: 'muted' }, [f.mime, f.kb && `${f.kb} KB`, f.size].filter(Boolean).join(' '))],
+      pages, ...[f.kind, f.credits, f.licence].map((t) => (t ? [el('small', {}, t)] : [])),
+    ];
+    // Labels and classes for the phone card layout (see Base.astro).
+    return el('tr', {}, ...cells.map((c, i) => {
+      const td = el('td', { className: i === 1 ? 'card-title' : c.length ? '' : 'card-empty' }, ...c);
+      td.dataset.label = labels[i];
+      return td;
+    }));
+  };
+
+  let all: Row[] = [], found: Row[] = [], drawn = 0;
+  let sort: { key: 'name' | 'pages' | 'kind' | 'credits' | 'licence'; dir: 1 | -1 } | undefined;
+  const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+  const value = (f: Row, key: NonNullable<typeof sort>['key']) => (key === 'pages' ? f.pages.map(([id, t]) => t ?? id).join(', ') : f[key]);
+  const next = () => {
+    body.append(...found.slice(drawn, drawn + BATCH).map(draw));
+    drawn = Math.min(found.length, drawn + BATCH);
+    more.hidden = drawn >= found.length;
+    shown.textContent = !found.length ? 'No files match.'
+      : drawn < found.length ? `Showing ${drawn} of ${found.length}` : `${found.length} shown`;
+  };
   const apply = () => {
     const q = input.value.toLowerCase().trim();
-    for (const r of rows) r.hidden = !(r.dataset.q!.includes(q) && (!subject || r.dataset.illustrates!.split('|').includes(subject))
-      && (!only.checked || r.dataset.unsorted === '1'));
+    found = all.filter((f) => f.q.includes(q) && (!subject || f.pages.some(([id]) => id === subject)) && (!only.checked || f.unsorted));
+    if (sort) {
+      const { key, dir } = sort;
+      // Empty cells go last either way, as in the site's other tables.
+      found.sort((x, y) => {
+        const a = value(x, key), b = value(y, key);
+        return !a || !b ? (a ? 0 : 1) - (b ? 0 : 1) : dir * collator.compare(a, b);
+      });
+    }
+    body.replaceChildren();
+    drawn = 0;
+    next();
   };
+  more.addEventListener('click', () => {
+    const first = drawn;
+    next();
+    body.rows[first]?.querySelector<HTMLElement>('td.card-title a')?.focus({ preventScroll: true });
+  });
+  table.querySelectorAll<HTMLButtonElement>('button.sort').forEach((btn) => btn.addEventListener('click', () => {
+    const key = btn.dataset.key as NonNullable<typeof sort>['key'];
+    sort = { key, dir: sort?.key === key && sort.dir === 1 ? -1 : 1 };
+    table.querySelectorAll('th').forEach((th) => th.removeAttribute('aria-sort'));
+    btn.closest('th')!.setAttribute('aria-sort', sort.dir === 1 ? 'ascending' : 'descending');
+    apply();
+  }));
   input.addEventListener('input', apply);
   only.addEventListener('change', apply);
-  apply();
+  try {
+    const res = await fetch(table.dataset.src!);
+    if (!res.ok) throw new Error(String(res.status));
+    all = await res.json();
+    for (const f of all) f.q = `${f.name} ${f.pages.map((p) => p.slice(0, 2).join(' ')).join(' ')} ${f.cats}`.toLowerCase();
+    apply();
+  } catch {
+    shown.textContent = 'The list could not be loaded. Try reloading the page.';
+  }
 </script>
 <style>
-  #fq { font:inherit; padding:.35rem .5rem; min-width:20rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
-  td { font-size:.9rem; }
+  #fq { font:inherit; padding:.35rem .5rem; width:26rem; max-width:100%; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  #more { font:inherit; padding:.4rem 1rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); cursor:pointer; }
+  #files :global(audio) { width:9rem; }
+  #files :global(td) { font-size:.9rem; }
 </style>

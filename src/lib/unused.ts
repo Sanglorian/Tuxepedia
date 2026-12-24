@@ -27,6 +27,11 @@ export const UNUSED_KINDS: UnusedKind[] = [
  *  tilesheets, all of which are on the Tilesheets page, and songs, game sounds and interface art, which have category pages. */
 export const HOMED_KINDS = new Set([...UNUSED_KINDS.map((k) => k.kind), 'Tilesheet', 'Song', 'Game Sound', 'Interface Art']);
 
+/** Not linked to any page and in no category of its own: needs sorting. Kinds with a list or page of
+ *  their own (HOMED_KINDS) are left out. */
+export const unsorted = (d: FileEntry['data']) => !d.illustrates.length && !d.other_categories.length
+  && !d.kinds.some((k) => HOMED_KINDS.has(k));
+
 /** Files of one kind that nothing uses. */
 export async function unusedOfKind(k: UnusedKind): Promise<FileInfo[]> {
   return sortByName((await getCollection('files'))
