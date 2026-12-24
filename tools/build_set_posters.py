@@ -285,7 +285,7 @@ def write_thumbnail(poster, path):
 
 
 def write_details(path, number, what="Printable A3 poster"):
-    details = {"file": f"/files/{path.name}", "license": "CC-BY-SA-4.0", "license_stated": True,
+    details = {"file": f"/files/{path.name}", "credits_in_description": True, "license": "CC-BY-SA-4.0", "license_stated": True,
                "description": f"{what} of Set {number}, made by `tools/build_set_posters.py` from the "
                               "tuxemon's front sprites. The contributors are listed on the poster.",
                "mime": "application/pdf" if path.suffix == ".pdf" else "image/png", "bytes": path.stat().st_size}

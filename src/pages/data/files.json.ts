@@ -18,7 +18,7 @@ export const GET: APIRoute = async () => {
       // [page id, title, address], or just the id when it has no page.
       pages: d.illustrates.map((s) => { const p = pages.get(s); return p ? [s, p.title, p.href] : [s]; }),
       kind: [d.kinds.join(' + '), d.sizes.join(', '), d.status, d.variant ? 'variant' : null, d.ai_assisted ? 'AI' : null].filter(Boolean).join(' · '),
-      credits: d.credits.join(', '),
+      credits: d.credits.join(', ') || (d.credits_in_description ? 'See description' : ''),
       licence: d.license ? (LICENCE_NAMES[d.license]?.[0] ?? d.license) : '',
       cats: catsOf(d).join(' '),
       unsorted: unsorted(d) || undefined,

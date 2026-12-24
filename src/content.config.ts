@@ -552,6 +552,7 @@ const files = defineCollection({
     variant: z.boolean().nullish(),    // Category:Variant: shows a variant of the monster (colouring, sub-species, form)
     ai_assisted: z.boolean().nullish(), // made wholly or partly with an AI tool (Category:AI assisted or generated)
     credits: list,                     // contributor names
+    credits_in_description: z.boolean().nullish(), // no names here because the description says where they are (e.g. on a poster)
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
     license_stated: z.boolean().nullish(), // the source or the description states this licence; unset: the wiki-wide licence applies
     description: z.string().nullish(),

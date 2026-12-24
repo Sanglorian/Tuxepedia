@@ -1988,6 +1988,11 @@ collections:
       - title
       multiple: true
       required: false
+    - name: credits_in_description
+      label: Credits in the description
+      hint: Tick if Credits is empty because the description says who to credit.
+      widget: boolean
+      required: false
     - name: reverse_of
       label: Reverse of
       hint: 'For a sound played backwards from another: that file, e.g. /files/Bubble.ogg.'

@@ -8,7 +8,7 @@ import { UNUSED_KINDS, unsorted } from '../../lib/unused';
 
 const files = await getCollection('files');
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
-const uncreditedCount = files.filter((f) => !f.data.credits.length).length;
+const uncreditedCount = files.filter((f) => !f.data.credits.length && !f.data.credits_in_description).length;
 const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 'Kind / size'], ['credits', 'Credits'], ['licence', 'Licence']];
 ---
 <Base title="Files" search={false}>

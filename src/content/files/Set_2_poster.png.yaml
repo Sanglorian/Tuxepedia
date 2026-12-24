@@ -1,4 +1,5 @@
 file: /files/Set 2 poster.png
+credits_in_description: true
 license: CC-BY-SA-4.0
 license_stated: true
 description: Printable A3 poster of Set 2, made by `tools/build_set_posters.py` from the tuxemon's front sprites. The contributors are listed on the poster.
