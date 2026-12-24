@@ -1,0 +1,52 @@
+---
+// One monster in an evolution diagram, with what it evolves from (before) or into (after)
+// next to it. Each arrow says how that evolution happens.
+export type EvoNode = {
+  name: string; href?: string; image?: string; current?: boolean;
+  elements: { title: string; icon?: string }[];
+  how: string[];        // on its own arrow; several when there's more than one way
+  before: EvoNode[]; after: EvoNode[];
+};
+interface Props { node: EvoNode; side?: 'before' | 'after' }
+const { node: n, side } = Astro.props;
+// Many branches that go no further sit in columns, not one long stack, each in a box so that
+// neighbours don't look like one evolves into the other.
+const many = n.after.length > 5 && n.after.every((x) => !x.after.length);
+---
+<div class:list={['evo-line', side]}>
+  {n.before.length > 0 && <div class="evo-links before">{n.before.map((x) => <Astro.self node={x} side="before" />)}</div>}
+  {side === 'after' && <div class="evo-arrow"><span class="arrow">→</span>{n.how.map((h) => <span>{h}</span>)}</div>}
+  <figure class="evo-mon">
+    {n.image ? <img class="px e64" src={n.image} alt="" /> : <span class="e64"></span>}
+    <figcaption>{n.current ? <b>{n.name}</b> : n.href ? <a href={n.href}>{n.name}</a> : n.name}
+      {n.elements.length > 0 && <span class="evo-els">{n.elements.map((e) => <span>{e.icon && <img class="px" src={e.icon} alt="" />}{e.title}</span>)}</span>}
+    </figcaption>
+  </figure>
+  {side === 'before' && <div class="evo-arrow"><span class="arrow">→</span>{n.how.map((h) => <span>{h}</span>)}</div>}
+  {n.after.length > 0 && <div class:list={['evo-links', 'after', { many }]}>{n.after.map((x) => <Astro.self node={x} side="after" />)}</div>}
+</div>
+<style>
+  .evo-line { display:flex; align-items:center; gap:.5rem; }
+  .evo-links { display:flex; flex-direction:column; gap:.6rem; }
+  .evo-links.many { flex:1; min-width:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(13rem, 1fr)); gap:.5rem; }
+  .many > .evo-line { padding:.5rem; border:1px solid var(--line); border-radius:8px; background:var(--card); }
+  .evo-mon { flex:none; margin:0; width:6.5rem; text-align:center; line-height:1.3; }
+  .evo-mon figcaption { margin-top:.2rem; overflow-wrap:normal; }
+  .e64 { display:block; width:64px; height:64px; margin:0 auto; object-fit:contain; }
+  .evo-els { display:flex; flex-wrap:wrap; justify-content:center; gap:0 .5rem; margin-top:.15rem; font-size:.78rem; color:var(--muted); }
+  .evo-els img { vertical-align:middle; margin-right:.2rem; }
+  .evo-arrow { flex:none; width:6rem; display:flex; flex-direction:column; align-items:center; text-align:center; font-size:.8rem; line-height:1.3; color:var(--muted); }
+  .arrow { font-size:1.3rem; line-height:1; color:var(--fg); }
+  .evo-arrow span + span + span::before { content:'or '; }
+  /* On a phone the line runs down the page, each step indented under the one before. */
+  @media (max-width: 640px) {
+    .evo-line { flex-direction:column; align-items:flex-start; }
+    .evo-line.after { flex-flow:row wrap; align-items:center; }
+    .evo-line.before { flex-flow:row wrap; align-items:center; }
+    .evo-line > .evo-links { flex:0 0 100%; }
+    .evo-links.after { padding-left:.75rem; border-left:2px solid var(--line); }
+    .evo-links.many { display:flex; }
+    .evo-links.before > .evo-line + .evo-line { padding-top:.6rem; border-top:2px solid var(--line); }
+    .before > .evo-arrow .arrow { transform:rotate(90deg); }
+  }
+</style>

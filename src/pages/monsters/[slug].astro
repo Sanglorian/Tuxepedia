@@ -18,6 +18,7 @@ import {
   call, faintCall, linker, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
+import EvoLine, { type EvoNode } from '../../components/EvoLine.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { encounterUrl } from '../../lib/gameTables';
 import { whenMark } from '../../lib/readable';
@@ -116,21 +117,31 @@ const uniq = (ns: Node[]) => [...new Map(ns.map((n) => [nodeKey(n), n])).values(
 const pathOf = (n: Node) => { const ps = prev(n), cs = next(n);
   return [uniq(ps.flatMap(prev)), ps, [n], cs, uniq(cs.flatMap(next))].filter((step) => step.length); };
 const shape = (path: Node[][]) => path.map((step) => step.map((n) => n.id).join(',')).join('>');
-const paths: { label?: string; path: Node[][] }[] = [];
+const paths: { label?: string; node: Node; path: Node[][] }[] = [];
 for (const n of [{ id: m.id } as Node, ...formsOf(m).map((form) => ({ id: m.id, form }))]) {
   const path = pathOf(n);
-  if (!paths.some((p) => shape(p.path) === shape(path))) paths.push({ label: n.form?.name ?? d.default_form ?? undefined, path });
+  if (!paths.some((p) => shape(p.path) === shape(path))) paths.push({ label: n.form?.name ?? d.default_form ?? undefined, node: n, path });
 }
 const chain = paths[0].path;
 const nodeImage = (n: Node) => { const x = byId.get(n.id); const f = n.form;
   return (f && (f.sprites['front-sprite-64px'] ?? anySize(f, 'front-sprite-') ?? f.sprites['art-main'])) ?? (x && default64(x)); };
 const nodeName = (n: Node) => n.form?.label ?? nameOf(n.id);
 const nodeHref = (n: Node) => n.form?.href ?? (byId.has(n.id) ? monsterUrl(n.id) : undefined);
-// How it evolves, in words (see describeEvolution).
-const how = (e?: Evolution) => (e ? describeEvolution(e, nameOf) : '');
+// How a becomes b, in words (see describeEvolution): "At level 24". One for each way.
+const how = (a: Node, b: Node) => [...new Set(g.into(a.id)
+  .filter((e) => e.to === b.id && (!byId.has(a.id) || evolutionAppliesTo(e, byId.get(a.id)!, a.form)))
+  .map((e) => describeEvolution(e, nameOf).trim().replace(/^\((.*)\)$/, '$1'))
+  .filter(Boolean).map((s) => s.charAt(0).toUpperCase() + s.slice(1)))];
+// The diagram around a node: up to two steps back and forward, as pathOf.
+const evoNode = (n: Node, how: string[], before: EvoNode[] = [], after: EvoNode[] = []): EvoNode => ({
+  name: nodeName(n), href: nodeHref(n), image: nodeImage(n), current: n.id === m.id, how, before, after,
+  elements: typeLinks(n.form?.elements ?? byId.get(n.id)?.data.sub_elements ?? [], () => undefined),
+});
+const before = (n: Node, steps: number): EvoNode[] => (steps ? uniq(prev(n)).map((p) => evoNode(p, how(p, n), before(p, steps - 1))) : []);
+const after = (n: Node, steps: number): EvoNode[] => (steps ? uniq(next(n)).map((c) => evoNode(c, how(n, c), [], after(c, steps - 1))) : []);
+const diagram = (n: Node) => evoNode(n, [], before(n, 2), after(n, 2));
 const nameOf = (sid: string) => byId.get(sid)?.data.title ?? sid;
 const evolvesInto = g.into(m.id);
-const evolvesFrom = parents.map((p) => ({ from: p, evo: g.into(p).find((e) => e.to === m.id) }));
 
 // Sprite slots. Only the core four are flagged "Missing" (the rest show a dash).
 const CORE = new Set(['front-sprite-64px', 'back-sprite-64px', 'face-sprite-1-24px', 'face-sprite-2-24px']);
@@ -288,37 +299,10 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   {encounters.length > 0 && <p><strong>Wild encounters:</strong> {encounters.map((x, i) => <>{i > 0 && ', '}<a href={x.href}>{x.title}</a></>)}</p>}</>}
 
   {chain.length > 1 && <><h3>Evolution</h3>
-  {paths.filter((p) => p.path.length > 1).map(({ label, path }) => (<>
+  {paths.filter((p) => p.path.length > 1).map(({ label, node }) => (<>
   {paths.length > 1 && <p class="evo-form">{label ? `${label} form` : d.title}</p>}
-  <table class="evo invisitable">
-    <tr>
-      {path.map((step, i) => (
-        <>
-          {i > 0 && <td><strong>→</strong></td>}
-          <td><div class="evo-step">{step.map((n) => { const img = nodeImage(n); const href = nodeHref(n);
-            return <figure class="evo-mon">
-              {img ? <img class="px e64" src={img} alt="" /> : <span class="e64 empty"></span>}
-              <figcaption>{n.id === m.id ? <b>{nodeName(n)}</b> : href ? <a href={href}>{nodeName(n)}</a> : nodeName(n)}</figcaption>
-            </figure>; })}</div></td>
-        </>
-      ))}
-    </tr>
-  </table>
+  <div class="evo"><EvoLine node={diagram(node)} /></div>
   </>))}
-  {evolvesFrom.map((e) => (
-    <p class="evo-how">Evolves from {byId.has(e.from) ? <a href={monsterUrl(e.from)}>{nameOf(e.from)}</a> : e.from}{how(e.evo)}.</p>
-  ))}
-  {evolvesInto.length === 1 && (
-    <p class="evo-how">{d.title} evolves into {byId.has(evolvesInto[0].to) ? <a href={monsterUrl(evolvesInto[0].to)}>{nameOf(evolvesInto[0].to)}</a> : evolvesInto[0].to}{how(evolvesInto[0])}.</p>
-  )}
-  {evolvesInto.length > 1 && (
-    <>
-      <p class="evo-how">{d.title} can evolve into:</p>
-      <ul class="evo-how">
-        {evolvesInto.map((e) => <li>{byId.has(e.to) ? <a href={monsterUrl(e.to)}>{nameOf(e.to)}</a> : e.to}{how(e)}</li>)}
-      </ul>
-    </>
-  )}
   </>}
 
   <h2>Sprites</h2>
@@ -450,16 +434,8 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   .faces.animated .second { position:absolute; inset:0; animation:facetwo 1s steps(1, end) infinite; }
   @keyframes faceone { 0% { opacity:1; } 50% { opacity:0; } }
   @keyframes facetwo { 0% { opacity:0; } 50% { opacity:1; } }
-  .evo td { text-align:center; vertical-align:middle; }
-  /* On a phone, a long evolution line wraps. */
-  @media (max-width: 640px) { .evo tr { display:flex; flex-wrap:wrap; align-items:center; } }
-  .evo-step { display:flex; flex-wrap:wrap; justify-content:center; gap:.6rem .4rem; }
-  .evo-mon { margin:0; display:flex; flex-direction:column; align-items:center; min-width:72px; }
-  .evo-mon figcaption { margin-top:.2rem; }
-  .evo-how { margin:.3rem 0; }
+  .evo { display:flow-root; }
   .evo-form { margin:.8rem 0 .2rem; font-weight:600; font-size:.9rem; }
-  ul.evo-how { padding-left:1.4rem; }
-  .e64 { width:64px; height:64px; display:inline-block; object-fit:contain; margin:0 .2rem; }
   .wikitable { width:auto; border:1px solid var(--line); margin-bottom:1rem; }
   .wikitable th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--fg); background:var(--card); }
   .wikitable td { text-align:center; min-width:5rem; }

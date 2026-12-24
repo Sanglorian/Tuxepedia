@@ -26,7 +26,6 @@ gender_weights:
 sources:
 - Serpexnessie
 first_url: https://serpexnessie.deviantart.com/art/Mk-01-CLAW-RIPPER-670512259
-evolves_from: mk01_alpha_mk01_beta
 techniques:
 - technique: Electrical Storm
   level: 1
