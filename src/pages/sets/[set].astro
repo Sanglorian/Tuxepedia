@@ -1,17 +1,24 @@
 ---
 // Sets 1 (IDs 1–155), 2 (156–305) and 3 (306+): completed monsters in ID order.
 import Base from '../../layouts/Base.astro';
-import { allMonsters, setOf, sprite, monsterUrl, url } from '../../lib/wiki';
+import { allMonsters, allFiles, setOf, sprite, monsterUrl, url } from '../../lib/wiki';
 export function getStaticPaths() {
   return [1, 2, 3].map((n) => ({ params: { set: String(n) }, props: { n } }));
 }
 const { n } = Astro.props;
 const RANGES: Record<number, string> = { 1: 'IDs 1–155', 2: 'IDs 156–305', 3: 'IDs 306 onwards' };
 const ms = (await allMonsters()).filter((m) => setOf(m) === n).sort((a, b) => a.data.txmn_id! - b.data.txmn_id!);
+// Made by tools/build_set_posters.py.
+const files = await allFiles();
+const posters = ['PDF', 'PNG'].flatMap((format) => {
+  const f = files.find((x) => x.name === `Set ${n} poster.${format.toLowerCase()}`);
+  return f ? [{ format, src: f.src }] : [];
+});
 ---
 <Base title={`Set ${n}`}>
   <h1>Set {n}</h1>
   <p>{ms.length} completed tuxemon, {RANGES[n]}. See also <a href={url('/completed/')}>Completed Tuxemon</a>.</p>
+  {posters.length > 0 && <p>Download a printable A3 poster: {posters.map((p, i) => <>{i > 0 && ' · '}<a href={p.src} download>{p.format}</a></>)}</p>}
   <ul class="grid">
     {ms.map((m) => { const f = sprite(m, 'front-sprite-64px') ?? sprite(m, 'art-main'); return (
       <li><a href={monsterUrl(m.id)}>{f && <img class="px" src={f} alt="" width="64" height="64" loading="lazy" />}<span>{m.data.txmn_id} {m.data.title}</span></a></li>); })}
