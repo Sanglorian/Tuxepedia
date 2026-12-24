@@ -40,7 +40,7 @@ sources:
 - Chickenshowman
 source_explanation: Original design and sprites by Chickenshowman.
 first_url: https://forum.tuxemon.org/thread.php?pid=1746
-name_origin: '*fortell* + *turtle*'
+name_origin: '*foretell* + *turtle*'
 spyder_campaign: Used by trainers in Dojo and Route 3.
 evolutions:
 - to: prophetoise

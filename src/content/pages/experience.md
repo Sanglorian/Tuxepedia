@@ -64,7 +64,7 @@ Out-of-combat consumables that grant additional XP:
 
 Approximate XP effects:
 
-- **Tea**: Advances a level 4 monster to halfway through level 5.
-- **Mystery Tea**: Advances a level 9 monster to halfway through level 10.
-- **Ancient Tea**: Advances a level 16 monster to level 17.
-- **Imperial Tea**: Advances a level 25 monster to level 26.
+- **Tea**: Advances a level 4 monster to level 8.
+- **Mystery Tea**: Advances a level 9 monster to level 13.
+- **Ancient Tea**: Advances a level 16 monster to halfway through level 20.
+- **Imperial Tea**: Advances a level 25 monster to halfway through level 29.

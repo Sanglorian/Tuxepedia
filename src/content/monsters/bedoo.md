@@ -74,4 +74,4 @@ contributors:
 wiki_title: Bedoo
 ---
 
-Alterative blurb: Bedoo will travel to various different campsites to catch out victims expecting to be sleeping in a normal sleeping bag.
+Alternative blurb: Bedoo will travel to various different campsites to catch out victims expecting to be sleeping in a normal sleeping bag.

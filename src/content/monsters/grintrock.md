@@ -70,6 +70,6 @@ contributors:
 wiki_title: Grintrock
 ---
 
-Grintock evolves from Grintot when exposed to a <a href="Thunderstone" class="wikilink" title="Thunderstone">Thunderstone</a>, and can be transformed into <a href="Grinflare" class="wikilink" title="Grinflare">Grinflare</a> through use of a <a href="Flintstone" class="wikilink" title="Flintstone">Flintstone</a>.
+Grintrock evolves from Grintot when exposed to a <a href="Thunderstone" class="wikilink" title="Thunderstone">Thunderstone</a>, and can be transformed into <a href="Grinflare" class="wikilink" title="Grinflare">Grinflare</a> through use of a <a href="Flintstone" class="wikilink" title="Flintstone">Flintstone</a>.
 
-It is believed Grintock and Grinflare are essentially the same tuxemon, but the radiation contained in evolutionary stones alters their makeup.
+It is believed Grintrock and Grinflare are essentially the same tuxemon, but the radiation contained in evolutionary stones alters their makeup.

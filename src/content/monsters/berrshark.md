@@ -7,7 +7,7 @@ sexes:
 - Neuter
 stages:
 - Standalone
-blurb: Berrshark has the ability to hack into any computer or device, and is supposed to be one of the most intelligant tuxemon ever discovered. Trainers can obtain this tuxemon by hacking into PCs with various cheat codes
+blurb: Berrshark has the ability to hack into any computer or device, and is supposed to be one of the most intelligent tuxemon ever discovered. Trainers can obtain this tuxemon by hacking into PCs with various cheat codes
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/art/Berrshark-Contest-Entry-688237118

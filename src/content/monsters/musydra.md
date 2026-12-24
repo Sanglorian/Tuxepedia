@@ -1,6 +1,6 @@
 ---
 title: Musydra
-species: The musical hydra tuxemon
+species: Musical Hydra
 types:
 - Fire
 - Metal
@@ -31,4 +31,4 @@ contributors:
 wiki_title: Musydra
 ---
 
-It has five head, ring bell on it's tail (like Snax) Music notes over the body. Still the saxophone head but with two teeth and still the pending tongue.
+It has five heads, ring bell on its tail (like Snax) Music notes over the body. Still the saxophone head but with two teeth and still the pending tongue.

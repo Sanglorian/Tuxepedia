@@ -63,4 +63,4 @@ contributors:
 wiki_title: Waysprite
 ---
 
-If a Waysprite reached level 16 (or any higher level) during the hours of 6am to 6pm, it attempts to morph into <a href="Angesnow" class="wikilink" title="Angesnow">Angesnow</a>. From 6pm to 6am, it attempts to morph into <a href="Demosnow" class="wikilink" title="Demosnow">Demosnow</a>.
+If a Waysprite reached level 14 (or any higher level) during the hours of 6am to 6pm, it attempts to morph into <a href="Angesnow" class="wikilink" title="Angesnow">Angesnow</a>. From 6pm to 6am, it attempts to morph into <a href="Demosnow" class="wikilink" title="Demosnow">Demosnow</a>.

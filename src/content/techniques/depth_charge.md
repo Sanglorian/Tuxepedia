@@ -1,7 +1,7 @@
 ---
 title: Depth Charge
 txmn_id: 205
-blurb: The user dives underwater and then explode upwards, dealing damage to the opponent.
+blurb: The user dives underwater and then explodes upwards, dealing damage to the opponent.
 completed:
 - Complete
 category:

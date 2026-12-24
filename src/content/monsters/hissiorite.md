@@ -18,7 +18,7 @@ stages:
 terrains:
 - Coastal
 - Desert
-blurb: The base of its neck emits super-heated gas that envelopes its body and causes it to hover a few inches off the ground, similar to a hot air balloon. Because of this it can travel quickly, even over water.
+blurb: The base of its neck emits super-heated gas that envelops its body and causes it to hover a few inches off the ground, similar to a hot air balloon. Because of this it can travel quickly, even over water.
 height_cm: 100
 weight_kg: 2
 catch_rate: 100

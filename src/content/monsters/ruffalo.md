@@ -59,6 +59,6 @@ wiki_title: Ruffalo
 
 A large, quadrupedal Tuxemon resembling a buffalo. It has a thick, shaggy brown fur, with darker brown horns and hooves. Its eyes are wide and alert, and it has a powerful build.
 
-- Ruffalo are highly social creature, living in large herds led by a dominant male. They are fiercely protective of their young and will charge to defend their herd (herd mentality)
+- Ruffalo are highly social creatures, living in large herds led by a dominant male. They are fiercely protective of their young and will charge to defend their herd (herd mentality)
 - their thick, shaggy fur provides excellent insulation against cold weather and protects them from minor injuries (thick hide)
 - primarily herbivorous, it consume a diet of grasses, leaves, and roots (diet)

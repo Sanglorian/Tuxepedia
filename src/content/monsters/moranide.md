@@ -14,7 +14,7 @@ stages:
 - Stage1
 terrains:
 - Sea
-blurb: Stories say that this tuxemon would attack oncoming ships and break them in half with their strong tail. They electrocute their victims, before tearing the flesh off them and colllecting their bones.
+blurb: Stories say that this tuxemon would attack oncoming ships and break them in half with their strong tail. They electrocute their victims, before tearing the flesh off them and collecting their bones.
 height_cm: 600
 weight_kg: 200
 catch_rate: 70

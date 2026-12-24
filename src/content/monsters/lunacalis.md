@@ -21,4 +21,4 @@ contributors:
 wiki_title: Lunacalis
 ---
 
-When it bleeds, a sticky sweet substances oozes from its body.
+When it bleeds, a sticky sweet substance oozes from its body.

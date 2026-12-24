@@ -5,7 +5,7 @@ item_category:
 - Food Item
 usable_in:
 - combat
-description: Globs of honey sticks to a foe, making items difficult to use.
+description: Globs of honey stick to a foe, making items difficult to use.
 consumable: true
 other_fields:
   Effects: Lockdown

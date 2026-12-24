@@ -1,7 +1,7 @@
 ---
 title: Curse
 txmn_id: 252
-blurb: They caste a curse that takes effect later on.
+blurb: They cast a curse that takes effect later on.
 completed:
 - Complete
 category:

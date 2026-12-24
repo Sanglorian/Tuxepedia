@@ -1,7 +1,7 @@
 ---
 title: Undertaker
 txmn_id: 152
-blurb: A desperate, self-sacrificing attack that deals a massive damage at the cost of the user's health.
+blurb: A desperate, self-sacrificing attack that deals massive damage at the cost of the user's health.
 completed:
 - Complete
 category:

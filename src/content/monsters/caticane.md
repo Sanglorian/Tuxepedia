@@ -7,7 +7,7 @@ sexes:
 - Neuter
 stages:
 - Stage1
-blurb: They will often attack other Caticane to break their glass bodies and extract the addicting chemicals from them. They are very violent, especially under the influcence of their bodily drugs.
+blurb: They will often attack other Caticane to break their glass bodies and extract the addicting chemicals from them. They are very violent, especially under the influence of their bodily drugs.
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/journal/Fakemon-for-Sale-680318198

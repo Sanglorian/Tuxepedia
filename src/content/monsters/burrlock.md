@@ -18,7 +18,7 @@ terrains:
 - Grassland
 - Mountains
 - Woodland
-blurb: BURRLOCK likes to stick to passerbys to help it spread from place to place.
+blurb: BURRLOCK likes to stick to passersby to help it spread from place to place.
 height_cm: 50
 weight_kg: 10
 catch_rate: 100

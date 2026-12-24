@@ -13,7 +13,7 @@ stages:
 terrains:
 - Coastal
 - Sea
-blurb: Their magic located in their huge shells helps regulate the temperature of the water surronding it. They will often shelter fish tuxemon with their huge fins and underbelly.
+blurb: Their magic located in their huge shells helps regulate the temperature of the water surrounding it. They will often shelter fish tuxemon with their huge fins and underbelly.
 fusion_first: Wis
 fusion_second: turtle
 sources:

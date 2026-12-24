@@ -38,7 +38,7 @@ sources:
 source_explanation: Original design and sprites by Serpexnessie.
 first_url: https://forum.tuxemon.org/thread.php?pid=1739
 evolves_from: pythwire
-name_origin: '*ouroborous* + *outlet*'
+name_origin: '*ouroboros* + *outlet*'
 spyder_campaign: Found in the wild in Datacenter. Used by trainers in Datacenter.
 techniques:
 - technique: Strike

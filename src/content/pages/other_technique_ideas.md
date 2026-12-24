@@ -244,7 +244,7 @@ Going to be based around have a heavy weight with moves that are propritionate t
 
 yinaang:
 
-going to have moves that switch its stats with eachother and moves that buff and debuff stats
+going to have moves that switch its stats with each other and moves that buff and debuff stats
 
 main moves:
 

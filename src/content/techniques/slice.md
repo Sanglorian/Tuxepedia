@@ -1,7 +1,7 @@
 ---
 title: Slice
 txmn_id: 101
-blurb: The user wields a sharp blade, delivery a powerful, cutting attack.
+blurb: The user wields a sharp blade, delivering a powerful, cutting attack.
 completed:
 - Complete
 category:

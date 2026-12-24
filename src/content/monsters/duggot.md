@@ -74,4 +74,4 @@ contributors:
 wiki_title: Duggot
 ---
 
-Duggot have a rare morph method: turning into <a href="Breem" class="wikilink" title="Breem">Breem</a> only when the level up while a <a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> is in the party.
+Duggot have a rare morph method: turning into <a href="Breem" class="wikilink" title="Breem">Breem</a> only when they level up while a <a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> is in the party.

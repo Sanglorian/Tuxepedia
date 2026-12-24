@@ -105,7 +105,7 @@ Vivipere's versatility made it both primitive and profound. While other Tuxemon 
 
 Each year, a high-level Vivipere was observed to predict the future. Its evolution marked the year's theme:
 
-- The Year of the Vividactyl brought renewal and restored order.
+- The Year of the Vividactil brought renewal and restored order.
 - The Year of the Vivicinder foretold rebellion and collapse.
 
 Then came **The Year of Chaos**. Vivipere evolved unpredictably, disrupting ecosystems, collapsing food chains, and birthing strange new species. It was a time of extinction—and of transformation.

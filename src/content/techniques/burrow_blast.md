@@ -1,7 +1,7 @@
 ---
 title: Burrow Blast
 txmn_id: 204
-blurb: The user digs underground and reappear at a different location, striking the opponent with a burst of dirt and debris.
+blurb: The user digs underground and reappears at a different location, striking the opponent with a burst of dirt and debris.
 completed:
 - Complete
 category:

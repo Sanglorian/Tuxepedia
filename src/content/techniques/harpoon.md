@@ -43,4 +43,4 @@ contributors:
 wiki_title: Harpoon
 ---
 
-I made it for Baluby (though other mons could probably use it as well). OK recharge and status but lousy accuracy.
+I made it for Beluby (though other mons could probably use it as well). OK recharge and status but lousy accuracy.

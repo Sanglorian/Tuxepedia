@@ -1,7 +1,7 @@
 ---
 title: Radiance
 txmn_id: 144
-blurb: The user emits blinding flash of light, followed by a powerful energy blast.
+blurb: The user emits a blinding flash of light, followed by a powerful energy blast.
 completed:
 - Complete
 category:

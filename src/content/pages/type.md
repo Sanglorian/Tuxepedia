@@ -66,14 +66,14 @@ There are **eight type triangles**, where **type A** is strong against **type B*
 
 Four of these triangles are **reciprocal**, meaning the reverse direction consistently results in a weakness (x0.5 damage). These cycles are symmetrical and easy to memorize:
 
-- **Fire → Water → Wood:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
-- **Fire → Earth → Wood:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
+- **Fire → Wood → Water:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
+- **Fire → Wood → Earth:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
 - **Shadow → Cosmic → Heroic:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
 - **Sky → Heroic → Frost:** Each element deals x2 damage to the next. In reverse, all interactions are neutral (x1).
 
 These cycles reflect thematic contrasts drawn from each element’s physical and magical sides:
 
-- **Fire → Water → Wood** transitions from destructive flame (Fire) to fluid adaptability (Water) to organic growth (Wood).
+- **Fire → Wood → Water** transitions from destructive flame (Fire) to organic growth (Wood) to fluid adaptability (Water).
 - **Shadow → Cosmic → Heroic** contrasts deception and trickery (Shadow) with psychic energy (Cosmic) and radiant martial prowess (Heroic).
 - **Sky → Heroic → Frost** blends aerial agility (Bird/Wind), valor (Martial Arts/Light), and elemental chill (Ice/Cold).
 

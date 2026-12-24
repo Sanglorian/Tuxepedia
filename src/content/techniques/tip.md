@@ -1,7 +1,7 @@
 ---
 title: Tip
 txmn_id: 110
-blurb: The user delivery a swift, precise strike to a vital point.
+blurb: The user delivers a swift, precise strike to a vital point.
 completed:
 - Complete
 category:

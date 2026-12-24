@@ -16,7 +16,7 @@ sexes:
 - Female
 stages:
 - Standalone
-blurb: SUSE's eyes glow with a faint green light, symbolizing its connection to the open-source spirit. it's known for its agility and quick reflexes, making it a formidable opponent in battle.
+blurb: SUSE's eyes glow with a faint green light, symbolizing its connection to the open-source spirit. It's known for its agility and quick reflexes, making it a formidable opponent in battle.
 height_cm: 60
 weight_kg: 32
 catch_rate: 100

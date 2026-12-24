@@ -41,7 +41,7 @@ sources:
 source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Front sprite by Spalding004. Back and face sprites by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: allagon
-name_origin: '''ferrous*+*cranium'''''
+name_origin: '*ferrous* + *cranium*'
 spyder_campaign: N/A
 techniques:
 - technique: Tail Lash

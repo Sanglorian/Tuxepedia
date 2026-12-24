@@ -24,4 +24,4 @@ contributors:
 wiki_title: Lolihopper
 ---
 
-The lollipop is holds is very heavy, they carry it everywhere to build up strength in their wings.
+The lollipop it holds is very heavy, they carry it everywhere to build up strength in their wings.

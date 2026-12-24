@@ -19,7 +19,7 @@ stages:
 terrains:
 - Coastal
 - Sea
-blurb: COLUGA is territorial Tuxemon and will fiercely defend its home against intruders.
+blurb: COLUGA is a territorial Tuxemon and will fiercely defend its home against intruders.
 height_cm: 120
 weight_kg: 80
 catch_rate: 70
@@ -71,4 +71,4 @@ contributors:
 wiki_title: Coluga
 ---
 
-The evolved form of BELUBY, COLUGA is larger and more powerful. It has developed a sharper teeth and claws for hunting.
+The evolved form of BELUBY, COLUGA is larger and more powerful. It has developed sharper teeth and claws for hunting.

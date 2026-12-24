@@ -18,7 +18,7 @@ stages:
 terrains:
 - Ruins
 - Urban
-blurb: Born in neglected, once prized, pottery and similar treasures. Rumored to grants wishes to those who can make it smile.
+blurb: Born in neglected, once prized, pottery and similar treasures. Rumored to grant wishes to those who can make it smile.
 height_cm: 22
 weight_kg: 1
 catch_rate: 100

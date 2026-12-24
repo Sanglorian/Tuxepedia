@@ -17,7 +17,6 @@ wiki_title: Rocker
 Grrl Band (Rocker + Bartender) Natasha and Elsie
 
 - We don't want to go to Wool City.
-- s
 - Looks like we're last year's models.
 
 ## Names

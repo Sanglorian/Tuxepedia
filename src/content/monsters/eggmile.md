@@ -1,6 +1,6 @@
 ---
 title: Eggmile
-species: The smiling baby tuxemon
+species: Smiling Baby
 types:
 - Earth
 body_shape:
@@ -21,7 +21,7 @@ sources:
 - SingingMagpie
 first_url: https://forum.tuxemon.org/thread.php?id=317
 name_origin: Egg + Smile
-design_origin: A dark strange creature with a big smile poping from an egg
+design_origin: A dark strange creature with a big smile popping from an egg
 contributors:
 - Jaskrendix
 - SingingMagpie

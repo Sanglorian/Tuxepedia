@@ -1,7 +1,7 @@
 ---
 title: Poison Courtship
 txmn_id: 113
-blurb: The user emits a seductive aura laces with toxins, charming the opponent while slowly poisoning them.
+blurb: The user emits a seductive aura laced with toxins, charming the opponent while slowly poisoning them.
 completed:
 - Complete
 category:

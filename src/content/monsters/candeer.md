@@ -1,6 +1,6 @@
 ---
 title: Candeer
-species: Candy Raindeer
+species: Candy Reindeer
 types:
 - Metal
 sub_elements:

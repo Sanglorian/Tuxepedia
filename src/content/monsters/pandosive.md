@@ -8,7 +8,7 @@ sexes:
 - Female
 stages:
 - Stage1
-blurb: Through evolution, the lantern on the tuxemon begins to rip, allowing a more flames to escape through the safety of the paper wrapping. When it is excited, its tail will flash and make a happy crackling sound, almost like a firework.
+blurb: Through evolution, the lantern on the tuxemon begins to rip, allowing more flames to escape through the safety of the paper wrapping. When it is excited, its tail will flash and make a happy crackling sound, almost like a firework.
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/art/Pandosive-005-677054108

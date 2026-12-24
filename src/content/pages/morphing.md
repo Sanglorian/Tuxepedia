@@ -65,14 +65,14 @@ In this model, a tuxemon changes Life Stage when some special condition is met. 
 - Tuxemon may morph when leveling up in a particular location.
 - Tuxemon may morph when leveling up if they know a particular technique.
 
-<a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a>'s gimmick is that its morphs are all conditional. It morphs into <a href="Vivitron" class="wikilink" title="Vivitron">Vivitron</a> at level 25, which does not sound conditional, except that it morphs into <a href="Vivisource" class="wikilink" title="Vivisource">Vivisource</a> or <a href="Viviteel" class="wikilink" title="Viviteel">Viviteel</a> (depending on gender) at level 24, meaning that it would only morph into Vivitron if it is deliberately stopped from morphing at level 24.
+<a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a>'s gimmick is that its morphs are all conditional. It morphs into <a href="Vivitron" class="wikilink" title="Vivitron">Vivitron</a> at level 26, which does not sound conditional, except that it morphs into <a href="Vivisource" class="wikilink" title="Vivisource">Vivisource</a> or <a href="Viviteel" class="wikilink" title="Viviteel">Viviteel</a> (depending on gender) at level 24, meaning that it would only morph into Vivitron if it is deliberately stopped from morphing at level 24.
 
 #### Item morphing
 
 Some morph-causing items are consumed when used; others are not. In <a href="The_Spyder_in_the_Cathedral" class="wikilink" title="The Spyder in the Cathedral">The Spyder in the Cathedral</a>, the default plot, the player is given a choice between five tuxemon - the "<a href="new_releases" class="wikilink" title="new releases">new releases</a>":
 
 - <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a>
-- <a href="Magmaturtle" class="wikilink" title="Magmaturtle">Magmaturtle</a>
+- <a href="Ignibus" class="wikilink" title="Ignibus">Ignibus</a>
 - <a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a>
 - <a href="Budaye" class="wikilink" title="Budaye">Budaye</a>
 - <a href="Grintot" class="wikilink" title="Grintot">Grintot</a>
@@ -158,7 +158,7 @@ For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> m
 
 Evolves only if a party member knows a specific technique.
 
-For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivicinder" class="wikilink" title="Vivicinder">Vivicinder</a> if it knows <a href="Flamethrower" class="wikilink" title="Flamethrower">Flamethrower</a>.
+For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivicinder" class="wikilink" title="Vivicinder">Vivicinder</a> if it knows <a href="Salamander" class="wikilink" title="Salamander">Salamander</a>.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  

@@ -36,4 +36,4 @@ contributors:
 wiki_title: Steel Jaws
 ---
 
-A mid to late game bite move, complimenting the early game bite moves. A 'mon with all bite moves could progress from Gnaw to Crushing Bite to Grinding to Steel Jaws. It has higher accuracy than Grinding, but longer recharge (unless tweaked otherwise).
+A mid to late game bite move, complementing the early game bite moves. A 'mon with all bite moves could progress from Gnaw to Crushing Bite to Grinding to Steel Jaws. It has higher accuracy than Grinding, but longer recharge (unless tweaked otherwise).

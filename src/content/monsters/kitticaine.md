@@ -11,7 +11,7 @@ sexes:
 - Female
 stages:
 - Basic
-blurb: They prowl the empy rooms of Bedlam, running around trying to burn off the energy given by the drugs inside its system. If they fall down and break, other Kitticaines will rush to it to lick up its liquid, hoping to get a boost from its chemical blood.
+blurb: They prowl the empty rooms of Bedlam, running around trying to burn off the energy given by the drugs inside its system. If they fall down and break, other Kitticaines will rush to it to lick up its liquid, hoping to get a boost from its chemical blood.
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/journal/Fakemon-for-Sale-680318198

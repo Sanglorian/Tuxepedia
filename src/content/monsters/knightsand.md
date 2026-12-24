@@ -19,7 +19,7 @@ stages:
 terrains:
 - Coastal
 - Desert
-blurb: KNIGHTSAND patrols around sand castles inhabits by PAWSAND, but is terrible at building them.
+blurb: KNIGHTSAND patrols around sand castles inhabited by PAWSAND, but is terrible at building them.
 height_cm: 180
 weight_kg: 140
 catch_rate: 70

@@ -7,7 +7,7 @@ sexes:
 - Neuter
 stages:
 - Stage1
-blurb: It hides in the forest, seeking out lost children that chose to play in the forest without their parents' permission. Some say that the tuxemon scares the unforunate children, others say they feast on the children's souls before turning them into haunted trees.
+blurb: It hides in the forest, seeking out lost children that chose to play in the forest without their parents' permission. Some say that the tuxemon scares the unfortunate children, others say they feast on the children's souls before turning them into haunted trees.
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/art/Slentacle-and-Slenstalker-665919808

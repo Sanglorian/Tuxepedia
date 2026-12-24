@@ -1,6 +1,6 @@
 ---
 title: Snax
-species: The fluting snake tuxemon
+species: Fluting Snake
 alternative_names:
 - Snarinet
 types:

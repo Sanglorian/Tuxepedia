@@ -1,6 +1,6 @@
 ---
 title: Dragpipe
-species: The noisy dragon tuxemon
+species: Noisy Dragon
 types:
 - Metal
 - Wood
@@ -32,4 +32,4 @@ contributors:
 wiki_title: Dragpipe
 ---
 
-Saxophone heads, music score over the body, pending tongue. It's belly is the bagpipe airbag and it has bagpipe flutes on the back. Longue tail ending with saxophone mouthpiece
+Saxophone heads, music score over the body, pending tongue. Its belly is the bagpipe airbag and it has bagpipe flutes on the back. Longue tail ending with saxophone mouthpiece

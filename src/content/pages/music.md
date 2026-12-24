@@ -178,7 +178,7 @@ Music for some kind of transportation - a barge or hoverboard or something.
 3.  Why do the nations ...: Not sure
 4.  Santuary: Music for a safe place
 5.  Reunion: Music for a reunion, or inside an important house
-6.  Rebels Be: Music for a scene with freinds or allies, or when putting a plan in motion
+6.  Rebels Be: Music for a scene with friends or allies, or when putting a plan in motion
 7.  Town: Music for a unique town
 8.  Overworld: Music for a route (or all routes)
 9.  Here the Deities Approve: Music for a unique location

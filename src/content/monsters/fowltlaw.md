@@ -27,4 +27,4 @@ contributors:
 wiki_title: Fowltlaw
 ---
 
-The evolved form of SNIPRINT, FOWLTLAW is larger and more powerful. Its beak has growin in size, and it has developed a distinctive red patch of feathers beneath it. FOWLTLAW is a territorial Tuxemon and will fiercely defend its nest and young.
+The evolved form of SNIPRINT, FOWLTLAW is larger and more powerful. Its beak has grown in size, and it has developed a distinctive red patch of feathers beneath it. FOWLTLAW is a territorial Tuxemon and will fiercely defend its nest and young.

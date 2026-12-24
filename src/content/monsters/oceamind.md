@@ -64,4 +64,4 @@ Oceamind has a transparent head, allowing its barrel-shaped eyes to gaze upwards
 
 ## The Legend of the Oceamind
 
-In the depths where sunlight fears to tread, it's said that a creature of pure thought exists. Born from the primordial waters, Oceamind is a being of immense intellect, its consciousness as vast and deep as the ocean itself. Some whisper that Oceamind is the keeper of the sea's secrets, its mind a repository of knowledge older than time. Others believe it too be a benevolent guardian, shaping the currents and tides with its will. But all agree on one thing: to encounter Oceamind is to glimpse the very soul of the ocean.
+In the depths where sunlight fears to tread, it's said that a creature of pure thought exists. Born from the primordial waters, Oceamind is a being of immense intellect, its consciousness as vast and deep as the ocean itself. Some whisper that Oceamind is the keeper of the sea's secrets, its mind a repository of knowledge older than time. Others believe it to be a benevolent guardian, shaping the currents and tides with its will. But all agree on one thing: to encounter Oceamind is to glimpse the very soul of the ocean.

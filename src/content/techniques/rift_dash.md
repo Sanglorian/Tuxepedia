@@ -1,7 +1,7 @@
 ---
 title: Rift Dash
 txmn_id: 206
-blurb: The user creates a temporary rift in space and dash through it, reappearing at a different location and striking the opponent with a swift attack.
+blurb: The user creates a temporary rift in space and dashes through it, reappearing at a different location and striking the opponent with a swift attack.
 completed:
 - Complete
 category:

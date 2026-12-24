@@ -34,6 +34,5 @@ wiki_title: Picnicker
 - Irma
 - Jane
 - Ingrid
-- Rachel
 - Margaret
 - Kirsty

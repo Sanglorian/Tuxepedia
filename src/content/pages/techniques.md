@@ -15,7 +15,7 @@ Each tuxemon knows between one and four techniques at any one time, but which te
 
 ### Acquisition
 
-Each tuxemon learns techniques at certain levels according to their species (so all <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> have the opportunity to learn <a href="Ram" class="wikilink" title="Ram">Ram</a> at level 4 and <a href="Mudslide" class="wikilink" title="Mudslide">Mudslide</a> at level 7, for example.)
+Each tuxemon learns techniques at certain levels according to their species (so all <a href="Rockitten" class="wikilink" title="Rockitten">Rockitten</a> have the opportunity to learn <a href="Ram" class="wikilink" title="Ram">Ram</a> at level 1 and <a href="Mudslide" class="wikilink" title="Mudslide">Mudslide</a> at level 4, for example.)
 
 A tuxemon can also learn techniques through other ways, most notably by having a technique teaching <a href="Item" class="wikilink" title="Item">Item</a> used on them.
 
@@ -23,7 +23,7 @@ A tuxemon can also learn techniques through other ways, most notably by having a
 
 Accuracy (0 to 100): Accuracy is the chance of the technique succeeding.
 
-Potency (0 to 100; only for technqiues with a User or Target Condition, or both): Potency is the chance of the conditions being applied.
+Potency (0 to 100; only for techniques with a User or Target Condition, or both): Potency is the chance of the conditions being applied.
 
 User Condition: The condition that the user receives (if Potency is successful)
 
@@ -35,7 +35,7 @@ Each technique has a "Recharge" value, which is how frequently it can be used. A
 
 ### Elements
 
-Most techniques have a single <a href="Type" class="wikilink" title="Types">Types</a>, drawn from the same types as tuxemon (so there are <a href="Earth" class="wikilink" title="Earth">Earth</a> tuxemon and <a href="Earth" class="wikilink" title="Earth">Earth</a> techniques, for example.)
+Most techniques have a single <a href="Type" class="wikilink" title="Type">Type</a>, drawn from the same types as tuxemon (so there are <a href="Earth" class="wikilink" title="Earth">Earth</a> tuxemon and <a href="Earth" class="wikilink" title="Earth">Earth</a> techniques, for example.)
 
 A few rare techniques have two types.
 

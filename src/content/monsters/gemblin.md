@@ -7,7 +7,7 @@ sexes:
 - Neuter
 stages:
 - Basic
-blurb: They often hide themselves in large piles of treasure to lure people to it, before trying to bite off their fingers for a tasy snack! They are blind, and rely on their acute sense of smell to sniff out their food.
+blurb: They often hide themselves in large piles of treasure to lure people to it, before trying to bite off their fingers for a tasty snack! They are blind, and rely on their acute sense of smell to sniff out their food.
 sources:
 - TheBritanniaRegion
 first_url: https://thebritanniaregion.deviantart.com/journal/Fakemon-for-Sale-680318198

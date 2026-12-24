@@ -24,7 +24,7 @@ wiki_title: Creature
 
 The question of whether real-world animals exist, and the related question of whether tuxemon are eaten as food by people, has been considered on the forums. Tentative agreement was that real-world animals do not exist, and that tuxemon are eaten at least by other tuxemon, and probably by people as well.
 
-<a href="Scoop" class="wikilink" title="Scoop">Scoop</a>, one of the villainous corporations in the main story, runs a factory farm, but it is not clear if this is just for milk and eggs, or for meat as well. However, for economic reason of cost, it is likely that killing occurs anyway (in the farm or elsewhere), as too much decreasing production of milk and eggs make less economically viable to continue to support life of exploited creatures.
+<a href="Scoop" class="wikilink" title="Scoop">Scoop</a>, one of the villainous corporations in the main story, runs a factory farm, but it is not clear if this is just for milk and eggs, or for meat as well. However, for economic reasons of cost, it is likely that killing occurs anyway (in the farm or elsewhere), as too much decreasing production of milk and eggs make less economically viable to continue to support life of exploited creatures.
 
 ## Expansion
 

@@ -69,4 +69,4 @@ contributors:
 wiki_title: Beluby
 ---
 
-A small, aquatic Tuxemon resembling a beluga whale. Despite its innocence appearance, BELUBY is surprisingly agile and can leap out of the water to catch prey.
+A small, aquatic Tuxemon resembling a beluga whale. Despite its innocent appearance, BELUBY is surprisingly agile and can leap out of the water to catch prey.
