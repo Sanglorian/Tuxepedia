@@ -38,7 +38,7 @@ sources:
 - HippasusTwo
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Back and face sprites by HippasusTwo. Earlier face sprites by Jaskrendix.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Back and face sprites by HippasusTwo. Earlier face sprites by Jaskrendix.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: eskipup
 name_origin: '*hound* + *ice*'

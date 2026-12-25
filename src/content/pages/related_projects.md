@@ -13,7 +13,7 @@ wiki_title: Related Projects
 
 ## RavaR
 
-GPL 3.0 licence
+GPL 3.0 license
 
 Uses a lot of <a href="Open_Game_Art" class="wikilink" title="Open Game Art">Open Game Art</a> assets. However, the monster art is proprietary.
 
@@ -117,7 +117,7 @@ An art project with numbered monsters.
 
 <a href="Catch_Challenger" class="wikilink" title="Catch Challenger">Catch Challenger</a> is a contributor to the Tuxemon project, as we are using some of their open source assets.
 
-*Licence:* GPL3 (code); GPL3, CC BY, LGPL (datapack)
+*License:* GPL3 (code); GPL3, CC BY, LGPL (datapack)
 
 ![](/files/Conileaf%20Back.png "Conileaf_Back.png") ![](/files/Coleorus%20front.png "Coleorus_front.png") ![](/files/Cervix%20front.png "Cervix_front.png") ![](/files/Elostorm%20Front%2064px.png "Elostorm_Front_64px.png") ![](/files/Galnec%20front.png "Galnec_front.png")
 
@@ -139,7 +139,7 @@ An art project with numbered monsters.
 
 <a href="OPMon" class="wikilink" title="OPMon">OPMon</a> is a contributor to the Tuxemon project, as we use some of their open source assets.
 
-The code is under GNU GPL 3.0 and the art is under CC BY-SA 4.0 ([licence details](https://github.com/cyrioncentori/OpMon/blob/master/LICENSE.md)). Original music is also under CC BY-SA 4.0 ([see here](https://github.com/cyrioncentori/OpMon/tree/master/Resources/Musics)).
+The code is under GNU GPL 3.0 and the art is under CC BY-SA 4.0 ([license details](https://github.com/cyrioncentori/OpMon/blob/master/LICENSE.md)). Original music is also under CC BY-SA 4.0 ([see here](https://github.com/cyrioncentori/OpMon/tree/master/Resources/Musics)).
 
 ![](/files/36-1%2064px.png "36-1_64px.png") ![](/files/37-1%2096px.png "37-1_96px.png") ![](/files/Gouachtiti%20front%2064.png "Gouachtiti_front_64.png") ![](/files/Magmortis%20face.png "Magmortis_face.png") ![](/files/Calcinours%20face.png "Calcinours_face.png")
 
@@ -147,7 +147,7 @@ The code is under GNU GPL 3.0 and the art is under CC BY-SA 4.0 ([licence detail
 - [Main site](http://opmon-game.ga)
 - [Website Github](https://github.com/OpMonTeam/OpMon-Website) (CC BY)
 - [Original Game Github](https://github.com/OpMonTeam/OpMon) (GPL or CC BY-SA)
-- [Godot Remake Github](https://github.com/OpMonTeam/OpMon-Godot) (licence not specified)
+- [Godot Remake Github](https://github.com/OpMonTeam/OpMon-Godot) (license not specified)
 - [Github wiki](https://github.com/OpMonTeam/OpMon/wiki)
 
 ### Details
@@ -180,7 +180,7 @@ Friends with Monsters had five types: Earth, Water, Fire, Air and Light (or Ener
 
 ## Monster Trainer RL
 
-A monster catching roguelike with procedurally generated maps. The creator has confirmed that it is under the MIT Licence.
+A monster catching roguelike with procedurally generated maps. The creator has confirmed that it is under the MIT License.
 
 - [Play online](http://slashie.net/mtrl/)
 - [Github](https://github.com/slashman/monster-trainer-rl)
@@ -230,4 +230,4 @@ A planned open source Pokemon-style RPG maker.
 
 ### PhoenixDex
 
-[A collection of fakemon](http://phoenixdex.alteredorigin.net/) under a Creative Commons Attribution-NonCommercial licence.
+[A collection of fakemon](http://phoenixdex.alteredorigin.net/) under a Creative Commons Attribution-NonCommercial license.

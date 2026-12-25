@@ -36,7 +36,7 @@ gender_weights:
 sources:
 - Sanglorian
 - princess-phoenix
-source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us. Front and back sprites by princess-phoenix. Alternative back sprite by Sanglorian. Face sprites tweaked by Sanglorian from the front sprite.
+source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported license for us. Front and back sprites by princess-phoenix. Alternative back sprite by Sanglorian. Face sprites tweaked by Sanglorian from the front sprite.
 first_url: http://princess-phoenix.deviantart.com/art/Squirrelish-Creature-340146426
 spyder_campaign: N/A
 techniques:

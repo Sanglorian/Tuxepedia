@@ -13,15 +13,15 @@ Safe to run again whenever the game changes. What it does:
   another page has that name. Environments the game no longer has are reported, not deleted.
 - Backgrounds: each of the game's gfx/ui/combat backgrounds becomes a file
   "<Name> background (256px).png", kind Background, size <width>px, illustrating every
-  environment that uses it. Its credit and licence come from the game's ATTRIBUTIONS.md;
+  environment that uses it. Its credit and license come from the game's ATTRIBUTIONS.md;
   for a background not listed there, from the wiki's older picture of it.
 - Island sheets: each of the game's gfx/ui/island_sheet files becomes a file
   "<Name> island sheet.png", kind Island Sheet, illustrating the island sheets whose
   wiki islands are the same art (compared pixel by pixel, ignoring padding). Its credit and
-  licence come from those wiki islands. A sheet that matches none is reported and skipped.
+  license come from those wiki islands. A sheet that matches none is reported and skipped.
 
 A file the wiki already has is refreshed (picture, size, what it illustrates); its credit,
-licence, description and status are left as they are, since people may have corrected them.
+license, description and status are left as they are, since people may have corrected them.
 """
 import argparse
 import re
@@ -40,7 +40,7 @@ FILES = ROOT / "public/files"
 ENVS = CONTENT / "environments"
 MARK = "From the game: "   # how a file this tool made says where it came from
 
-LICENCES = {"CC-0 1.0": "CC0-1.0", "CC0 1.0": "CC0-1.0", "CC-BY-SA 4.0": "CC-BY-SA-4.0",
+LICENSES = {"CC-0 1.0": "CC0-1.0", "CC0 1.0": "CC0-1.0", "CC-BY-SA 4.0": "CC-BY-SA-4.0",
             "CC BY-SA 4.0": "CC-BY-SA-4.0", "CC-BY-SA 3.0": "CC-BY-SA-3.0", "CC-BY 4.0": "CC-BY-4.0",
             "CC BY 4.0": "CC-BY-4.0", "CC-BY 3.0": "CC-BY-3.0", "CC BY 3.0": "CC-BY-3.0"}
 
@@ -158,7 +158,7 @@ def attributions(game: Path) -> dict[str, dict]:
         names += re.findall(r'sprite by \["?([^\]"]+?)"?\]', flat)
         names += re.findall(r'from the \["([^"]+)"\]', flat)
         credits = list(dict.fromkeys(people.get(slugify(n), n.strip()) for n in names))
-        lic = [LICENCES[t] for t in re.findall(r"\[([^\]]+)\]\(https://creativecommons", flat) if t in LICENCES]
+        lic = [LICENSES[t] for t in re.findall(r"\[([^\]]+)\]\(https://creativecommons", flat) if t in LICENSES]
         out[name.group(1)] = {"credits": credits, "license": lic[-1] if lic else None,
                               "text": re.sub(r"^\* ", "", flat)}
     return out
@@ -187,7 +187,7 @@ class Importer:
                 shutil.copyfile(src, dst)
 
     def file_entry(self, src: Path, name: str, illustrates: dict, kinds: list, sizes: list,
-                   credits: list, licence, description: str) -> bool:
+                   credits: list, license, description: str) -> bool:
         """Create or refresh one file's details. False if the name belongs to someone else's file."""
         meta = meta_path(name)
         old = load(meta) if meta.exists() else None
@@ -203,7 +203,7 @@ class Importer:
         d["illustrates"] = il
         if old is None:
             d.update({"kinds": kinds, "sizes": sizes, "status": "main", "credits": credits,
-                      "license": licence, "description": description})
+                      "license": license, "description": description})
         d.update({"mime": "image/png", "bytes": src.stat().st_size, "width": im.width, "height": im.height})
         order = ["file", "illustrates", "kinds", "sizes", "status", "credits", "license", "description"]
         d = {**{k: d[k] for k in order if k in d}, **{k: v for k, v in d.items() if k not in order}}
@@ -268,7 +268,7 @@ class Importer:
                     self.report.append(f"skipped {src.name}: no credit in ATTRIBUTIONS.md or on the wiki")
                     continue
                 credits, lic = older.get("credits") or [], older["license"]
-                desc = (f"{MARK}`mods/tuxemon/{rel}`.\n\nNot in the game's ATTRIBUTIONS.md: credit and licence "
+                desc = (f"{MARK}`mods/tuxemon/{rel}`.\n\nNot in the game's ATTRIBUTIONS.md: credit and license "
                         f"as for the older version, [{older['file'].removeprefix('/files/')}]({quote(older['file'])}).")
             self.file_entry(src, name, {"environments": ids}, ["Background"], [f"{w}px"], credits, lic, desc)
 
@@ -297,10 +297,10 @@ class Importer:
             credits = list(dict.fromkeys((back[1].get("credits") or []) + (front[1].get("credits") or [])))
             lic = back[1].get("license") or front[1].get("license")
             if back[1].get("license") != front[1].get("license"):
-                self.report.append(f"check {src.name}: its islands have different licences; used {lic}")
+                self.report.append(f"check {src.name}: its islands have different licenses; used {lic}")
             desc = (f"{MARK}`mods/tuxemon/gfx/ui/island_sheet/{src.name}`. The back island (left) is the same art as "
                     f"[{back[0]}](/files/{quote(back[0])}), the front island (right) as [{front[0]}](/files/{quote(front[0])}); "
-                    "credit and licence as for those.")
+                    "credit and license as for those.")
             self.file_entry(src, name, {"island_sheets": sheets}, ["Island Sheet"], [], credits, lic, desc)
 
     def run(self):

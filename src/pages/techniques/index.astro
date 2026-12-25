@@ -1,6 +1,7 @@
 ---
 import ListCategoryText from '../../components/ListCategoryText.astro';
 // List of techniques, with the columns the wiki's list uses, plus filters.
+import { elementBadges } from '../../lib/elements';
 import Base from '../../layouts/Base.astro';
 import SectionGuide from '../../components/SectionGuide.astro';
 import { allMonsters, allTechniques, learnedBy, techniqueUrl, url, pct, animation } from '../../lib/wiki';
@@ -50,7 +51,7 @@ const filters = [
               <td class="muted">{d.txmn_id ?? ''}</td>
               <td class="card-corner">{anim && <img class="px" src={anim} alt="" width="40" height="40" loading="lazy" />}</td>
               <td><a href={techniqueUrl(t.id)}>{d.title}</a></td>
-              <td>{d.sub_elements.join(', ')}</td>
+              <td><Fragment set:html={elementBadges(d.sub_elements)} /></td>
               <td>{d.category.join(', ')}</td>
               <td>{d.tags.join(', ')}</td>
               <td>{pct(d.accuracy)}</td>

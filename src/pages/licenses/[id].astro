@@ -1,8 +1,8 @@
 ---
-// The files under one licence. Under the wiki-wide licence, says which files state it themselves.
+// The files under one license. Under the wiki-wide license, says which files state it themselves.
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { url, pageIndex, filePageUrl, LICENCE_NAMES, WIKI_LICENCE, isWikiWide } from '../../lib/wiki';
+import { url, pageIndex, filePageUrl, LICENSE_NAMES, WIKI_LICENSE, isWikiWide } from '../../lib/wiki';
 
 export async function getStaticPaths() {
   const files = await getCollection('files');
@@ -13,8 +13,8 @@ const { k } = Astro.props;
 const files = (await getCollection('files')).filter((f) => f.data.license === k)
   .sort((a, b) => a.data.file.localeCompare(b.data.file));
 const pages = await pageIndex();
-const [name, text] = LICENCE_NAMES[k] ?? [k];
-const wide = k === WIKI_LICENCE;
+const [name, text] = LICENSE_NAMES[k] ?? [k];
+const wide = k === WIKI_LICENSE;
 ---
 <Base title={name} search={false}>
   <h1>{name} <span class="muted">({files.length})</span></h1>

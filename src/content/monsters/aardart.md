@@ -41,7 +41,7 @@ sources:
 - Josepharaoh99
 - Sanglorian
 - Magic-Purple-Hermit
-source_explanation: Released under a Creative Commons Attribution-ShareAlike 3.0 licence in 2010 on DeviantArt. Original design, sprites and name by Magic-Purple-Hermit. Sprites tweaked by Sanglorian. Face sprites by josepharaoh99. Magic-Purple-Hermit would like to be told if the creature is used.
+source_explanation: Released under a Creative Commons Attribution-ShareAlike 3.0 license in 2010 on DeviantArt. Original design, sprites and name by Magic-Purple-Hermit. Sprites tweaked by Sanglorian. Face sprites by josepharaoh99. Magic-Purple-Hermit would like to be told if the creature is used.
 first_url: http://magic-purple-hermit.deviantart.com/art/Aardvark-Fakemon-155672307
 evolves_from: aardorn
 spyder_campaign: Found in the wild on Route 7. Used by trainers in Route 5 and Route 7.

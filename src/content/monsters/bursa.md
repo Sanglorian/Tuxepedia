@@ -8,7 +8,7 @@ gender_weights:
 sources:
   - Josepharaoh99
   - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites by josepharaoh99.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites by josepharaoh99.
 species: Too Hot
 evolves_from: ''
 name_origin: ''

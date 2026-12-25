@@ -34,7 +34,7 @@ gender_weights:
   female: 0.5
 sources:
 - princess-phoenix
-source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us.
+source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported license for us.
 first_url: http://princess-phoenix.deviantart.com/art/Merlicun-340144534
 spyder_campaign: N/A
 evolutions:

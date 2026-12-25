@@ -15,7 +15,7 @@ sexes:
 - Male
 - Female
 stages:
-- Stage2
+- Stage1
 terrains:
 - Desert
 blurb: It is said that in ancient times, it did battle with the Sun and was worshiped. Now no one knows how to summon it.

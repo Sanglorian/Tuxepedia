@@ -14,7 +14,7 @@ sexes:
 - Male
 - Female
 stages:
-- Standalone
+- Basic
 blurb: It nibbles on RINOCEREED, clearing away dead skin, moss and weeds.
 height_cm: 150
 weight_kg: 180

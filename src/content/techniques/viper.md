@@ -1,7 +1,7 @@
 ---
 title: Viper
 txmn_id: 154
-blurb: The user launches a volley of sharp, wooden darts with incredible speed and accuracy.
+blurb: The user launches a volley of sharp, wooden darts.
 completed:
 - Complete
 category:

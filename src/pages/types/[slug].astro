@@ -11,6 +11,7 @@ import { sorted, sprite, url, slugify, typeUrl, monsterUrl, allMonsters, filesWh
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
 import { variantsForElement } from '../../lib/variants';
+import { elementBadges } from '../../lib/elements';
 import { allForms } from '../../lib/forms';
 
 export async function getStaticPaths() {
@@ -26,6 +27,7 @@ const edit = url(`/admin/#/collections/types/entries/${t.id}`);
 const link = (n: string) => { const x = all.find((o) => o.id === slugify(n)); return { title: x?.data.title ?? n, href: x ? typeUrl(x.id) : undefined }; };
 const pointingHere = (field: 'generative_type' | 'overcoming_type' | 'more_damage_against' | 'less_damage_against') =>
   all.filter((o) => o.data[field].some((n) => slugify(n) === t.id)).map((o) => ({ title: o.data.title, href: typeUrl(o.id) }));
+const badges = (names: string[]) => (names.length ? { html: elementBadges(names, { link: true }) } : '');
 const icons = ['12px', '24px', '32px', '64px'].map((s) => sprite(t, `main-sprite-${s}`) ?? sprite(t, `icon-${s}`)).filter(Boolean) as string[];
 const altSprites = await filesWhere(t.id, ['Main Sprite', 'Alternative']);
 // Members: monsters in "Category:<Type> (element)", i.e. with this sub-element.
@@ -41,11 +43,11 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
   <h1>{d.title}</h1>
   <NeedsFixing items={needsFixing('types', t)} edit={edit} />
 
-  <StatsBox title={`<a href="${thirteenHref}">Thirteen-Element System</a>`} rows={[
-    ['Does more damage against', d.more_damage_against.map(link)],
-    ['Does less damage against', d.less_damage_against.map(link)],
-    ['Takes more damage from', pointingHere('more_damage_against')],
-    ['Takes less damage from', pointingHere('less_damage_against')],
+  <StatsBox elements={[d.title]} title={`<a href="${thirteenHref}">Thirteen-Element System</a>`} rows={[
+    ['Does more damage against', badges(d.more_damage_against)],
+    ['Does less damage against', badges(d.less_damage_against)],
+    ['Takes more damage from', badges(pointingHere('more_damage_against').map((x) => x.title))],
+    ['Takes less damage from', badges(pointingHere('less_damage_against').map((x) => x.title))],
   ]} />
 
   {icons.length > 0 && <p class="icons">{icons.map((src) => <FileImg src={src} />)}</p>}
@@ -59,9 +61,9 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
       <thead><tr><th>Name</th><th>Main image</th><th>Front sprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{done.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
-          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" data-cap="96" />}</td>
           <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
-          <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
+          <td><Fragment set:html={elementBadges(m.data.sub_elements)} /></td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
       ))}</tbody>
     </table>
   )}
@@ -74,9 +76,9 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
       <thead><tr><th>Name</th><th>Main image</th><th>Front sprite</th><th>Element</th><th>Species</th><th>Blurb</th></tr></thead>
       <tbody>{todo.map((m) => (
         <tr><td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
-          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" />}</td>
+          <td class="card-art">{art(m) && <img class="px cell" src={art(m)} alt="" loading="lazy" data-cap="96" />}</td>
           <td>{front(m) && <img class="px cell" src={front(m)} alt="" loading="lazy" />}</td>
-          <td>{m.data.sub_elements.join(', ')}</td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
+          <td><Fragment set:html={elementBadges(m.data.sub_elements)} /></td><td>{m.data.species}</td><td class="small">{m.data.blurb}</td></tr>
       ))}</tbody>
     </table>
   )}
@@ -104,6 +106,7 @@ const forms = (await allForms()).filter((f) => f.sub_elements.some((e) => slugif
   .vicon { width:24px; height:24px; object-fit:contain; vertical-align:middle; margin-right:.3rem; }
   .icons img { margin-right:.75rem; vertical-align:bottom; }
   .cell { width:48px; height:48px; object-fit:contain; }
+  .card-art .cell { width:auto; height:auto; max-width:96px; max-height:96px; }
   .small { font-size:.85rem; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
 </style>

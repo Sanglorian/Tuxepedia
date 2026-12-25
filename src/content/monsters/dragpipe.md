@@ -12,7 +12,7 @@ stages:
 - Stage1
 height_cm: 180
 weight_kg: 80
-catch_rate: 0.6
+catch_rate: 60
 tags:
 - Tongue
 - Universal

@@ -3,12 +3,13 @@
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
+import { elementBadges } from '../../lib/elements';
 import StatsBox from '../../components/StatsBox.astro';
 import { gameRows } from '../../lib/gameFields';
 import LangTable from '../../components/LangTable.astro';
 import Credits from '../../components/Credits.astro';
 import NeedsFixing from '../../components/NeedsFixing.astro';
-import { allMonsters, allTechniques, learnedBy, url, monsterUrl, pct, animation, sprite, linker, pageIndex } from '../../lib/wiki';
+import { allMonsters, allTechniques, learnedBy, url, monsterUrl, pct, animation, sprite, pageIndex } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { needsFixing } from '../../lib/slots';
@@ -25,10 +26,9 @@ export async function getStaticPaths() {
 const { t, users } = Astro.props;
 const d = t.data;
 const md = await markdown();
-const [typePage, links] = await Promise.all([linker('types'), effectLinks()]);
+const links = await effectLinks();
 const sfxSrc = sprite(t, 'call-main');
 const edit = url(`/admin/#/collections/techniques/entries/${t.id}`);
-const ln = (vals: string[], f: (v: string) => { href: string } | undefined) => vals.map((v) => ({ title: v, href: f(v)?.href }));
 // Effects and usage conditions, one per line. Power, potency and healing power show in the effect
 // lines that use them; power gets a row of its own only when no effect line shows it.
 const lines = (xs: string[]) => (xs.length ? { html: xs.join('<br />') } : undefined);
@@ -44,11 +44,12 @@ const placeOf = await pageIndex();
   <NeedsFixing items={needsFixing('techniques', t)} edit={edit} />
   {d.internal && <p class="internal muted"><strong>Internal technique</strong> (not in the <a href={url('/techniques/')}>technique list</a>)</p>}
 
-  <StatsBox title={`${d.title} (Tuxemon Episode 1)`} images={[{ src: animation(t), alt: `${d.title} animation` }]} rows={[
+  <div class="opening">
+  <StatsBox elements={d.sub_elements} title={`${d.title} (Tuxemon Episode 1)`} images={[{ src: animation(t), alt: `${d.title} animation` }]} rows={[
     ['ID', d.txmn_id],
     ['Is completed?', d.completed.join(', ')],
     [{ title: 'Attack Category', href: url('/pages/attack_category/') }, d.category.join(', ')],
-    ['Element(s)', ln(d.sub_elements, typePage)],
+    ['Element(s)', d.sub_elements.length ? { html: elementBadges(d.sub_elements, { link: true }) } : ''],
     ['Sound effect', sfxSrc ? { html: `<audio controls preload="none" src="${sfxSrc}"></audio>` } : ''],
     [{ title: 'Technique Family', href: url('/pages/technique_family/') }, d.family.join(', ')],
     [{ title: 'Tags', href: url('/pages/tags/') }, d.tags.join(', ')],
@@ -66,6 +67,7 @@ const placeOf = await pageIndex();
   ]} />
 
   {d.blurb && <p class="blurb"><em>{d.blurb}</em></p>}
+  </div>
   <Fragment set:html={md(t.body)} />
 
   {taughtBy.length > 0 && <><h2>Items that teach it</h2>

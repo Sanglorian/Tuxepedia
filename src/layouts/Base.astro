@@ -44,6 +44,19 @@ const menus = await sectionMenus();
     body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif; }
     a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.15em; }
     a:hover { text-decoration-thickness:2px; }
+    /* Links are underlined in running text; in tables, boxes, headings and lists of pages, only on hover. */
+    main :is(table, h1, h2, h3, h4, figure, .crumbs, .connected, .sets, .prevnext, .page-meta, .ask-gallery, .ask-list) a:not(:hover) { text-decoration:none; }
+    /* An element: its icon and name on its colour (lib/elements.ts). */
+    .el { display:inline-flex; align-items:center; gap:.25rem; padding:.05rem .5rem .05rem .35rem; border-radius:999px; font-size:.85em; line-height:1.5; white-space:nowrap; vertical-align:middle;
+      color:var(--fg); text-decoration:none; background:color-mix(in srgb, var(--el, var(--line)) 22%, var(--card)); border:1px solid color-mix(in srgb, var(--el, var(--line)) 60%, var(--card)); }
+    a.el:hover { background:color-mix(in srgb, var(--el, var(--line)) 40%, var(--card)); }
+    .el small { color:var(--muted); font-size:.9em; }
+    .els { display:inline-flex; flex-wrap:wrap; gap:.2rem .3rem; vertical-align:middle; }
+    /* A section folded until its heading is clicked. */
+    .fold > summary { cursor:pointer; }
+    .fold > summary h2 { display:inline-block; margin:.8rem 0; border:0; }
+    /* Art drawn on white is glaring on a dark page. */
+    @media (prefers-color-scheme: dark) { .statsbox .thumb, td.card-art img { filter:brightness(.85); border-radius:8px; } }
     h1, h2, h3, h4 { font-family:var(--heading); font-weight:600; line-height:1.2; letter-spacing:.005em; }
     h1 { font-size:2.2rem; }
     main h2 { padding-bottom:.25rem; border-bottom:1px solid var(--line); }
@@ -266,7 +279,9 @@ const menus = await sectionMenus();
       };
       const natives = [];
       const check = (img) => {
-        if (img.naturalWidth && img.naturalWidth <= MAX && img.naturalHeight <= MAX) {
+        // An image can set a lower limit (data-cap), above which it's scaled down by its own styles.
+        const max = Number(img.dataset.cap) || MAX;
+        if (img.naturalWidth && img.naturalWidth <= max && img.naturalHeight <= max) {
           img.classList.add('native');
           natives.push(img);
           size(img);

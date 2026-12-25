@@ -25,7 +25,7 @@ sources:
 - Jaskrendix
 source_explanation: Designed and sprited by Georg Eckert. Front sprites by Jaskrendix.
 evolves_from: spreye
-name_origin: '*spring* + *eye*'
+name_origin: '*butterfly* + *eye*'
 techniques:
 - technique: Eyebite
   level: 1

@@ -33,7 +33,7 @@ gender_weights:
 sources:
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Back sprites by Sanglorian. Face sprites tweaked by Sanglorian.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Back sprites by Sanglorian. Face sprites tweaked by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*shy* + *bulb*'
 spyder_campaign: Found in the wild in Dryad's Grove, Route 3 and Side Route A. Used by trainers in Citypark, Greenwash HQ, Mansion, Route 4, Route 6 and Side Route A.

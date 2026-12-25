@@ -2,6 +2,7 @@
 // Condition page (Template:Condition).
 import { markdown } from '../../lib/render';
 import { gameRows } from '../../lib/gameFields';
+import { elementBadges } from '../../lib/elements';
 import Base from '../../layouts/Base.astro';
 import PageCategories from '../../components/PageCategories.astro';
 import FileGallery from '../../components/FileGallery.astro';
@@ -81,7 +82,7 @@ const rows: [string, string | number | null | undefined][] = [
             <td>{a && <img class="px" src={a} alt="" width="32" height="32" loading="lazy" />}</td>
             <td><a href={techniqueUrl(t.id)}>{t.data.title}</a></td>
             <td>{to === 'user' ? 'User' : 'Target'}</td>
-            <td>{t.data.sub_elements.join(', ')}</td>
+            <td><Fragment set:html={elementBadges(t.data.sub_elements)} /></td>
           </tr>); })}
       </tbody>
     </table>

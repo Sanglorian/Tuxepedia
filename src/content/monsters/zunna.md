@@ -33,7 +33,7 @@ gender_weights:
 sources:
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites by Sanglorian.
+source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Zunna-Fakemon-448560486
 spyder_campaign: Used by trainers in Route 6, Scoop HQ and Tunnel. Traded in Candy Town.
 techniques:

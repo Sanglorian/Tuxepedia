@@ -36,7 +36,7 @@ gender_weights:
 sources:
 - Lanea Zimmerman
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian. Overland sprites by Lanea Zimmerman.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian. Overland sprites by Lanea Zimmerman.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: pipis
 name_origin: '*pipistrelle* (a type of bat)'

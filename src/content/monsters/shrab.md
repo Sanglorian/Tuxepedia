@@ -43,7 +43,7 @@ sources:
 - Sanglorian
 source_explanation: Designed and sprited by Georg Eckert. Resized by Sanglorian. Front and back sprites by HippasusTwo. Face sprites by Jaskrendix.
 evolves_from: sheye
-name_origin: '*shell* + *eye*'
+name_origin: '*shell* + *crab*'
 techniques:
 - technique: Flood
   level: 1

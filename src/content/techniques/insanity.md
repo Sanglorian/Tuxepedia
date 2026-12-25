@@ -1,7 +1,7 @@
 ---
 title: Insanity
 txmn_id: 130
-blurb: The user becomes consumed by rage, increasing its power.
+blurb: The user becomes consumed by rage.
 completed:
 - Complete
 category:

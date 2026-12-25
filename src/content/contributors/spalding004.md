@@ -2,7 +2,7 @@
 title: Spalding004
 main_website: http://spalding004.deviantart.com
 contributor_types:
-- Released works under a free and open licence
+- Released works under a free and open license
 contributors:
 - Sanglorian
 - ShadowApex

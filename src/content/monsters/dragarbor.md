@@ -37,7 +37,7 @@ gender_weights:
   female: 0.5
 sources:
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Sprites tweaked by Sanglorian and HippasusTwo.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Sprites tweaked by Sanglorian and HippasusTwo.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: sapragon
 name_origin: '*dragon* + *arbor*'

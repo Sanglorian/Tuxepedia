@@ -14,7 +14,7 @@ blurb: 'It''s always ravenous.
   Never let your fingers near its mouth...'
 height_cm: 60
 weight_kg: 5
-catch_rate: 1
+catch_rate: 100
 fusion_first: Egg
 fusion_second: mile
 sources:

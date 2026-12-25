@@ -19,7 +19,7 @@ fusion_first: Renai
 fusion_second: prans
 sources:
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*renaissance* ("rebirth") + *prisme* ("prism"). This reflects the Tuxemon''s connection to ancient art and its ability to refract light with its marble-like body.'
 design_origin: Inspired by classical marble statues.

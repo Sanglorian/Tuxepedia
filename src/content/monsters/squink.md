@@ -34,7 +34,7 @@ gender_weights:
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Design and front sprite by Spalding004. Back and face spries by Jaskrendix, based on the front sprite.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Design and front sprite by Spalding004. Back and face spries by Jaskrendix, based on the front sprite.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: Presumably, *squid* + *ink*
 spyder_campaign: Found in Flower City (Petshop). Used by trainers in Route 7. Fished with the Fishing Rod and Neptune.

@@ -1,5 +1,6 @@
 ---
 // Creature Progress Tracker: every unfinished monster, with what it still needs.
+import { elementBadges } from '../lib/elements';
 import Base from '../layouts/Base.astro';
 import { allMonsters, isComplete, isThreat, sprite, thumb, call, url, monsterUrl, CORE_SPRITES } from '../lib/wiki';
 
@@ -27,7 +28,7 @@ const edit = (id: string) => url(`/admin/#/collections/monsters/entries/${id}`);
             <tr>
               <td><a href={monsterUrl(m.id)}>{m.data.title}</a></td>
               <td>{thumb(m) ? <img class="px" src={thumb(m)} alt="" width="48" height="48" loading="lazy" /> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>
-              <td>{m.data.sub_elements.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
+              <td>{m.data.sub_elements.length ? <Fragment set:html={elementBadges(m.data.sub_elements)} /> : <a class="miss" href={edit(m.id)}>Missing</a>}</td>
               <td>{m.data.stages.join(', ') || <a class="miss" href={edit(m.id)}>Missing</a>}</td>
               {CORE_SPRITES.map((s) => {
                 const p = sprite(m, s.role);

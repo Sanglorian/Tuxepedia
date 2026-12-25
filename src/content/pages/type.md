@@ -64,7 +64,7 @@ There are **eight type triangles**, where **type A** is strong against **type B*
 
 #### Reciprocal Triangles
 
-Four of these triangles are **reciprocal**, meaning the reverse direction consistently results in a weakness (x0.5 damage). These cycles are symmetrical and easy to memorize:
+Four of these triangles are **reciprocal**, meaning the reverse direction has the same result for all three types (whether x0.5, x1 or x2 damage). These cycles are symmetrical and easy to memorize:
 
 - **Fire → Wood → Water:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
 - **Fire → Wood → Earth:** Each element deals x2 damage to the next. In reverse, each deals x0.5 damage.
@@ -79,7 +79,7 @@ These cycles reflect thematic contrasts drawn from each element’s physical and
 
 #### Non-Reciprocal Triangles
 
-The remaining four triangles are **non-reciprocal**: each element deals x2 damage to the next, but the reverse direction does **not consistently result in x0.5 damage**. These are directional and asymmetrical:
+The remaining four triangles are **non-reciprocal**: each element deals x2 damage to the next, but the reverse direction does **not have the same result for all three types**. These are directional and asymmetrical:
 
 - **Metal → Earth → Fire**
 - **Lightning → Metal → Earth**

@@ -2,7 +2,7 @@
 title: Isaiah658
 main_website: https://opengameart.org/users/isaiah658
 contributor_types:
-- Released works under a free and open licence
+- Released works under a free and open license
 contributors:
 - Sanglorian
 wiki_title: Isaiah658

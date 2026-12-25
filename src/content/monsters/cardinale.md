@@ -41,7 +41,7 @@ gender_weights:
 sources:
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design by Spalding004. Sprites by Spalding004. Back sprite by Sanglorian.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design by Spalding004. Sprites by Spalding004. Back sprite by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Cardiling-Fakemon-Sprite-337509777
 evolves_from: cardiwing
 spyder_campaign: Used by a trainer in Hospital.

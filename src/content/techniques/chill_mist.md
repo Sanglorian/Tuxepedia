@@ -1,7 +1,7 @@
 ---
 title: Chill Mist
 txmn_id: 77
-blurb: The user releases a freezing mist that lowers the opponent's stats.
+blurb: The user releases a freezing mist.
 completed:
 - Complete
 category:

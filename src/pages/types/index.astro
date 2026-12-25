@@ -1,5 +1,6 @@
 ---
 import ListCategoryText from '../../components/ListCategoryText.astro';
+import { elementBadges } from '../../lib/elements';
 import SimpleList from '../../components/SimpleList.astro';
 import { sorted, sprite, typeUrl } from '../../lib/wiki';
 const ts = await sorted('types');
@@ -11,8 +12,8 @@ const ts = await sorted('types');
       { text: t.data.title, href: typeUrl(t.id) },
       { img: sprite(t, 'main-sprite-24px') ?? sprite(t, 'main-sprite-32px') ?? sprite(t, 'icon-24px') },
       { text: t.data.present_in.join(', ') },
-      { text: t.data.more_damage_against.join(', '), small: true },
-      { text: t.data.less_damage_against.join(', '), small: true },
+      { html: elementBadges(t.data.more_damage_against) },
+      { html: elementBadges(t.data.less_damage_against) },
     ],
   }))}>
   <ListCategoryText slot="before" category="Type" />

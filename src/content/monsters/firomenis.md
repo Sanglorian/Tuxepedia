@@ -36,7 +36,7 @@ gender_weights:
   female: 0.5
 sources:
 - princess-phoenix
-source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us. Blurb by princess-phoenix.
+source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported license for us. Blurb by princess-phoenix.
 first_url: http://princess-phoenix.deviantart.com/art/Firomenis-340145234
 evolves_from: merlicun
 design_origin: Loosely based off of a pickleworm moth.

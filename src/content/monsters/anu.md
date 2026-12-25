@@ -39,7 +39,7 @@ gender_weights:
 sources:
 - Sanglorian
 - princess-phoenix
-source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported licence for us. Design and sprites by princess-phoenix. Face sprites tweaked by Sanglorian. Back sprite by Sanglorian.
+source_explanation: princess-phoenix has released Project Freemon under a Creative Commons Attribution-ShareAlike 3.0 Unported license for us. Design and sprites by princess-phoenix. Face sprites tweaked by Sanglorian. Back sprite by Sanglorian.
 first_url: http://princess-phoenix.deviantart.com/art/The-Anu-340145664
 name_origin: Anubis
 design_origin: Egyptian Jackal + Fox + Ancient God of the Dead

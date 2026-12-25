@@ -1,8 +1,8 @@
 ---
-// Every licence used by files, with how many are under each; each links to its list of files.
+// Every license used by files, with how many are under each; each links to its list of files.
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { url, LICENCE_NAMES, WIKI_LICENCE, licenceUrl, isWikiWide } from '../../lib/wiki';
+import { url, LICENSE_NAMES, WIKI_LICENSE, licenseUrl, isWikiWide } from '../../lib/wiki';
 
 const files = await getCollection('files');
 const counts = new Map<string, { all: number; wide: number; stated: number }>();
@@ -16,21 +16,21 @@ for (const { data: d } of files) {
 }
 const rows = [...counts].sort((a, b) => b[1].all - a[1].all || a[0].localeCompare(b[0]));
 const none = files.filter((f) => !f.data.license).length;
-const name = (k: string) => LICENCE_NAMES[k]?.[0] ?? k;
+const name = (k: string) => LICENSE_NAMES[k]?.[0] ?? k;
 ---
 <Base title="Licenses" search={false}>
   <h1>Licenses</h1>
-  <p>Wiki-wide license: <a href={licenceUrl(WIKI_LICENCE)}>{name(WIKI_LICENCE)}</a>, unless otherwise noted.</p>
+  <p>Wiki-wide license: <a href={licenseUrl(WIKI_LICENSE)}>{name(WIKI_LICENSE)}</a>, unless otherwise noted.</p>
   <table>
     <thead><tr><th>License</th><th>Files</th><th>Stated by the source</th><th>Wiki-wide license</th><th>License text</th></tr></thead>
     <tbody>
       {rows.map(([k, c]) => (
         <tr>
-          <td><a href={licenceUrl(k)}>{name(k)}</a></td>
+          <td><a href={licenseUrl(k)}>{name(k)}</a></td>
           <td>{c.all}</td>
           <td>{c.stated || ''}</td>
           <td>{c.wide || ''}</td>
-          <td>{LICENCE_NAMES[k]?.[1] && <a href={LICENCE_NAMES[k][1]}>Read</a>}</td>
+          <td>{LICENSE_NAMES[k]?.[1] && <a href={LICENSE_NAMES[k][1]}>Read</a>}</td>
         </tr>
       ))}
     </tbody>

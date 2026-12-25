@@ -5,7 +5,7 @@ types:
 sexes:
 - Neuter
 stages:
-- Standalone
+- Basic
 sources:
 - MobocraticEgoist
 first_url: https://www.reddit.com/r/Tuxemon/comments/51yber/timekeeper_family_sundail_andglass_anolog/

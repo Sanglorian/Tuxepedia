@@ -1,7 +1,7 @@
 ---
 title: Mystic Blending
 txmn_id: 139
-blurb: The user becomes one with its surroundings, healing itself.
+blurb: The user becomes one with its surroundings and its foe, healing itself.
 completed:
 - Complete
 category:

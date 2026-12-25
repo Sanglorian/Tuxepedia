@@ -34,6 +34,7 @@
 //   (trainers): genre. (files): category (all of them), any (at least one), text
 //   (words in the description).
 // format: gallery (default) | list | table | count. columns (tables): see COLUMNS.
+import { elementBadges } from './elements';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
 import { frameImg } from './sheets';
@@ -115,7 +116,7 @@ const COLUMNS: Record<string, [string, (m: Monster) => string]> = {
   name: ['Monster', (m) => link(monsterUrl(m.id), m.data.title)],
   species: ['Species', (m) => esc(m.data.species ?? '')],
   types: ['Types', (m) => esc(m.data.types.join(', '))],
-  elements: ['Elements', (m) => esc(m.data.sub_elements.join(', '))],
+  elements: ['Elements', (m) => elementBadges(m.data.sub_elements)],
   body_shape: ['Body shape', (m) => esc(m.data.body_shape.join(', '))],
   stage: ['Stage', (m) => esc(m.data.stages.join(', '))],
   fusion_first: ['Prefix', (m) => esc(m.data.fusion_first ?? '')],
@@ -152,7 +153,7 @@ function showTechniques(ctx: AskContext, a: Record<string, string>) {
   if (format === 'table') {
     const callCol = list(a.columns).includes('call');
     return table(['Technique', 'Element', 'Power', 'Accuracy', ...(callCol ? ['Call'] : [])], ts.map((t: Technique) => [
-      link(techniqueUrl(t.id), t.data.title), esc(t.data.sub_elements.join(', ')),
+      link(techniqueUrl(t.id), t.data.title), elementBadges(t.data.sub_elements),
       esc(t.data.power ?? ''), esc(pct(t.data.accuracy)), ...(callCol ? [audio(pick(t, 'call'))] : []),
     ]));
   }
@@ -423,7 +424,7 @@ function reservedTechniques(ctx: AskContext) {
     .map((v) => link(v.href, v.label) + (v.in_game === false ? ' (not yet in the game)' : v.obtain ? ` (${esc(v.obtain)})` : '')).join(', ');
   const anyItems = ts.some((t) => items(t));
   return table(['Technique', 'Element', 'Learned by', ...(anyItems ? ['Taught by'] : [])], ts.map((t) => [
-    link(techniqueUrl(t.id), t.data.title), esc(t.data.sub_elements.join(', ')),
+    link(techniqueUrl(t.id), t.data.title), elementBadges(t.data.sub_elements),
     together(users(t.id).map(({ monster: m, level, onEvolution }) => link(monsterUrl(m.id), m.data.title)
       + (onEvolution ? ' (on evolution)' : level != null ? ` (level ${level})` : '')).join(', ')),
     ...(anyItems ? [together(items(t))] : []),

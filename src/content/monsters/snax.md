@@ -15,7 +15,7 @@ stages:
 blurb: Each Snax has different partition drawn on the body. When it grows new notes appears.
 height_cm: 80
 weight_kg: 8
-catch_rate: 0.8
+catch_rate: 80
 tags:
 - Tongue
 - Universal

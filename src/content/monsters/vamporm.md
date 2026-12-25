@@ -36,7 +36,7 @@ gender_weights:
 sources:
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*vampire* + *worm*'
 spyder_campaign: Found in the wild on Route 5 and Side Route A. One trainer on Side Route A has a Vamporm.

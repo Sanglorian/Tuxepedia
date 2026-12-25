@@ -251,7 +251,7 @@ const techniques = defineCollection({
 export const CONTRIBUTOR_TYPES = [
   'Contributed to Tuxemon project',
   'Commissioned to create',
-  'Released works under a free and open licence',
+  'Released works under a free and open license',
   'Contributed to a different open source monster taming project',
 ];
 const contributors = defineCollection({
@@ -520,7 +520,7 @@ const environments = defineCollection({
   }),
 });
 
-// One entry per uploaded file: the old File: page (description = licence/credit).
+// One entry per uploaded file: the old File: page (description = license/credit).
 const files = defineCollection({
   // The id is the exact file name, not a slug.
   loader: glob({ pattern: '**/*.yaml', base: './src/content/files', generateId: ({ entry }) => entry.replace(/\.yaml$/, '') }),
@@ -554,7 +554,7 @@ const files = defineCollection({
     credits: list,                     // contributor names
     credits_in_description: z.boolean().nullish(), // no names here because the description says where they are (e.g. on a poster)
     license: z.string().nullish(),     // CC-BY-SA-3.0 unless the description says otherwise
-    license_stated: z.boolean().nullish(), // the source or the description states this licence; unset: the wiki-wide licence applies
+    license_stated: z.boolean().nullish(), // the source or the description states this license; unset: the wiki-wide license applies
     description: z.string().nullish(),
     other_categories: list,            // wiki categories with no field of their own (e.g. projects)
     mime: z.string().nullish(),

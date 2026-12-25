@@ -37,7 +37,7 @@ sources:
 - HippasusTwo
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian. Alternative sprites tweaked by HippasusTwo.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites tweaked by Sanglorian. Alternative sprites tweaked by HippasusTwo.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: puparmor
 spyder_campaign: Found in the wild in Route 7. One trainer on Route 3 has a Weavifly.

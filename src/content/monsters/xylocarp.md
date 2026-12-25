@@ -33,7 +33,7 @@ fusion_second: carp
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International licence for us.
+source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International license for us.
 first_url: http://free-use-fakemon.deviantart.com/art/Xylocarp-Fakemon-Sprite-371719029
 evolutions:
 - to: pisacato

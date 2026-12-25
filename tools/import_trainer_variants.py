@@ -17,7 +17,7 @@ Safe to run again whenever the game changes. What it does:
   Overland sprites (48x128 sheets) become "<Trainer> <Variant> overland.png", the whole sheet,
   kind Overland Sprite, 16px, with its animation: a grid of 3 x 4 frames of 16x32 (rows facing
   front, left, right and back; columns step, stand, step), played 0, 1, 2, 1. Each illustrates the variant
-  (trainer_variants: adventurer_blue) with status main. Credit and licence are those of the
+  (trainer_variants: adventurer_blue) with status main. Credit and license are those of the
   trainer's own sprite of that kind on the wiki; for an overland sprite, else a wiki overland
   sprite with the same pixels as a frame of the game's sheet, else the trainer's entry under
   Character Sprites in the game's ATTRIBUTIONS.md.
@@ -46,7 +46,7 @@ from PIL import Image, ImageFile, ImageSequence
 ImageFile.LOAD_TRUNCATED_IMAGES = True   # some of the wiki's GIFs end early
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from import_environments import (LICENCES, ROOT, CONTENT, FILES, MARK, _contributors, art, dump,  # noqa: E402
+from import_environments import (LICENSES, ROOT, CONTENT, FILES, MARK, _contributors, art, dump,  # noqa: E402
                                  ills, load, meta_path, slugify, wiki_files)
 from import_effects import page_text, put, read_page  # noqa: E402
 
@@ -75,7 +75,7 @@ def character_sprites(game: Path) -> dict[str, dict]:
     for entry in re.split(r"\n(?=\* \[)", m.group(1).strip()) if m else []:
         flat = " ".join(entry.split())
         name = re.match(r'\* \["([^"]+)"\]\([^)]*\) by \[([^\]]+)\]', flat)
-        lic = [LICENCES[t] for t in re.findall(r"\[([^\]]+)\]\(https://creativecommons", flat) if t in LICENCES]
+        lic = [LICENSES[t] for t in re.findall(r"\[([^\]]+)\]\(https://creativecommons", flat) if t in LICENSES]
         if name and lic:
             who = name.group(2).strip()
             out[slugify(re.sub(r"\s+sprite$", "", name.group(1), flags=re.I))] = {
@@ -190,7 +190,7 @@ class Importer:
             own = (same[0], self.files[same[0]]) if same else None
         if own:
             n, d = own
-            return f"Credit and licence as for [{n}](/files/{quote(n)}).", d
+            return f"Credit and license as for [{n}](/files/{quote(n)}).", d
         a = self.attributions.get(slugify(game_name)) if kind == "Overland Sprite" else None
         if a:
             return f"The game's ATTRIBUTIONS.md: {a['text']}", a

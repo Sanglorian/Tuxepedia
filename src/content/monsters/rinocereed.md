@@ -14,7 +14,7 @@ sexes:
 - Male
 - Female
 stages:
-- Standalone
+- Basic
 terrains:
 - Grassland
 - Jungle
@@ -39,7 +39,7 @@ gender_weights:
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International licence for us. Design and front sprite by Spalding004. Back and face sprites by Jaskrendix.
+source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International license for us. Design and front sprite by Spalding004. Back and face sprites by Jaskrendix.
 first_url: http://spalding004.deviantart.com/art/Rinocereed-Fakemon-Sprite-370902269
 name_origin: '*rhinoceros* + *reed*'
 spyder_campaign: N/A

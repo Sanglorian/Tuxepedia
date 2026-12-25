@@ -40,7 +40,7 @@ sources:
 - Giovani rubio
 - Sanglorian
 - Magic-Purple-Hermit
-source_explanation: Released under a Creative Commons Attribution-ShareAlike 3.0 licence in 2010 on DeviantArt. Original design, sprites and name by Magic-Purple-Hermit. Sprites tweaked by Sanglorian. Magic-Purple-Hermit would like to be told if the creature is used. Art by giovani_rubio.
+source_explanation: Released under a Creative Commons Attribution-ShareAlike 3.0 license in 2010 on DeviantArt. Original design, sprites and name by Magic-Purple-Hermit. Sprites tweaked by Sanglorian. Magic-Purple-Hermit would like to be told if the creature is used. Art by giovani_rubio.
 first_url: http://magic-purple-hermit.deviantart.com/art/Aardvark-Fakemon-155672307
 spyder_campaign: Found in the wild in Route 1, Route 2 and Route 4. Trainers use Aardorn in Route 2, Route 3, City Park, Dojo of the Elements. Greenwash HQ has created an Aardorn/ant fusion called an Aardant.
 evolutions:

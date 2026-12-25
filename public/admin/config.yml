@@ -1707,7 +1707,7 @@ collections:
       - { name: other_names, label: Other names, hint: Other names the same person is credited under, widget: list, required: false }
       - { name: main_website, label: Main website, widget: string, required: false }
       - { name: contributor_types, label: Nature of contribution, widget: select, multiple: true, required: false,
-          options: [Contributed to Tuxemon project, Commissioned to create, Released works under a free and open licence,
+          options: [Contributed to Tuxemon project, Commissioned to create, Released works under a free and open license,
                     Contributed to a different open source monster taming project] }
       - { name: body, label: Main details, widget: markdown, required: false }
       - { name: contributors, label: Wiki contributors (pre-migration), widget: list, required: false, readonly: true }
@@ -2019,7 +2019,7 @@ collections:
       widget: list
       required: false
     - name: license
-      label: Licence
+      label: License
       widget: select
       default: CC-BY-SA-3.0
       options:
@@ -2041,8 +2041,8 @@ collections:
       - Fair-use
       - Unknown
     - name: license_stated
-      label: Licence stated
-      hint: Tick if the source or the description states this licence. Leave unticked if it's only the wiki-wide license (CC BY-SA 3.0).
+      label: License stated
+      hint: Tick if the source or the description states this license. Leave unticked if it's only the wiki-wide license (CC BY-SA 3.0).
       widget: boolean
       required: false
     - name: description

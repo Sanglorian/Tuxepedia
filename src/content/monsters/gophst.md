@@ -9,7 +9,7 @@ sexes:
 - Male
 - Female
 stages:
-- Stage2
+- Stage1
 sources:
 - Nikai Region
 source_explanation: Art by Nikai Region.

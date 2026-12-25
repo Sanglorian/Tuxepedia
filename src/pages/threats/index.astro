@@ -1,5 +1,6 @@
 ---
 // Threats: monster pages marked "Complete Threat" (the wiki's Threat form is unused).
+import { elementBadges } from '../../lib/elements';
 import SimpleList from '../../components/SimpleList.astro';
 import { sprite, allMonsters, isThreat, thumb, monsterUrl } from '../../lib/wiki';
 const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.localeCompare(b.data.title));
@@ -13,7 +14,7 @@ const ms = (await allMonsters()).filter(isThreat).sort((a, b) => a.data.title.lo
       { text: m.data.title, href: monsterUrl(m.id) },
       { img: sprite(m, 'art-main'), art: true },
       { img: thumb(m) },
-      { text: m.data.sub_elements.join(', ') },
+      { html: elementBadges(m.data.sub_elements) },
       { text: m.data.body_shape.join(', ') },
     ],
   }))} />

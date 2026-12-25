@@ -1,19 +1,21 @@
 ---
 // The infobox. Rows with no value are left out.
 import { filePageFor } from '../lib/wiki';
+import { elementStyle } from '../lib/elements';
 export type Value = string | number | null | undefined | { title: string; href?: string; icon?: string }[] | { html: string };
 interface Props {
   title?: string;
+  elements?: string[];   // colours the box's heading and stat bars
   images?: { src?: string; alt: string; audio?: boolean }[];
   // A label with an href is a link (to the one page about that kind of value).
   rows: [label: string | { title: string; href: string }, value: Value][];
 }
-const { title, images = [] } = Astro.props;
+const { title, images = [], elements = [] } = Astro.props;
 const empty = (v: Value) => v == null || v === '' || (Array.isArray(v) && v.length === 0);
 const rows = Astro.props.rows.filter(([, v]) => !empty(v));
 const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ ...i, page: await filePageFor(i.src) })));
 ---
-<aside class="statsbox">
+<aside class="statsbox" style={elementStyle(elements)}>
   {pics.map((i) => i.page ? <a href={i.page}><img class="px thumb" src={i.src} alt={i.alt} /></a> : <img class="px thumb" src={i.src} alt={i.alt} />)}
   <table>
     {title && <tr><th colspan="2" class="head"><Fragment set:html={title} /></th></tr>}
@@ -31,18 +33,31 @@ const pics = await Promise.all(images.filter((i) => i.src).map(async (i) => ({ .
 </aside>
 <style>
   .statsbox { float:right; clear:right; width:22rem; max-width:100%; margin:0 0 1rem 1.5rem; font-size:.9rem; }
-  @media (max-width: 700px) { .statsbox { float:none; width:100%; margin:0 0 1rem; } }
+  @media (max-width: 700px) {
+    .statsbox { float:none; width:100%; margin:0 0 1rem; }
+    /* In a page's opening (class "opening"), the picture leads and the table follows the description. */
+    :global(.opening) { display:flex; flex-direction:column; }
+    :global(.opening) > .statsbox { display:contents; font-size:.9rem; }
+    :global(.opening) > .statsbox > :not(table) { order:-1; align-self:center; }
+    :global(.opening) > .statsbox > table { order:1; margin:.75rem 0 1rem; }
+  }
   .thumb { display:block; margin:0 auto .5rem; max-width:14rem; width:100%; max-height:14rem; object-fit:contain; background:var(--card); border:1px solid var(--line); border-radius:8px; margin-bottom:.5rem; }
   table { border:1px solid var(--line); background:var(--card); border-radius:8px; border-collapse:separate; width:100%; table-layout:fixed; }
   td { overflow-wrap:anywhere; }
   th { text-transform:none; letter-spacing:0; font-size:.88rem; color:var(--muted); width:42%; vertical-align:top; }
   th.head { text-align:center; color:var(--fg); font-family:var(--heading); font-size:1.1rem; font-weight:600; background:var(--brand-tint);
-    border-bottom:2px solid var(--brand); width:auto; }
+    border-bottom:3px solid var(--brand); border-radius:7px 7px 0 0; width:auto; }
+  /* A page with an element takes its colour; with two, one runs into the other. */
+  .statsbox[style] th.head { background:linear-gradient(90deg, color-mix(in srgb, var(--el) 32%, var(--card)), color-mix(in srgb, var(--el2) 32%, var(--card)));
+    border-bottom:0; box-shadow:none; position:relative; }
+  .statsbox[style] th.head::after { content:''; position:absolute; left:0; right:0; bottom:0; height:3px; background:linear-gradient(90deg, var(--el), var(--el2)); }
+  th a { color:inherit; }
   /* An icon and its label wrap to the next line together. */
   .with-icon { display:inline-block; margin-right:.4rem; }
   td .icon { vertical-align:middle; margin-right:.3rem; }
   /* A monster's stats from its body shape. */
-  td :global(.shape-stats) { display:grid; grid-template-columns:repeat(3, auto); justify-content:start; gap:0 .4rem; font-size:.7rem; line-height:1.5; white-space:nowrap; color:var(--muted); }
-  @media (max-width: 380px) { td :global(.shape-stats) { grid-template-columns:repeat(2, auto); } }
+  td :global(.shape-stats) { display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:.1rem .5rem; margin-top:.25rem; font-size:.8rem; line-height:1.4; color:var(--muted); }
+  td :global(.shape-stats i) { height:.45rem; border-radius:99px; background:linear-gradient(90deg, var(--el, var(--brand)) var(--v), var(--line) var(--v)); }
+  td :global(.shape-stats b) { color:var(--fg); font-weight:600; }
   td :global(audio) { width:100%; min-width:0; height:2rem; }
 </style>

@@ -38,7 +38,7 @@ gender_weights:
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International licence for us. Front sprite by Spalding004. Back and face sprites by Jaskrendix.
+source_explanation: Spalding004 has released his free use fakemon under a Creative Commons Attribution 4.0 International license for us. Front sprite by Spalding004. Back and face sprites by Jaskrendix.
 first_url: http://spalding004.deviantart.com/art/Flisces-Fakemon-Sprite-353644076
 spyder_campaign: Found in the wild in Tunnel B and Route 6.
 techniques:

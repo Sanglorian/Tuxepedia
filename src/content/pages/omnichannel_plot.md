@@ -121,7 +121,7 @@ Trainer battles. Long grass.
 
 Encounter Fused TXMN.
 
-Learn about Fusion technology, that it was invented by a Hacker but the tech was patented by Greenwash. You need a licence to Fuse, or the TXMN needs to be off the record. So you can't fuse your Starter ATM, but you can fuse TXMN from the Commons and TXMN you've bought, and once you complete the Greenwash levels you can fuse any Greenwash licensed TXMN, because you liberate that tech.
+Learn about Fusion technology, that it was invented by a Hacker but the tech was patented by Greenwash. You need a license to Fuse, or the TXMN needs to be off the record. So you can't fuse your Starter ATM, but you can fuse TXMN from the Commons and TXMN you've bought, and once you complete the Greenwash levels you can fuse any Greenwash licensed TXMN, because you liberate that tech.
 
 ## Long Term
 

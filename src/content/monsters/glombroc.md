@@ -39,7 +39,7 @@ gender_weights:
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Design and front sprite by Spalding004. Back and face sprites by Jaskrendix, based on the front sprite by Spalding004.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Design and front sprite by Spalding004. Back and face sprites by Jaskrendix, based on the front sprite by Spalding004.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: slichen
 spyder_campaign: N/A

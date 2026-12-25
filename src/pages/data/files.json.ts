@@ -1,7 +1,7 @@
 // The rows of the file list (/files/), which its script draws a screenful at a time.
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { catsOf, pageIndex, LICENCE_NAMES } from '../../lib/wiki';
+import { catsOf, pageIndex, LICENSE_NAMES } from '../../lib/wiki';
 import { unsorted } from '../../lib/unused';
 
 export const GET: APIRoute = async () => {
@@ -19,7 +19,7 @@ export const GET: APIRoute = async () => {
       pages: d.illustrates.map((s) => { const p = pages.get(s); return p ? [s, p.title, p.href] : [s]; }),
       kind: [d.kinds.join(' + '), d.sizes.join(', '), d.status, d.variant ? 'variant' : null, d.ai_assisted ? 'AI' : null].filter(Boolean).join(' · '),
       credits: d.credits.join(', ') || (d.credits_in_description ? 'See description' : ''),
-      licence: d.license ? (LICENCE_NAMES[d.license]?.[0] ?? d.license) : '',
+      license: d.license ? (LICENSE_NAMES[d.license]?.[0] ?? d.license) : '',
       cats: catsOf(d).join(' '),
       unsorted: unsorted(d) || undefined,
     };

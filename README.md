@@ -19,7 +19,7 @@ npm run preview    # serve dist/
 | Path | What's there |
 |---|---|
 | `src/content/<type>/` | One Markdown file per page: monsters, techniques, items, trainers, characters, conditions, types, body shapes, island sheets, effects, contributors, and free-form `pages` (environments are YAML, in `environments/`) |
-| `src/content/files/` | Credit, licence and use of each file in `public/files/` |
+| `src/content/files/` | Credit, license and use of each file in `public/files/` |
 | `src/content.config.ts` | Fields for each type (the old wiki's properties) |
 | `src/lib/wiki.ts` | Lookups that replace the wiki's `#ask` queries |
 | `src/lib/slots.ts` | Which file fills which slot on a page, from each file's details |
@@ -70,7 +70,7 @@ Other tools:
 ## Look
 
 Colours and fonts are set at the top of `src/layouts/Base.astro`. Headings use Fredoka
-(SIL Open Font Licence). The logo is Rockitten's face sprite by Leo (CC BY-SA 3.0):
+(SIL Open Font License). The logo is Rockitten's face sprite by Leo (CC BY-SA 3.0):
 replace `public/favicon.png` and `public/apple-touch-icon.png` to change it.
 
 ## Deploying

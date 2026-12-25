@@ -340,13 +340,13 @@ When you win money, we'll take a share \[50%\] until you've paid us back. Easy p
 
 After every few lines, the dialogue prompts: "There's X more pages. Keep reading? Y/N"
 
-Private health insurance offering for one (1) person (hereafter, the "licence holder"), applying to up to fifty (50) monsters captured, traded, bought, won or otherwise possessed by the licence holder. This offering is only valid between 1 January and 31 March of this year. Ambearance Cover Ltd can withdraw the offering at any time.
+Private health insurance offering for one (1) person (hereafter, the "license holder"), applying to up to fifty (50) monsters captured, traded, bought, won or otherwise possessed by the license holder. This offering is only valid between 1 January and 31 March of this year. Ambearance Cover Ltd can withdraw the offering at any time.
 
-Ambearance Cover is available for all persons between 15 and 65 years of age. It pays medical costs for a licence holder's monsters at all approved hospitals, approved allied health facilities and approved vetinerarians and specialists (whether administered in their office or on-site).
+Ambearance Cover is available for all persons between 15 and 65 years of age. It pays medical costs for a license holder's monsters at all approved hospitals, approved allied health facilities and approved vetinerarians and specialists (whether administered in their office or on-site).
 
 For the avoidance of doubt, Ambearance Cover does not apply to:
 
-- Treatment of a licence holder's own injuries, sickness, disease, disability, etc. or any other medical or health procedure relating to any human.
+- Treatment of a license holder's own injuries, sickness, disease, disability, etc. or any other medical or health procedure relating to any human.
 - Any prescription or non-prescription medicines, pharmaceuticals, prosthetics, crutches, wheelchairs, therapeutic devices, or other items, whether deemed necessary or unnecessary for the treatment of a medical condition otherwise eligible under this policy.
 - Cosmetic or other procedures.
 - Providing any items or support for a monster to morph.
@@ -354,15 +354,15 @@ For the avoidance of doubt, Ambearance Cover does not apply to:
 - Breeding, fertilisation, "day care", fertility treatment or other reproductive services.
 - Incubation, delivery or other birthing services.
 
-Licence holders may not capture, trade, buy, win or otherwise possess other humans for the purpose of them qualifying as "monsters" Humanoid "monsters" are eligible for healing only at Ambearance Cover's discretion.
+License holders may not capture, trade, buy, win or otherwise possess other humans for the purpose of them qualifying as "monsters" Humanoid "monsters" are eligible for healing only at Ambearance Cover's discretion.
 
-Ambearance Cover is a progressive scheme that is charged in proportion to a licence holder's ability to pay. Ambearance Cover Ltd will receive the first 5% of all the licence holder's earnings from any source ("licence fee"). Ambearance Cover Ltd reserves the right to unilaterally modify this rate without notice if its deems that the policy has been "abused".
+Ambearance Cover is a progressive scheme that is charged in proportion to a license holder's ability to pay. Ambearance Cover Ltd will receive the first 5% of all the license holder's earnings from any source ("license fee"). Ambearance Cover Ltd reserves the right to unilaterally modify this rate without notice if its deems that the policy has been "abused".
 
 "Abuse" of the policy includes but is not limited to:
 
-- Trading or otherwise receiving monsters for the exclusive, part or potential purpose of bringing them under the insurance policy of a licence holder.
+- Trading or otherwise receiving monsters for the exclusive, part or potential purpose of bringing them under the insurance policy of a license holder.
 - Waiting until multiple monsters need treatment before seeking healing in order to only pay the excess once.
 
-A licence holder that fails to report, fails to accurately report, fails to pay or otherwise withholds any part of Ambearance Cover's licence fee will be liable for three times the amount withheld, plus 10% per month compounding weekly.
+A license holder that fails to report, fails to accurately report, fails to pay or otherwise withholds any part of Ambearance Cover's license fee will be liable for three times the amount withheld, plus 10% per month compounding weekly.
 
-Excess is \$100 in all cases. The excess can be modified at any time without consultation or the licence holder being informed ante facto or post facto.
+Excess is \$100 in all cases. The excess can be modified at any time without consultation or the license holder being informed ante facto or post facto.

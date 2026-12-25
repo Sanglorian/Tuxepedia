@@ -1,7 +1,7 @@
 ---
 title: Magic Spell
 txmn_id: 251
-blurb: They try to increase enemy cooldowns of non-ranged moves.
+blurb: Increases enemy cooldowns of non-ranged moves.
 completed:
 - Complete
 category:

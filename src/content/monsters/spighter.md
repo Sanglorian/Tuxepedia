@@ -36,7 +36,7 @@ sources:
 - Lanea Zimmerman
 - Spalding004
 - tamashihoshi
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and sprites by Spalding004. Face sprites by tamashihoshi. Overland sprites by Lanea Zimmerman.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and sprites by Spalding004. Face sprites by tamashihoshi. Overland sprites by Lanea Zimmerman.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*spider* + *fighter*'
 spyder_campaign: Used by trainers in Route 2, Route 4, Route 5, Route 6, Scoop HQ and Walled Garden.

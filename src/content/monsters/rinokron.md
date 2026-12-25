@@ -10,7 +10,7 @@ sexes:
 - Male
 - Female
 stages:
-- Stage2
+- Stage1
 terrains:
 - Jungle
 blurb: It is of such immense size that if it were not part plant, most trainers would never be able to feed it.

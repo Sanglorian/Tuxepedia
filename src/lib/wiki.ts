@@ -627,7 +627,7 @@ export const listCategoryText = async (listSlug: string) =>
 export const SPRITE_KINDS_ALT = ['Menu Sprite 1', 'Menu Sprite 2', 'Menu Sprite', 'Face Sprite 1', 'Face Sprite 2',
   'Back Sprite', 'Front Sprite', 'Other Sprite'];
 
-export const LICENCE_NAMES: Record<string, [string, string?]> = {
+export const LICENSE_NAMES: Record<string, [string, string?]> = {
   'CC-BY-SA-3.0': ['CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/'],
   'CC-BY-SA-4.0': ['CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/'],
   'CC-BY-SA-2.0': ['CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/'],
@@ -645,9 +645,9 @@ export const LICENCE_NAMES: Record<string, [string, string?]> = {
   'Fair-use': ['Fair use'],
 };
 
-/** The licence for everything that doesn't state another one (as in the site's footer). */
-export const WIKI_LICENCE = 'CC-BY-SA-3.0';
-export const licenceUrl = (key: string) => url(`/licenses/${key.toLowerCase()}/`);
-/** Files under the wiki-wide licence because their source states none. */
+/** The license for everything that doesn't state another one (as in the site's footer). */
+export const WIKI_LICENSE = 'CC-BY-SA-3.0';
+export const licenseUrl = (key: string) => url(`/licenses/${key.toLowerCase()}/`);
+/** Files under the wiki-wide license because their source states none. */
 export const isWikiWide = (d: { license?: string | null; license_stated?: boolean | null }) =>
-  d.license === WIKI_LICENCE && !d.license_stated;
+  d.license === WIKI_LICENSE && !d.license_stated;

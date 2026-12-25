@@ -13,7 +13,7 @@ stages:
 blurb: If you cut one head, then two other heads will grow
 height_cm: 240
 weight_kg: 120
-catch_rate: 0.5
+catch_rate: 50
 tags:
 - Tongue
 - Universal

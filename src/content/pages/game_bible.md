@@ -40,7 +40,7 @@ Tuxemon is ...
 
 ### Legal
 
-Tuxemon should not breach anyone's copyright, trade marks or patents. It must not use other people's work, including adaptations of other people's work, unless those works in the public domain or are under free and open copyright licences like Creative Commons Attribution, Creative Commons Attribution-ShareAlike, and CC0.
+Tuxemon should not breach anyone's copyright, trade marks or patents. It must not use other people's work, including adaptations of other people's work, unless those works in the public domain or are under free and open copyright licenses like Creative Commons Attribution, Creative Commons Attribution-ShareAlike, and CC0.
 
 ### Versatile
 

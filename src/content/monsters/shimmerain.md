@@ -40,7 +40,7 @@ sources:
 - HippasusTwo
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: The name "Shimmerain" is derived from the combination of the words "shimmer" and "rain". The prefix "shimmer" refers to the fish's sparkling or shining appearance, while the suffix "-rain" is a direct reference to its association with rainy seasons and the resulting rainbows.
 design_origin: Appears to be a teleost percomorph fish of some kind. The bream/porgie family Spariformes has a somewhat similar shape, and so do some Acanthuriformes (which compose many colorful reef-fish).

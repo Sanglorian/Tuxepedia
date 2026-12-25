@@ -5,7 +5,7 @@
 
 One entry per subject: a monster, item or character for sprites; the animation or the sound
 itself for animations and sounds; the file for everything else. An entry has a line for each
-different credit or licence. A monster's entry opens with the credit wording on its own page
+different credit or license. A monster's entry opens with the credit wording on its own page
 (source_explanation), copied word for word: it is written by hand and names people, such as the
 designer, whom the file pages may not. Below it, a file's credits are given only if they name
 someone the wording doesn't. It lists what still needs work at the end:
@@ -39,8 +39,8 @@ def squash(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
-def licence(page: dict) -> str:
-    key = page.get("license") or "no licence"
+def license(page: dict) -> str:
+    key = page.get("license") or "no license"
     name = NAMES.get(key) or re.sub(r"^CC-(BY(?:-SA)?)-", r"CC \1 ", key)
     return f"{name} (wiki-wide license)" if page.get("license") == "CC-BY-SA-3.0" and not page.get("license_stated") else name
 
@@ -109,7 +109,7 @@ def main() -> int:
         text = ", ".join(page.get("credits") or []) or "**no author named**"
         bases = [b for b in page.get("based_on") or [] if b in pages and b not in seen]
         for b in bases:
-            text += f"; based on {link_to(Path(b).stem, b)} by {credit(b, (*seen, path))}, {licence(pages[b])}"
+            text += f"; based on {link_to(Path(b).stem, b)} by {credit(b, (*seen, path))}, {license(pages[b])}"
         return text
 
     entries = {title: defaultdict(lambda: defaultdict(list)) for _, title in SECTIONS}
@@ -131,7 +131,7 @@ def main() -> int:
             shown = page
             if title == "Sounds" and origin in pages and pages[origin].get("credits") == page.get("credits"):
                 shown = pages[origin]   # one line for a sound and its reverse
-            line = (credit(shown["file"]), licence(shown), tuple(sources(shown)))
+            line = (credit(shown["file"]), license(shown), tuple(sources(shown)))
             entries[title][subject.replace("_", " ")][line].append((what, path))
 
     out = ["# Attributions", ""]
@@ -142,7 +142,7 @@ def main() -> int:
         for subject, lines in sorted(entries[title].items(), key=lambda x: x[0].lower()):
             note = monster_note(subject.replace(" ", "_"), lines) if title == "Monsters" else ""
             if note:
-                merged = defaultdict(list)   # files the wording covers differ only by licence and source
+                merged = defaultdict(list)   # files the wording covers differ only by license and source
                 for (who, lic, links), items in lines.items():
                     merged[("" if all(named_in(note, p) for _, p in items) else who, lic, links)] += items
                 lines = merged

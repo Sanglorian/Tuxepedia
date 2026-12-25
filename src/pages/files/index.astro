@@ -1,5 +1,5 @@
 ---
-// Every file, with its kind, size, credits and licence; each links to its file page.
+// Every file, with its kind, size, credits and license; each links to its file page.
 // The rows come from /data/files.json and are drawn a batch at a time: all of them at once is slow, above all on phones.
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -9,7 +9,7 @@ import { UNUSED_KINDS, unsorted } from '../../lib/unused';
 const files = await getCollection('files');
 const unsortedCount = files.filter((f) => unsorted(f.data)).length;
 const uncreditedCount = files.filter((f) => !f.data.credits.length && !f.data.credits_in_description).length;
-const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 'Kind / size'], ['credits', 'Credits'], ['licence', 'Licence']];
+const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 'Kind / size'], ['credits', 'Credits'], ['license', 'License']];
 ---
 <Base title="Files" search={false}>
   <h1>Files <span class="muted">({files.length})</span></h1>
@@ -31,7 +31,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
 <script>
   type Row = {
     id: string; name: string; file?: string; mime?: string; kb?: number; size?: string;
-    pages: [string, string?, string?][]; kind: string; credits: string; licence: string; cats: string; unsorted?: true;
+    pages: [string, string?, string?][]; kind: string; credits: string; license: string; cats: string; unsorted?: true;
     q: string;
   };
   const BATCH = 100;
@@ -50,7 +50,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
     e.append(...kids);
     return e;
   };
-  const labels = ['', 'File', 'Illustrates', 'Kind / size', 'Credits', 'Licence'];
+  const labels = ['', 'File', 'Illustrates', 'Kind / size', 'Credits', 'License'];
   const draw = (f: Row) => {
     const page = `${base}file/${encodeURIComponent(f.id)}/`;
     const src = base + (f.file ?? `/files/${f.name}`).slice(1).split('/').map(encodeURIComponent).join('/');
@@ -61,7 +61,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
     const cells: (Node | string)[][] = [
       preview,
       [el('a', { href: page }, f.name), el('br'), el('small', { className: 'muted' }, [f.mime, f.kb && `${f.kb} KB`, f.size].filter(Boolean).join(' '))],
-      pages, ...[f.kind, f.credits || el('strong', {}, 'Uncredited'), f.licence].map((t) => (t ? [el('small', {}, t)] : [])),
+      pages, ...[f.kind, f.credits || el('strong', {}, 'Uncredited'), f.license].map((t) => (t ? [el('small', {}, t)] : [])),
     ];
     // Labels and classes for the phone card layout (see Base.astro).
     return el('tr', {}, ...cells.map((c, i) => {
@@ -72,7 +72,7 @@ const columns = [['', ''], ['name', 'File'], ['pages', 'Illustrates'], ['kind', 
   };
 
   let all: Row[] = [], found: Row[] = [], drawn = 0;
-  let sort: { key: 'name' | 'pages' | 'kind' | 'credits' | 'licence'; dir: 1 | -1 } | undefined;
+  let sort: { key: 'name' | 'pages' | 'kind' | 'credits' | 'license'; dir: 1 | -1 } | undefined;
   const collator = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
   const value = (f: Row, key: NonNullable<typeof sort>['key']) => (key === 'pages' ? f.pages.map(([id, t]) => t ?? id).join(', ') : f[key]);
   const next = () => {

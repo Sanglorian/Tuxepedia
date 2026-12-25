@@ -40,7 +40,7 @@ sources:
 - Kyu
 - Sanglorian
 - Spalding004
-source_explanation: 'Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Independently, Kyu came up with a Fire-type cardinal monster, so we combined the two.
+source_explanation: 'Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Independently, Kyu came up with a Fire-type cardinal monster, so we combined the two.
 
 
   Original designs by Spalding004 and Kyu. Sprites by Spalding004. Back sprite by Sanglorian.'

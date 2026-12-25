@@ -1,9 +1,9 @@
 ---
-// File page: details, credit, licence and where it's used.
+// File page: details, credit, license and where it's used.
 import { getCollection } from 'astro:content';
 import { markdown } from '../../lib/render';
 import Base from '../../layouts/Base.astro';
-import { url, slugify, pageIndex, catsOf, LICENCE_NAMES, licenceUrl, isWikiWide, AI_CATEGORY, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
+import { url, slugify, pageIndex, catsOf, LICENSE_NAMES, licenseUrl, isWikiWide, AI_CATEGORY, contributorUrl, filePageUrl, filePageFor, categoryIndex, categoryUrl } from '../../lib/wiki';
 import LastEdited from '../../components/LastEdited.astro';
 import { spritesOf, galleryOf, slotConflicts } from '../../lib/slots';
 
@@ -46,7 +46,7 @@ const people = new Set((await getCollection('contributors')).map((c) => c.id));
 const md = await markdown();
 const isImg = d.mime?.startsWith('image/') || /\.(png|gif|jpe?g|webp|svg)$/i.test(name);
 const isAudio = d.mime?.includes('audio') || d.mime?.includes('ogg') || /\.(ogg|wav|mp3|flac)$/i.test(name);
-const lic = d.license ? LICENCE_NAMES[d.license] ?? [d.license] : undefined;
+const lic = d.license ? LICENSE_NAMES[d.license] ?? [d.license] : undefined;
 await categoryIndex();   // so categoryUrl knows which categories have a main page
 const cat = (c: string) => categoryUrl(slugify(c));
 const kb = (n?: number | null) => (n ? (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`) : '');
@@ -93,7 +93,7 @@ const anim = isImg && d.animation?.columns && d.width && d.height ? (() => {
   <h2>Licensing</h2>
   <p>{lic && (lic[1] ? <a href={lic[1]}>{lic[0]}</a> : lic[0])}
     {isWikiWide(d) && <> (<a href={url('/licenses/')}>wiki-wide license</a>)</>}
-    {lic && d.license !== 'Unknown' && <span class="muted small"> · <a href={licenceUrl(d.license!)}>All files under this license</a></span>}</p>
+    {lic && d.license !== 'Unknown' && <span class="muted small"> · <a href={licenseUrl(d.license!)}>All files under this license</a></span>}</p>
   {d.credits.length === 0 ? <p>{d.credits_in_description ? 'Credits: See description' : <strong>Uncredited</strong>}</p> : (
     <p>Credits: {d.credits.map((c, i) => { const id = slugify(c); return <>{i > 0 && ', '}<a href={people.has(id) ? contributorUrl(id) : cat(c)}>{c}</a></>; })}</p>
   )}

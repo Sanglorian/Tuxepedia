@@ -30,7 +30,7 @@ jobs:
         uses: actions/configure-pages@v5
         if: github.event_name != 'pull_request'
       - run: npm ci
-      - name: Check every file has credit/licence metadata
+      - name: Check every file has credit/license metadata
         run: python3 tools/check_files.py
       - name: Build
         run: npm run build

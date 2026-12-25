@@ -40,7 +40,7 @@ sources:
 - Royaba
 - Sanglorian
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design by Royaba and Spalding004. Back sprite by Sanglorian.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design by Royaba and Spalding004. Back sprite by Sanglorian.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 evolves_from: grintot
 spyder_campaign: Evolution of a starting monster. Used by trainers in Omnichannel HQ, Route 3, Route 6 and Walled Garden.

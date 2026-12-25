@@ -8,7 +8,7 @@ What it does
      properties); {{Evolutions}} and {{Technique Allocation}} repeats become lists.
   2. Files: every file categorised with a monster's name -> downloaded to
      public/files/<File name>, plus src/content/files/<slug>.yaml holding the
-     file page's description (licence/credit), uploader and categories.
+     file page's description (license/credit), uploader and categories.
      The category combination (e.g. "Front Sprite" + "64px") becomes a sprite
      role on the monster, replacing the #ask lookups in Template:Monster.
   3. Attribution: per-page contributor list (CC BY-SA), written to frontmatter.
@@ -700,7 +700,7 @@ def sprite_roles(categories: list[str]) -> list[str]:
 # Structured file details
 # ---------------------------------------------------------------------------
 
-LICENCES = [  # first match wins; checked against the file page's description
+LICENSES = [  # first match wins; checked against the file page's description
     (r"creativecommons\.org/publicdomain/zero", "CC0-1.0"),
     (r"creativecommons\.org/licenses/by-sa/4\.0", "CC-BY-SA-4.0"),
     (r"creativecommons\.org/licenses/by-sa/3\.0", "CC-BY-SA-3.0"),
@@ -717,15 +717,15 @@ LICENCES = [  # first match wins; checked against the file page's description
     (r"\bgpl\b|gnu general public licen[cs]e", "GPL"),
     (r"fair use", "Fair-use"),
 ]
-DEFAULT_LICENCE = "CC-BY-SA-3.0"  # the wiki's default ("unless otherwise noted")
+DEFAULT_LICENSE = "CC-BY-SA-3.0"  # the wiki's default ("unless otherwise noted")
 
 
 def detect_license(description: str) -> str:
     text = (description or "").lower()
-    for pattern, lic in LICENCES:
+    for pattern, lic in LICENSES:
         if re.search(pattern, text):
             return lic
-    return DEFAULT_LICENCE
+    return DEFAULT_LICENSE
 
 
 def file_key(name: str) -> str:
@@ -1497,7 +1497,7 @@ def export_files(src, args, out, fmeta_dir, bin_dir) -> None:
         files = files[: args.limit]
     print(f"files: {len(files)} {'of those named' if args.file else 'on the wiki'}")
     store = FileStore(fmeta_dir)
-    report = {"files": 0, "downloaded": 0, "licences": {}, "unplaced": 0, "case_clashes": [], "errors": {}}
+    report = {"files": 0, "downloaded": 0, "licenses": {}, "unplaced": 0, "case_clashes": [], "errors": {}}
     # Names that differ only in capitals can't both live in one folder on Windows/macOS,
     # so the second of each pair is saved under another name (see CASE_RENAMES).
     report["case_clashes"] = {n: binary_name(n) for n in sorted(CASE_RENAMES)}
@@ -1510,7 +1510,7 @@ def export_files(src, args, out, fmeta_dir, bin_dir) -> None:
             meta = structure_file(f, set())
             store.write(meta)
             report["files"] += 1
-            report["licences"][meta["license"]] = report["licences"].get(meta["license"], 0) + 1
+            report["licenses"][meta["license"]] = report["licenses"].get(meta["license"], 0) + 1
             if not roles_for(meta.get("kinds", []), meta.get("sizes", []), meta.get("status")) and not meta.get("illustrates"):
                 report["unplaced"] += 1
         except Exception as e:
@@ -1522,7 +1522,7 @@ def export_files(src, args, out, fmeta_dir, bin_dir) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(report, indent=2), encoding="utf-8", newline="\n")
     print(f"files done: {report['files']} files ({report['downloaded']} downloaded), "
-          f"licences: {report['licences']} (see {path.relative_to(out)})")
+          f"licenses: {report['licenses']} (see {path.relative_to(out)})")
     if report["case_clashes"]:
         print(f"note: {len(report['case_clashes'])} file names differ from another only in capitals; "
               "they're saved with ~2 added (listed under case_clashes).")

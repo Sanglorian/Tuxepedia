@@ -38,7 +38,7 @@ gender_weights:
 sources:
 - Chickenshowman
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us. Original design and front sprite by Spalding004. Back and face sprites by Chickenshowman.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us. Original design and front sprite by Spalding004. Back and face sprites by Chickenshowman.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*wrought* + *dragon*'
 spyder_campaign: N/A

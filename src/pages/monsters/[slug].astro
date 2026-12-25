@@ -15,13 +15,14 @@ import FileImg from '../../components/FileImg.astro';
 import SheetImg from '../../components/SheetImg.astro';
 import {
   allMonsters, allTechniques, connectionsOf, evolutionGraph, sprite, url, slugify, monsterUrl, techniqueUrl,
-  call, faintCall, linker, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
+  call, faintCall, filesWhere, mainSprite, SPRITE_KINDS_ALT, type Monster, type Evolution, describeEvolution, setOf, isComplete, isThreat, pct, filePageFor } from '../../lib/wiki';
 import FilesFor from '../../components/FilesFor.astro';
 import { getCollection } from 'astro:content';
 import EvoLine, { type EvoNode } from '../../components/EvoLine.astro';
 import LastEdited from '../../components/LastEdited.astro';
 import { encounterUrl } from '../../lib/gameTables';
 import { whenMark } from '../../lib/readable';
+import { elementBadge, elementBadges } from '../../lib/elements';
 import { galleryOf, needsFixing } from '../../lib/slots';
 import { formsOf, evolvedForm, evolutionAppliesTo, type NamedForm } from '../../lib/forms';
 
@@ -40,7 +41,6 @@ const spyderHref = await wikiHref('The Spyder in the Cathedral');
 const byId = new Map(all.map((x) => [x.id, x]));
 // An ID of 0 means the monster hasn't been given one yet.
 const byNum = new Map(all.filter((x) => (x.data.txmn_id ?? 0) > 0).map((x) => [x.data.txmn_id!, x]));
-const typePage = await linker('types');
 const edit = url(`/admin/#/collections/monsters/entries/${m.id}`);
 
 // "Default64px": the 64px front sprite, or the main art if there isn't one.
@@ -60,7 +60,6 @@ for (const c of connectionsOf(all, m)) {
     { title: x?.data.title ?? c.monster, href: x && monsterUrl(x.id), icon: x && sprite(x, 'face-sprite-1-24px') }]);
 }
 
-// Infobox values link where the wiki links them.
 // Wild encounters (the game's db/encounter) in The Spyder in the Cathedral's maps that this monster
 // is in, with a sun or moon when it's only there by day or by night.
 const encounters = (await getCollection('encounters')).filter((e) => e.data.maps.some((x) => x.map.startsWith('spyder_'))).flatMap((e) => {
@@ -70,26 +69,20 @@ const encounters = (await getCollection('encounters')).filter((e) => e.data.maps
   const when = marks.includes('') || (marks.includes('☀️') && marks.includes('🌙')) ? [] : [...new Set(marks)];
   return here.length ? [{ title: when.length ? `${e.data.title} ${when.join(' ')}` : e.data.title, href: encounterUrl(e.id) }] : [];
 });
-const links = (vals: string[], f: (v: string) => string | undefined) => vals.map((v) => ({ title: v, href: f(v) }));
-// Types and elements show their icon, as in the game.
 const types = await getCollection('types');
-const typeIcons = new Map(types.map((t) => [t.id, sprite(t, 'main-sprite-12px') ?? sprite(t, 'main-sprite-24px')]));
-const typeLinks = (vals: string[], f: (v: string) => string | undefined) =>
-  links(vals, f).map((l) => ({ ...l, icon: typeIcons.get(slugify(l.title)) }));
 
 // Damage taken from each element ("Main Details"), as lines: a multiplier shows unless it's ×1.
 const matchups = matchupsOf(d.sub_elements, MONSTER_OPTIONS.sub_elements, types);
 const matchupLines = matchups ? ([['Weak to', matchups.weak], ['Neutral to', matchups.neutral], ['Resistant to', matchups.resistant]] as const)
-  .map(([label, xs]) => ({ label, items: xs.map((x) => ({ ...typeLinks([x.element], (v) => typePage(v)?.href)[0],
-    times: x.multiplier === 1 ? undefined : `×${x.multiplier}` })) })) : [];
+  .map(([label, xs]) => ({ label, html: xs.map((x) => elementBadge(x.element, { link: true, after: x.multiplier === 1 ? '' : `×${x.multiplier}` })).join(' ') })) : [];
 
-// The stats a monster gets from its body shape (its multipliers), three to a line.
+// The stats a monster gets from its body shape (its multipliers), each with a bar out of 10.
 const shapes = await getCollection('body_shapes');
 const shapeHtml = d.body_shape.map((name) => {
   const s = shapes.find((x) => x.id === slugify(name))?.data;
   const stats = s ? ([['HP', s.hp_multiplier], ['Melee', s.melee_multiplier], ['Ranged', s.ranged_multiplier],
     ['Armour', s.armour_multiplier], ['Dodge', s.dodge_multiplier], ['Speed', s.speed_multiplier]] as const).filter(([, v]) => v != null) : [];
-  return name + (stats.length ? `<span class="shape-stats">${stats.map(([k, v]) => `<span>${k} ${v}</span>`).join('')}</span>` : '');
+  return name + (stats.length ? `<span class="shape-stats">${stats.map(([k, v]) => `<span>${k}</span><i style="--v:${v! * 10}%"></i><b>${v}</b>`).join('')}</span>` : '');
 }).join('');
 
 // Evolution: up to two steps back and forward.
@@ -135,7 +128,7 @@ const how = (a: Node, b: Node) => [...new Set(g.into(a.id)
 // The diagram around a node: up to two steps back and forward, as pathOf.
 const evoNode = (n: Node, how: string[], before: EvoNode[] = [], after: EvoNode[] = []): EvoNode => ({
   name: nodeName(n), href: nodeHref(n), image: nodeImage(n), current: n.id === m.id, how, before, after,
-  elements: typeLinks(n.form?.elements ?? byId.get(n.id)?.data.sub_elements ?? [], () => undefined),
+  elements: n.form?.elements ?? byId.get(n.id)?.data.sub_elements ?? [],
 });
 const before = (n: Node, steps: number): EvoNode[] => (steps ? uniq(prev(n)).map((p) => evoNode(p, how(p, n), before(p, steps - 1))) : []);
 const after = (n: Node, steps: number): EvoNode[] => (steps ? uniq(next(n)).map((c) => evoNode(c, how(n, c), [], after(c, steps - 1))) : []);
@@ -241,8 +234,9 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   <h1>{d.title}</h1>
   <NeedsFixing items={fixes} edit={edit} />
 
-  <StatsBox title="Stats" images={[{ src: mainImage, alt: d.title }]} rows={[
-    ['Element(s)', typeLinks(d.sub_elements, (v) => typePage(v)?.href)],
+  <div class="opening">
+  <StatsBox title="Stats" elements={d.sub_elements} images={[{ src: mainImage, alt: d.title }]} rows={[
+    ['Element(s)', d.sub_elements.length ? { html: elementBadges(d.sub_elements, { link: true }) } : ''],
     ['Call', mainCall ? { html: `<audio controls preload="none" src="${mainCall}"></audio>` } : ''],
     ['Faint call', faint ? { html: `<audio controls preload="none" src="${faint}"></audio>` } : ''],
     ['Completed', d.completed.join(', ')],
@@ -281,8 +275,10 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   <p><strong>{d.title}</strong>{d.species && <>, the {d.species} tuxemon,</>} is {elementText} monster.</p>
 
   {matchupLines.map((l) => (
-    <p class="connected"><strong>{l.label}:</strong> {l.items.length ? l.items.map((x, i) => <>{i > 0 && ', '}<span class="matchup">{x.icon && <img class="px" src={x.icon} alt="" />}{x.href ? <a href={x.href}>{x.title}</a> : x.title}{x.times && ` ${x.times}`}</span></>) : '—'}</p>
+    <p class="connected"><strong>{l.label}:</strong> {l.html ? <Fragment set:html={l.html} /> : '—'}</p>
   ))}
+
+  </div>
 
   <Fragment set:html={md(m.body)} />
 
@@ -333,7 +329,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
         <td>{r.front ? <FileImg src={r.front} alt={`${d.title} ${r.name} front`} loading="lazy" /> : <span class="muted">—</span>}</td>
         <td>{r.back ? <FileImg src={r.back} alt={`${d.title} ${r.name} back`} loading="lazy" /> : <span class="muted">—</span>}</td>
         <td>{r.faces.some(Boolean) ? r.faces.filter(Boolean).map((s, i) => <FileImg src={s} alt={`${d.title} ${r.name} face ${i + 1}`} loading="lazy" />) : <span class="muted">—</span>}</td>
-        {elementsVary && <td>{typeLinks(r.elements, (v) => typePage(v)?.href).map((l, i) => <>{i > 0 && ', '}{l.href ? <a href={l.href}>{l.title}</a> : l.title}</>)}</td>}
+        {elementsVary && <td><Fragment set:html={elementBadges(r.elements)} /></td>}
         <td class="desc">
           {r.description ? <Fragment set:html={md.inline(r.description)} /> : r.isDefault || r.lines.length ? '' : <span class="muted">—</span>}
           {r.lines.map((l) => <div class="form-line"><strong>{l.label}:</strong> {l.items.map((x, i) => <>{i > 0 && ', '}{x.href ? <a href={x.href}>{x.title}</a> : x.title}</>)}</div>)}
@@ -373,7 +369,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
               <tr>
                 <td>{t.on_evolution ? 'On evolution' : t.level ?? '—'}</td>
                 <td>{x ? <a href={techniqueUrl(tid)}>{x.data.title}</a> : <span class="missing" title="No page yet">{t.technique}</span>}</td>
-                <td>{x ? x.data.sub_elements.join(', ') : ''}</td>
+                <td>{x && <Fragment set:html={elementBadges(x.data.sub_elements)} />}</td>
                 <td>{x?.data.category.join(', ')}</td>
                 <td>{x?.data.power ?? ''}</td>
                 <td>{pct(x?.data.accuracy)}</td>
@@ -387,7 +383,9 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
 
   {tagTechniques.length > 0 && (
     <section class="extra">
-      <h2>Techniques by <a href={url('/pages/tags/')}>Tag</a></h2>
+      <details class="fold">
+      <summary><h2>Techniques by Tag ({tagTechniques.length})</h2></summary>
+      <p><a href={url('/pages/tags/')}>Tags</a></p>
       <table class="cards">
         <thead><tr><th>Technique</th><th>Tag(s)</th><th>Element</th><th>Category</th><th>Power</th><th>Accuracy</th></tr></thead>
         <tbody>
@@ -395,7 +393,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
             <tr>
               <td><a href={techniqueUrl(t.id)}>{t.data.title}</a></td>
               <td>{shared.join(', ')}</td>
-              <td>{t.data.sub_elements.join(', ')}</td>
+              <td><Fragment set:html={elementBadges(t.data.sub_elements)} /></td>
               <td>{t.data.category.join(', ')}</td>
               <td>{t.data.power ?? ''}</td>
               <td>{pct(t.data.accuracy)}</td>
@@ -403,6 +401,7 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
           ))}
         </tbody>
       </table>
+      </details>
     </section>
   )}
 
@@ -452,7 +451,6 @@ const fixes = [...needsFixing('monsters', m), ...forms.flatMap((f) => needsFixin
   .fusion { width:128px; height:auto; }
   .connected { margin:.3rem 0; }
   .connected img { vertical-align:middle; margin-right:.3rem; }
-  .matchup { white-space:nowrap; }
   .alloc { margin:.25rem 0; }
   .page-meta { clear:both; margin-top:2.5rem; font-size:.82rem; }
   h2 { clear:none; }

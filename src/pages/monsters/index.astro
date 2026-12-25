@@ -2,6 +2,7 @@
 import ListCategoryText from '../../components/ListCategoryText.astro';
 // All monsters except Threats (listed on /threats/), with Category:Monster's columns and filters.
 import Base from '../../layouts/Base.astro';
+import { elementBadges } from '../../lib/elements';
 import SectionGuide from '../../components/SectionGuide.astro';
 import { allMonsters, isThreat, sprite, url, setOf, FACETS, type Facet } from '../../lib/wiki';
 
@@ -44,9 +45,9 @@ const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[])
           data-set={setOf(m) ?? 'none'}
         >
           <td><a href={url(`/monsters/${m.id}/`)}>{m.data.title}</a></td>
-          <td class="card-art">{sprite(m, 'art-main') && <img src={sprite(m, 'art-main')} alt="" loading="lazy" class="art" />}</td>
+          <td class="card-art">{sprite(m, 'art-main') && <img src={sprite(m, 'art-main')} alt="" loading="lazy" class="art" data-cap="96" />}</td>
           <td class="card-corner">{sprite(m, 'front-sprite-64px') && <img class="px cell" src={sprite(m, 'front-sprite-64px')} alt="" width="48" height="48" loading="lazy" />}</td>
-          <td>{m.data.sub_elements.join(', ')}</td>
+          <td><Fragment set:html={elementBadges(m.data.sub_elements)} /></td>
           <td>{m.data.body_shape.join(', ')}</td>
           <td class="small">{m.data.terrains.join(', ')}</td>
           <td class="small">{m.data.blurb}</td>
@@ -91,8 +92,7 @@ const filters = (['sub_elements', 'stages', 'terrains', 'completed'] as Facet[])
   .filters input, .filters select { font:inherit; padding:.35rem .5rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
   .filters input { min-width:16rem; }
   .cell { object-fit:contain; }
-  /* Main art: up to 256px, the size of the largest pixel art. Bigger art is scaled
-     down to fit; pixel art 256px or smaller is shown at native size by Base.astro. */
-  .art { display:block; max-width:256px; max-height:256px; width:auto; height:auto; }
+  /* Main art: up to 96px, so the rows are even; bigger art is scaled down to fit. */
+  .art { display:block; max-width:96px; max-height:96px; width:auto; height:auto; }
   .small { font-size:.85rem; }
 </style>

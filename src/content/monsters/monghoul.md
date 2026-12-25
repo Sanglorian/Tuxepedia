@@ -13,7 +13,7 @@ fusion_first: Mong
 fusion_second: houl
 sources:
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us.
 first_url: http://spalding004.deviantart.com/art/Sitran-Region-FakeDex-370934685
 name_origin: '*Mongol* + *ghoul* A combination of "mongol" and "ghoul". "Mongol" likely refers to its horse-like appearance, while "ghoul" alludes to its ghostly nature and association with the undead.'
 connections:

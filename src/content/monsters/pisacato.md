@@ -33,7 +33,7 @@ fusion_second: cato
 sources:
 - Jaskrendix
 - Spalding004
-source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International licence for us.
+source_explanation: Spalding004 has released his Sitran Fakedex under a Creative Commons Attribution 4.0 International license for us.
 evolves_from: xylocarp
 techniques:
 - technique: Tail Lash

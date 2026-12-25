@@ -1,7 +1,7 @@
 ---
 title: Supernova
 txmn_id: 81
-blurb: A cataclysmic explosion of energy, dealing immense damage to all opponents.
+blurb: A cataclysmic explosion of energy, dealing immense damage to an opponent.
 completed:
 - Complete
 category:
