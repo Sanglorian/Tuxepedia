@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Normal
 family:
-- Basic
+- Simple
 speed: Normal
 accuracy: 1.0
 power: 1

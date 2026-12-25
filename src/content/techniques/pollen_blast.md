@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Wood
 family:
-- Powerful
+- Simple
 speed: Normal
 accuracy: 1.0
 power: 1.5
@@ -47,4 +47,4 @@ wiki_title: Pollen Blast
 
 Could also be given part venom/poison typing, but pollen usually isn't poisonous, though it may cause annoying allergies so you could argue 'close enough'. Intended to give more variety to plant moves.
 
-'Powerful' because of the imposed condition, but might not actually be powerful in practice due to the 1.5 power making it appropriate for starter critters.
+'Simple' because it deals some damage and may impose a condition. Its 1.5 power makes it appropriate for starter critters.

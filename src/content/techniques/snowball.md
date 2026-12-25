@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Frost
 family:
-- Basic
+- Simple
 speed: Fast
 accuracy: 0.9
 power: 1

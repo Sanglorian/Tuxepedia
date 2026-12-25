@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Heroic
 family:
-- Basic
+- Simple
 speed: Normal
 accuracy: 0.95
 power: 1.5

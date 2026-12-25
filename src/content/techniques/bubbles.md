@@ -11,7 +11,7 @@ type_1:
 sub_elements:
 - Water
 family:
-- Simple
+- Basic
 speed: Normal
 accuracy: 1.0
 power: 1.4

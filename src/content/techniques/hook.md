@@ -14,7 +14,7 @@ sub_elements:
 - Heroic
 - Water
 family:
-- Basic
+- Simple
 speed: Normal
 accuracy: 0.95
 power: 1
