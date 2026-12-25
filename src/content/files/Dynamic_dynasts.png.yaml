@@ -1,0 +1,21 @@
+file: /files/Dynamic dynasts.png
+illustrates:
+  trainers:
+  - dynamic_dynasts
+kinds:
+- Front Sprite
+sizes:
+- 64px
+status: main
+based_on:
+- /files/Dynamic dynasts sheet.png
+credits:
+- Sanglorian
+license: CC-BY-SA-3.0
+description: Cut from [Dynamic dynasts sheet.png](/files/Dynamic%20dynasts%20sheet.png).
+other_categories:
+- Duo
+mime: image/png
+bytes: 2163
+width: 64
+height: 64

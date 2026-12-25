@@ -95,7 +95,7 @@ Sign b
 
 - The Great Blizzard's impact was so great that, still today, survivors met to commemorate.
 
-<a href="TV" class="wikilink" title="TV">TV</a>
+TV
 
 - A journalist travels the globe hunting for lost civilizations.
 

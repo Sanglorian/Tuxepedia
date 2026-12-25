@@ -106,7 +106,7 @@ If player does not:
 
 ### House 1
 
-<a href="TV" class="wikilink" title="TV">TV</a>
+TV
 
 - Two mons are having a fight. "I'm not your friend, Budaye", one says.
 

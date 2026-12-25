@@ -20,7 +20,7 @@ With that out of the way, if you would like to see what has already been done, o
 - <a href="Current_Creatures" class="wikilink" title="Current Creatures">Current Creatures</a>
 - <a href="Creating_Creatures" class="wikilink" title="Creating Creatures">Creating Creatures</a> (extensive instructions for spriting front, back and face sprites)
 - <a href="Creating_Tilesets" class="wikilink" title="Creating Tilesets">Creating Tilesets</a>
-- <a href="Creating_Technique_Animations" class="wikilink" title="Creating Technique Animations">Creating Technique Animations</a>
+- <a href="Creating_Techniques" class="wikilink" title="Creating Techniques">Creating Technique Animations</a>
 
 ### General Spriting Guidelines
 

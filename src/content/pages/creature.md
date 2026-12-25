@@ -14,7 +14,7 @@ wiki_title: Creature
 
 - A single example of a creature is called an **individual** or a **character**. For example, "<a href="Beachcomber" class="wikilink" title="Beachcomber">Beachcomber</a> Harry's level 5 <a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a>" is an individual creature.
 - A *variety* or *species* is all creatures of that category. For example, "<a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a>" is a variety of tuxemon.
-- A **family** of creatures is a variety and all its morphs. For example, <a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a>, <a href="Miaownolith" class="wikilink" title="Miaownolith">Miaownolith</a> and <a href="Pyraminx" class="wikilink" title="Pyraminx">Pyraminx</a> are all varieties in the "<a href="Memnomnom_family" class="wikilink" title="Memnomnom family">Memnomnom family</a>".
+- A **family** of creatures is a variety and all its morphs. For example, <a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom</a>, <a href="Miaownolith" class="wikilink" title="Miaownolith">Miaownolith</a> and <a href="Pyraminx" class="wikilink" title="Pyraminx">Pyraminx</a> are all varieties in the "<a href="Memnomnom" class="wikilink" title="Memnomnom">Memnomnom family</a>".
 
 ## The origin of tuxemon
 

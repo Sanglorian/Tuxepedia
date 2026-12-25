@@ -9,7 +9,7 @@ wiki_title: Bonding
 
 **Bonding** measures how fond a monster is of its owner. It ranges between 0 and 100.
 
-A monster gains 1 bond for every 1,000 <a href="Steps" class="wikilink" title="Steps">Steps</a> taken, and loses 10 bond every time it faints in battle.
+A monster gains 1 bond for every 1,000 Steps taken, and loses 10 bond every time it faints in battle.
 
 A newly-captured or traded monster has a Bond of 25.
 

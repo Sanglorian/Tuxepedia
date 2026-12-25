@@ -3,7 +3,7 @@ title: Step Healing
 for_techniques: true
 ---
 
-`step_healing x, y, z` Heal based on the number of <a href="Steps" class="wikilink" title="Steps">Steps</a> that the user has taken. *(No such examples yet.)*
+`step_healing x, y, z` Heal based on the number of Steps that the user has taken. *(No such examples yet.)*
 
 ## In the game's code
 

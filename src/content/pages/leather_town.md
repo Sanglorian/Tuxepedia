@@ -243,7 +243,7 @@ The south-east is an outdoor Cafe.
 
 - Wow! One day I'm going to be a trainer just like you!
 
-<a href="TV" class="wikilink" title="TV">TV</a>
+TV
 
 - A little green mon is lifting a ship out of a swamp.
 

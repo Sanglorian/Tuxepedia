@@ -152,7 +152,7 @@ Tech counter:
 
 ### House 1
 
-<a href="TV" class="wikilink" title="TV">TV</a>
+TV
 
 - It's the latest reality show: people and their tuxemon complete challenges on a remote island.
 

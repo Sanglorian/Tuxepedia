@@ -3,7 +3,7 @@ title: Step Damage
 for_techniques: true
 ---
 
-`step_damage x, y, z` Do damage based on the number of <a href="Steps" class="wikilink" title="Steps">Steps</a> that the user has taken. *(No such examples yet.)*
+`step_damage x, y, z` Do damage based on the number of Steps that the user has taken. *(No such examples yet.)*
 
 ## In the game's code
 
