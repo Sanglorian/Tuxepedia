@@ -18,7 +18,7 @@ Each rod has its own configuration that defines:
 
 When a fishing attempt begins, the game gathers all monsters that match the filters defined for the selected item.
 
-Filters can be by: <a href="Morphing" class="wikilink" title="Morphing">Morphing</a> Stage, <a href="Body_Shape" class="wikilink" title="Body Shape">Body Shape</a>, <a href="Type" class="wikilink" title="Type">Type</a> and <a href="Tag" class="wikilink" title="Tag">Tag</a>. They can be weighted (for example, the Fishing Rod selects a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> 70% of the time and a <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> 30% of the time.
+Filters can be by: <a href="Morphing" class="wikilink" title="Morphing">Morphing</a> Stage, <a href="Body_Shape" class="wikilink" title="Body Shape">Body Shape</a>, <a href="Type" class="wikilink" title="Type">Type</a> and <a href="Tags" class="wikilink" title="Tags">Tag</a>. They can be weighted (for example, the Fishing Rod selects a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> 70% of the time and a <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> 30% of the time.
 
 ## Example Entry
 

@@ -10,7 +10,7 @@ wiki_title: Qiangong2's plot
 
 [Details on the forum](https://forum.tuxemon.org/thread.php?id=239).
 
-Takes place in the <a href="Fondent_region" class="wikilink" title="Fondent region">Fondent region</a>, where <a href="Omnichannel" class="wikilink" title="Omnichannel">Omnichannel</a> has total control (the <a href="Cathedral" class="wikilink" title="Cathedral">Cathedral</a>'s Pillars don't exist).
+Takes place in the <a href="Fondent_region" class="wikilink" title="Fondent region">Fondent region</a>, where <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel</a> has total control (the <a href="Cathedral" class="wikilink" title="Cathedral">Cathedral</a>'s Pillars don't exist).
 
 ## Omnichannel
 

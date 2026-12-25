@@ -1,7 +1,7 @@
 ---
 title: Psychic Puppets
 txmn_id: 278
-blurb: They begin taking control of others as puppets or creating psychic spirits and using them to attack, then join the fray themselves.
+blurb: Taking control of others as puppets or creating psychic spirits and using them to attack.
 completed:
 - Complete
 category:

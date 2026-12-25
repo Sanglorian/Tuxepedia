@@ -15,7 +15,7 @@ game_maps:
 - spyder_mansion_top
 ---
 
-A mansion that <a href="Team_Bazaar" class="wikilink" title="Team Bazaar">Team Bazaar</a> is using (there's no Team Bazaar presence in <a href="Flower_City" class="wikilink" title="Flower City">Flower City</a>, so if the trainers on this route wear you out, you'll have to pay for healing in Flower City from <a href="Nimrod" class="wikilink" title="Nimrod">Nimrod</a>).
+A mansion that <a href="Team_Bazaar" class="wikilink" title="Team Bazaar">Team Bazaar</a> is using (there's no Team Bazaar presence in <a href="Flower_City" class="wikilink" title="Flower City">Flower City</a>, so if the trainers on this route wear you out, you'll have to pay for healing in Flower City from <a href="Nimrod_HQ" class="wikilink" title="Nimrod HQ">Nimrod</a>).
 
 This mansion, built by the wealthy Old Man Jenkins, has been abandoned for years, but it is said to still hold secrets. Legend has it that Jenkins made his fortune in some unknown venture before losing it all, leading to the mansion's decline
 

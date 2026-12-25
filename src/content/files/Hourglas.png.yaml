@@ -2,9 +2,11 @@ file: /files/Hourglas.png
 illustrates:
   monsters:
   - sundail
+  - andglass
+  - anolog
 kinds:
 - Art
-status: main
+status: alternative
 credits:
 - MobocraticEgoist
 license: CC-BY-SA-3.0

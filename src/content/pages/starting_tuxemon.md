@@ -20,7 +20,7 @@ In the <a href="The_Spyder_in_the_Cathedral#Introduction" class="wikilink" title
 
 These all <a href="morph" class="wikilink" title="morph">morph</a> through <a href="Badges" class="wikilink" title="Badges">Badges</a>, making them more versatile but also more expensive.
 
-The player character does not have a <a href="Gold_Pass" class="wikilink" title="Gold Pass">Gold Pass</a>, so they don't get their choice from the new releases. They can later purchase these tuxemon from the <a href="Pillars" class="wikilink" title="Pillars">Pillars</a>.
+The player character does not have a <a href="Gold_Pass" class="wikilink" title="Gold Pass">Gold Pass</a>, so they don't get their choice from the new releases. They can later purchase these tuxemon from the <a href="Cathedral#Pillars" class="wikilink" title="Cathedral#Pillars">Pillars</a>.
 
 ### Old releases
 

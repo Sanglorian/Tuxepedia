@@ -37,11 +37,11 @@ game_maps:
 
 - That was a close one! I'm just glad we were able to take down those thieves. You've got a bright future ahead of you, NAME. Don't forget about me when you're a famous tuxemon master, okay?
 
-<a href="Zoolander" class="wikilink" title="Zoolander">Zoolander</a>
+<a href="Shaft_Boss_Zoolander" class="wikilink" title="Shaft Boss Zoolander">Zoolander</a>
 
 - You really are a diamond in the rough, aren't you?
 
-<a href="Donald" class="wikilink" title="Donald">Donald</a>
+<a href="Scoop_Boss_Donald" class="wikilink" title="Scoop Boss Donald">Donald</a>
 
 - "Back again? I should have fed you into the meat grinder back at Scoop HQ."
 

@@ -1,0 +1,17 @@
+file: /files/Anolog blue.png
+illustrates:
+  monsters:
+  - anolog
+kinds:
+- Art
+status: alternative
+based_on:
+- /files/Hourglas.png
+credits:
+- MobocraticEgoist
+license: CC-BY-SA-3.0
+description: Cut from [Hourglas.png](/files/Hourglas.png), with the background removed.
+mime: image/png
+bytes: 1109
+width: 59
+height: 78

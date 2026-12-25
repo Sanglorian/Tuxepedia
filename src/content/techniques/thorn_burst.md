@@ -1,7 +1,7 @@
 ---
 title: Thorn Burst
 txmn_id: 200
-blurb: The user unleashes a rain of thorns, shooting a cloud of sharp, piercing projectiles at the opponent, dealing damage and potentially causing the opponent to become stuck, immobilized by the thorny barrage.
+blurb: A cloud of sharp, piercing projectiles deals damage. The opponent may be immobilized by the thorny barrage.
 category:
 - Ranged
 type_1:

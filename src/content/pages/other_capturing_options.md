@@ -26,7 +26,7 @@ There are a few other ways that capturing could work instead:
 
 - **One shot:** <a href="Neo_Monsters" class="wikilink" title="Neo Monsters">Neo Monsters</a> doesn't have any items in combat. Instead, you can attempt to capture each individual monster only once. This is a great way of creating tension: do I keep lowering their health further but risk knocking them out, or do I go now but have a greater risk of failure?
 - **Test of skill:** In this case, you have to win a test of skill like playing a round of blackjack, or clicking a button at the right time. The more damage you do to the tuxemon/better item you use, the easier the test of skill is.
-- **Separate process:** There could be a separate way of capturing tuxemon that is unrelated to battle. For example, defeated tuxemon could drop eggs in battle that can be hatched (like in <a href="Monster_Sanctuary" class="wikilink" title="Monster Sanctuary">Monster Sanctuary</a>), or there could be a separate location you go to just for catching - no battling required.
+- **Separate process:** There could be a separate way of capturing tuxemon that is unrelated to battle. For example, defeated tuxemon could drop eggs in battle that can be hatched (like in Monster Sanctuary), or there could be a separate location you go to just for catching - no battling required.
 
 ## Blackjack Catch
 

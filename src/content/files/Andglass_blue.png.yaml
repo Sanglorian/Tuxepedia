@@ -1,0 +1,17 @@
+file: /files/Andglass blue.png
+illustrates:
+  monsters:
+  - andglass
+kinds:
+- Art
+status: alternative
+based_on:
+- /files/Hourglas.png
+credits:
+- MobocraticEgoist
+license: CC-BY-SA-3.0
+description: Cut from [Hourglas.png](/files/Hourglas.png), with the background removed.
+mime: image/png
+bytes: 942
+width: 51
+height: 72

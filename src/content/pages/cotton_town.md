@@ -48,7 +48,7 @@ When you first arrive, a <a href="Magician" class="wikilink" title="Magician">Ma
 
 If you try to leave before entering the Cafe, the <a href="Magician" class="wikilink" title="Magician">Magician</a> intercepts you: "Hey, that's not cool! You have to come to my talk at the cafe before you run off!"
 
-If you try to leave after entering the Cafe but before getting <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a> from the Shop, the <a href="Shop_Keeper" class="wikilink" title="Shop Keeper">Shop Keeper</a> intercepts you: "Wait a second! We've got an amazing give away at the Shop! I can't in good conscience let you leave before you pay us a visit"
+If you try to leave after entering the Cafe but before getting <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a> from the Shop, the <a href="Shopkeeper" class="wikilink" title="Shopkeeper">Shop Keeper</a> intercepts you: "Wait a second! We've got an amazing give away at the Shop! I can't in good conscience let you leave before you pay us a visit"
 
 ### Event 3: After the Hospital
 
@@ -170,7 +170,7 @@ Tech counter:
 
 - Some conditions replace one another. Learning how conditions interact is key to becoming a master of tuxemon fighting.
 
-<a href="Catgirl" class="wikilink" title="Catgirl">Catgirl</a>
+<a href="Cat_Girl" class="wikilink" title="Cat Girl">Catgirl</a>
 
 - Have you met the old man in City Park? He's obsessed with breaking records!
 

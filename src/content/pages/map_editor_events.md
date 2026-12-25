@@ -49,8 +49,8 @@ Each action property's values are formatted in the following way separated by sp
 
 <action>` `<parameters>
 
-- **action**: The name of the action to execute. Check the <a href="Action_Reference" class="wikilink" title="Action Reference">Action Reference</a> for a list of available actions.
-- **parameters**: The action's parameters such as tile position, etc.. Check the <a href="Action_Reference" class="wikilink" title="Action Reference">Action Reference</a> for a list of available action parameters.
+- **action**: The name of the action to execute. Check the <a href="Event_Reference_Action" class="wikilink" title="Event Reference Action">Action Reference</a> for a list of available actions.
+- **parameters**: The action's parameters such as tile position, etc.. Check the <a href="Event_Reference_Action" class="wikilink" title="Event Reference Action">Action Reference</a> for a list of available action parameters.
 
 Here are some example event actions:
 

@@ -1,7 +1,7 @@
 ---
 title: Potluck
 txmn_id: 235
-blurb: The user and opponent engage in a mutual exchange of gifts, fostering a brief moment of camaraderie in the midst of battle.
+blurb: A mutual exchange of gifts is a brief moment of camaraderie in the midst of battle.
 completed:
 - Complete
 category:

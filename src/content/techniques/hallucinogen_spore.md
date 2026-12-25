@@ -1,7 +1,7 @@
 ---
 title: Hallucinogen Spore
 txmn_id: 240
-blurb: The user releases a cloud of hallucinogenic spores, disorienting the opponent and altering their perception of reality.
+blurb: A cloud of spores disorients the opponent and alters their perception of reality.
 completed:
 - Complete
 category:

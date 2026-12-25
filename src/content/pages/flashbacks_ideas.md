@@ -10,7 +10,7 @@ wiki_title: Flashbacks Ideas
 This page collects flashback concepts that may be used across different campaigns. All content here should be considered provisional — not yet implemented or officially approved. Approved flashbacks appear on their respective campaign pages.
 
 - <a href="Flashbacks_Spyder" class="wikilink" title="Flashbacks Spyder">Flashbacks Spyder</a>
-- <a href="Flashbacks_Xero" class="wikilink" title="Flashbacks Xero">Flashbacks Xero</a>
+- <a href="Flashbacks_Ideas#Xero" class="wikilink" title="Flashbacks Ideas#Xero">Flashbacks Xero</a>
 
 # Spyder
 

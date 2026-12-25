@@ -1,7 +1,7 @@
 ---
 title: Wiggle
 txmn_id: 210
-blurb: The user shakes their body back and forth, creating a silly, attention-grabbing display that doesn't do any damage but might be entertaining to watch.
+blurb: The user shakes their body back and forth, a silly display that doesn't do any damage but might be entertaining to watch.
 completed:
 - Complete
 category:

@@ -1,7 +1,7 @@
 ---
 title: Suplex
 txmn_id: 184
-blurb: A powerful grappling move that throws the opponent to the ground, inflicting damage and granting the user increased resilience.
+blurb: A powerful grappling move throws the opponent to the ground, putting the user in a dominant position.
 completed:
 - Complete
 category:

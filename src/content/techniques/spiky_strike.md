@@ -1,7 +1,7 @@
 ---
 title: Spiky Strike
 txmn_id: 199
-blurb: The user lashes out with its sharp spines or quills, striking the opponent with a flurry of piercing blows, inflicting pain and damage.
+blurb: The user lashes out with sharp spines or quills, striking the opponent with a flurry of piercing blows.
 completed:
 - Complete
 category:

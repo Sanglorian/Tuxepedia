@@ -139,9 +139,9 @@ Your bed is in your Bedroom. Interact with it to heal all tuxemon to full health
 - *(First time you speak to her)* Good morning sunshine! Rest here any time you like. Why am I saying that? You live here!
 - Hello dear. I should get on with my inventing. Can't you occupy yourself? Back in my day, we could amuse ourselves with anything - a stick, a rock, rubbish we found in bins ...
 - *(After you have a tuxemon)* Oh, you found yourself a tuxemon. Congratulations! Why don't you head over to the next town and explore?
-- *(After you have defeated <a href="Shaft" class="wikilink" title="Shaft">Shaft</a>)* Welcome back! Look at you, growing up so fast.
-- *(After you have reached <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a>)* You know, <a href="Granny_Piper" class="wikilink" title="Granny Piper">Granny Piper</a> next door has opened up her <a href="Daycare_Center" class="wikilink" title="Daycare Center">Daycare Center</a>. Well, not everyone can be an inventor, I guess.
-- *(After you have defeated <a href="Omnichannel" class="wikilink" title="Omnichannel">Omnichannel</a>)* Congratulations! You took down the corporations! Of course, now lots of people don't have a job ... but you did the right thing. I think.
+- *(After you have defeated <a href="Cathedral#Shaft" class="wikilink" title="Cathedral#Shaft">Shaft</a>)* Welcome back! Look at you, growing up so fast.
+- *(After you have reached <a href="Timber_Town" class="wikilink" title="Timber Town">Timber Town</a>)* You know, <a href="Granny_Piper" class="wikilink" title="Granny Piper">Granny Piper</a> next door has opened up her <a href="Paper_Town#Daycare_Center" class="wikilink" title="Paper Town#Daycare Center">Daycare Center</a>. Well, not everyone can be an inventor, I guess.
+- *(After you have defeated <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel</a>)* Congratulations! You took down the corporations! Of course, now lots of people don't have a job ... but you did the right thing. I think.
 
 ### Daycare Center
 
@@ -179,7 +179,7 @@ There are pamphlets on the table:
 
 *Opens on <a href="CEO" class="wikilink" title="CEO">CEO</a> sprite*
 
-Hello, I am the <a href="CEO" class="wikilink" title="CEO">CEO</a> of <a href="Omnichannel" class="wikilink" title="Omnichannel">Omnichannel</a>. We run the newspapers, TV channels and radio stations for this region. It is my duty to inform you.
+Hello, I am the <a href="CEO" class="wikilink" title="CEO">CEO</a> of <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel</a>. We run the newspapers, TV channels and radio stations for this region. It is my duty to inform you.
 
 *<a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> appears*
 

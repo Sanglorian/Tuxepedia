@@ -134,7 +134,7 @@ then:
 - You know, I'm just fascinated by fossils. You know - <a href="Shammer" class="wikilink" title="Shammer">Shammer</a>, <a href="Rhincus" class="wikilink" title="Rhincus">Rhincus</a>, that kind of thing. Do you have a fossil tuxemon? Y/N
 - You do? Want to trade it for a <a href="Propellercat" class="wikilink" title="Propellercat">Propellercat</a>? Y/N
 
-''(If Shammer is traded, fulfils <a href="achievement" class="wikilink" title="achievement">achievement</a> "giving a dog tuxemon to a Cat Girl"
+''(If Shammer is traded, fulfils <a href="Achievements" class="wikilink" title="Achievements">achievement</a> "giving a dog tuxemon to a Cat Girl"
 
 ### Private Garden
 

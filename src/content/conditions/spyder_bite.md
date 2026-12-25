@@ -16,7 +16,7 @@ This is the tuxemon disease in the draft plot of <a href="The_Spyder_in_the_Cath
 
 ## Prevalence
 
-- The tuxemon of Enforcers and Bosses are immune to Spyder Bite (this is not announced by the game, but it just does not infect them). This is because Spyder Bite is an invention of <a href="Scoop" class="wikilink" title="Scoop">Scoop</a>, and as part of their plan they immunised whoever is in on it.
+- The tuxemon of Enforcers and Bosses are immune to Spyder Bite (this is not announced by the game, but it just does not infect them). This is because Spyder Bite is an invention of <a href="Scoop_HQ" class="wikilink" title="Scoop HQ">Scoop</a>, and as part of their plan they immunised whoever is in on it.
 
 ## Dialogue
 

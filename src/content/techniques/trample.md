@@ -1,7 +1,7 @@
 ---
 title: Trample
 txmn_id: 219
-blurb: The user charges at the opponent with a powerful shoulder tackle, knocking them to the ground and then quickly moving away, leaving the target stuck in place.
+blurb: The user charges at the opponent with a powerful shoulder tackle, knocking them to the ground.
 completed:
 - Complete
 category:

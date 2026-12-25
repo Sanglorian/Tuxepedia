@@ -9,7 +9,7 @@ wiki_title: Combat Order
 
 [Original issue](https://github.com/Tuxemon/Tuxemon/issues/128), [Discussion thread](https://forum.tuxemon.org/thread.php?id=135), [Discussion thread 2](https://forum.tuxemon.org/thread.php?pid=1936#p1936), [Tuxemon Github Wiki article](https://github.com/Tuxemon/Tuxemon/wiki/Combat-State-Overview).
 
-Combat actions are sorted by category (healing, swapping, attacking, etc) and monster <a href="Speed" class="wikilink" title="Speed">Speed</a>.
+Combat actions are sorted by category (healing, swapping, attacking, etc) and monster <a href="Stats" class="wikilink" title="Stats">Speed</a>.
 
 To ensure that multiplayer is compatible, rules can't be things like "Protagonist goes first".
 
@@ -59,7 +59,7 @@ Other options would be:
 - Items could have their own Speed (benneti: you could have a fast quick injection or a slower full recovery drug)
 - Instead of having different turns for retreating, switching, items and techniques, every action could have its own Speed/Speed modifier. A very fast tuxemon could then get its technique off before an item is used, while a very slow one couldn't (for example).
 
-*Trainer stats (bitcraft, tamashihoshi and others):* A trainer Speed stat would determine or modify action order, especially for item use. See <a href="Trainer_Stats" class="wikilink" title="Trainer Stats">Trainer Stats</a> for general proposals for trainer stats.
+*Trainer stats (bitcraft, tamashihoshi and others):* A trainer Speed stat would determine or modify action order, especially for item use. See Trainer Stats for general proposals for trainer stats.
 
 - Instead of making a fixed "first this then that" order, we could go for something more flexible... For example retreat attempts: 20 + speed modify (trainer/2 + tuxemon) -\> some value; tuxemon switch: 30 + speed modify (trainer) -\> some value; item use: 40 + speed modify (trainer + tuxemon/2) -\> some value
 - A very fast person could use a technique before you can heal your tuxemon. probably even before you can retreat (gotta go fast)....

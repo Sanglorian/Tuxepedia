@@ -40,7 +40,7 @@ sources:
 - Levaine
 - Sanglorian
 source_explanation: Original design by Sanglorian and DevilDman. Sprites by Levaine. Back sprite by Sanglorian. Face sprites tweaked by Sanglorian.
-evolves_from: nudiflot
+evolves_from: nudiflot_male
 name_origin: '*nudibranch* + *kill*'
 spyder_campaign: Found in the wild in Sea Route C. Used by a trainer in Sea Route C. Fished with the Neptune or Poseidon.
 techniques:

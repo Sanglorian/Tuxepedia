@@ -4,7 +4,7 @@ category: Body Shape
 wiki_title: Category:Body Shape
 ---
 
-**Body Shape**, also known as **Body Type**, is the general form of a tuxemon <a href="species" class="wikilink" title="species">species</a>. It affects that species' <a href="Stats" class="wikilink" title="Stats">Stats</a>.
+**Body Shape**, also known as **Body Type**, is the general form of a tuxemon <a href="Species_Name" class="wikilink" title="Species Name">species</a>. It affects that species' <a href="Stats" class="wikilink" title="Stats">Stats</a>.
 
 ## Damage multipliers, body shape vs body shape
 

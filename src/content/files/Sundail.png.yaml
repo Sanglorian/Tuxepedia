@@ -1,0 +1,17 @@
+file: /files/Sundail.png
+illustrates:
+  monsters:
+  - sundail
+kinds:
+- Art
+status: main
+based_on:
+- /files/Hourglas.png
+credits:
+- MobocraticEgoist
+license: CC-BY-SA-3.0
+description: Cut from [Hourglas.png](/files/Hourglas.png), with the background removed.
+mime: image/png
+bytes: 793
+width: 72
+height: 41

@@ -15,7 +15,7 @@ wiki_title: Related Projects
 
 GPL 3.0 license
 
-Uses a lot of <a href="Open_Game_Art" class="wikilink" title="Open Game Art">Open Game Art</a> assets. However, the monster art is proprietary.
+Uses a lot of Open Game Art assets. However, the monster art is proprietary.
 
 - [Github](https://github.com/trdillon/ravar)
 
@@ -23,7 +23,7 @@ Uses a lot of <a href="Open_Game_Art" class="wikilink" title="Open Game Art">Ope
 
 By <a href="isaiah658" class="wikilink" title="isaiah658">isaiah658</a>.
 
-A <a href="Minetest" class="wikilink" title="Minetest">Minetest</a> mod that adds monsters and battling. Sounds and textures are under CC0, the code is under MIT License.
+A Minetest mod that adds monsters and battling. Sounds and textures are under CC0, the code is under MIT License.
 
 - [OGA](https://opengameart.org/content/isaiah658s-pixel-pack-2), [More than 50 monsters](https://opengameart.org/content/50-monsters-pack-2d), [3D versions](https://opengameart.org/content/50-monsters-pack-3d)
 - [Git](https://notabug.org/isaiah658/zoonami)

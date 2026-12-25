@@ -20,7 +20,7 @@ Before submitting your artwork, be sure to read over the Tuxemon Design Guide fo
 - <a href="Creating_Technique_Animations" class="wikilink" title="Creating Technique Animations">Creating Technique Animations</a>
 - <a href="Creating_Graphic_Borders" class="wikilink" title="Creating Graphic Borders">Creating Graphic Borders</a>
 
-All artwork assets contributed should adhere to the <a href="Graphic_Sizes" class="wikilink" title="Graphic Sizes">Graphic Sizes</a>. All graphical assets are all located under the \`resources/\` directory in the project.
+All artwork assets contributed should adhere to the <a href="Graphics_Sizes" class="wikilink" title="Graphics Sizes">Graphic Sizes</a>. All graphical assets are all located under the \`resources/\` directory in the project.
 
 ## Submitting your art
 

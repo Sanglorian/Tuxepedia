@@ -1,7 +1,7 @@
 ---
 title: Magnetic Body
 txmn_id: 237
-blurb: A powerful magnetic field is generated, sending metal objects flying wildly across the battlefield and disrupting the opponent's movements.
+blurb: Metal objects fly across the battlefield, pinning down friend and foe alike.
 completed:
 - Complete
 category:

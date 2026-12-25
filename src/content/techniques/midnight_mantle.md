@@ -1,7 +1,7 @@
 ---
 title: Midnight Mantle
 txmn_id: 55
-blurb: The user shrouds itself in a cloak of darkness, striking out with shadowy tendrils that inflict damage and disorient the opponent.
+blurb: Inexorable shadow falls on the opponent.
 completed:
 - Complete
 category:

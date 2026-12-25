@@ -1,7 +1,7 @@
 ---
 title: Starfall
 txmn_id: 56
-blurb: A shower of celestial bodies descends upon the opponent, inflicting damage and stripping them of blessings.
+blurb: A shower of celestial bodies damages and drains the opponent while focusing the user.
 completed:
 - Complete
 category:

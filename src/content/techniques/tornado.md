@@ -1,7 +1,7 @@
 ---
 title: Tornado
 txmn_id: 194
-blurb: The user summons a swirling vortex of air, unleashing a devastating tornado that lifts the opponent off the ground and deals damage.
+blurb: A swirling vortex of air lifts the opponent off the ground and may deposit them anywhere.
 completed:
 - Complete
 category:

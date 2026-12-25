@@ -1,7 +1,7 @@
 ---
 title: Vorpal
 txmn_id: 155
-blurb: The user unleashes a devastating, precision strike that inflicts severe damage and fills the opponent with a burning desire for revenge.
+blurb: A devastating strike that fills the opponent with a burning desire for revenge.
 completed:
 - Complete
 category:

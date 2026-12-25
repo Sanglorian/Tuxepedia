@@ -1,7 +1,7 @@
 ---
 title: Sockpuppet
 txmn_id: 258
-blurb: The user whips out a quirky sock puppet that mimics its movements, confusing the foe and shielding the user from tricks and status moves for several turns.
+blurb: A quirky sock puppet mimics the user's movements, confusing the foe and shielding the user from tricks.
 completed:
 - Complete
 category:

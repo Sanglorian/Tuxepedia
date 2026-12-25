@@ -1,7 +1,7 @@
 ---
 title: Levitate
 txmn_id: 82
-blurb: Combatants float into the air, giving them a vantage point but leaving both struggling to connect with their hand-to-hand attacks.
+blurb: Combatants float into the air, giving them a vantage point but making hand-to-hand attacks difficult.
 completed:
 - Complete
 category:

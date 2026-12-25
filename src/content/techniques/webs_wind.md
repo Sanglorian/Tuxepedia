@@ -1,7 +1,7 @@
 ---
 title: Webs Wind
 txmn_id: 157
-blurb: The user creates a swirling vortex of sticky webs that ensnare the opponent, dealing multiple hits and slowing their movement.
+blurb: A swirling vortex of sticky webs that deals multiple hits and ensnares the target.
 completed:
 - Complete
 category:

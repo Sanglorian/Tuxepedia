@@ -1,7 +1,7 @@
 ---
 title: Buzz
 txmn_id: 197
-blurb: The user generates a close-ranged blast of electromagnetic energy from its body, striking the opponent with a burst of electric force, dealing damage.
+blurb: A close-ranged blast of electromagnetic energy strikes the opponent.
 completed:
 - Complete
 category:

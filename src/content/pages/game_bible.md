@@ -95,7 +95,7 @@ Posting any contributions (explicitly described as such) to this game on this we
 ## Maps
 
 - <a href="Creating_Maps" class="wikilink" title="Tutorial: Creating your own maps">Tutorial: Creating your own maps</a>
-- <a href="Creating_Map_Events" class="wikilink" title="Event Handling">Event Handling</a>
+- <a href="Creating_Custom_Events" class="wikilink" title="Creating Custom Events">Event Handling</a>
 
 ## Tuxemon
 
@@ -230,7 +230,7 @@ We currently have complete sprites for over a hundred creatures, including all t
 
 Creatures of a particular variety have a number of things in common:
 
-- <a href="Species_Stats" class="wikilink" title="Species Stats">Species Stats</a>
+- <a href="Stats" class="wikilink" title="Stats">Species Stats</a>
 - <a href="Type" class="wikilink" title="Type">Type</a> or Types
 - <a href="Body_Type" class="wikilink" title="Body Type">Body Type</a>
 - <a href="ID_Number" class="wikilink" title="ID Number">ID Number</a>
@@ -245,7 +245,7 @@ Creatures of a particular variety have a number of things in common:
 
 An individual tuxemon's <a href="Stats" class="wikilink" title="stats">stats</a> are calculated in a formula that accounts for four factors:
 
-- <a href="Species_Stat" class="wikilink" title="Species Stat">Species Stat</a>: The universal stat for that species, based on its <a href="Body_Type" class="wikilink" title="Body Type">Body Type</a>, <a href="Sub-Element" class="wikilink" title="Sub-Element">Sub-Element</a> and <a href="Life_Stage" class="wikilink" title="Life Stage">Life Stage</a>.
+- <a href="Stats" class="wikilink" title="Stats">Species Stat</a>: The universal stat for that species, based on its <a href="Body_Type" class="wikilink" title="Body Type">Body Type</a>, <a href="Sub-Element" class="wikilink" title="Sub-Element">Sub-Element</a> and <a href="Life_Stage" class="wikilink" title="Life Stage">Life Stage</a>.
 - <a href="Taste" class="wikilink" title="Taste">Taste</a>: One of ten tastes that increase or decrease stats by 10%.
 - <a href="Level" class="wikilink" title="Level">Level</a>: Which level the tuxemon is.
 
@@ -315,13 +315,13 @@ These would not be able to be caught (so they don't need back or face sprites), 
 
 *Main article:* <a href="Combat_Order" class="wikilink" title="Combat Order">Combat Order</a>
 
-Combat actions are sorted by category (healing, swapping, attacking, etc) and monster <a href="Speed" class="wikilink" title="Speed">Speed</a>.
+Combat actions are sorted by category (healing, swapping, attacking, etc) and monster <a href="Stats" class="wikilink" title="Stats">Speed</a>.
 
 To ensure that multiplayer is compatible, rules can't be things like "Protagonist goes first".
 
 ## Dual Duels
 
-A couple of places in the story anticipate that double battles will exist. On <a href="Route_5" class="wikilink" title="Route 5">Route 5</a> the <a href="Little_Heirs" class="wikilink" title="Little Heirs">Little Heirs</a> and the <a href="Dynamic_Dynasts" class="wikilink" title="Dynamic Dynasts">Dynamic Dynasts</a> represent two trainers each, and at <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel HQ</a> it's expected that you'll team up with your <a href="Rivals" class="wikilink" title="Rivals">Rivals</a> to fight a series of double battles. <a href=":Category:Duo" class="wikilink" title=":Category:Duo">:Category:Duo</a> is the category for sprites for double battles.
+A couple of places in the story anticipate that double battles will exist. On <a href="Route_5" class="wikilink" title="Route 5">Route 5</a> the <a href="Little_Heirs" class="wikilink" title="Little Heirs">Little Heirs</a> and the <a href="Dynamic_Dynasts" class="wikilink" title="Dynamic Dynasts">Dynamic Dynasts</a> represent two trainers each, and at <a href="Omnichannel_HQ" class="wikilink" title="Omnichannel HQ">Omnichannel HQ</a> it's expected that you'll team up with your <a href="Rival_Billie" class="wikilink" title="Rival Billie">Rivals</a> to fight a series of double battles. <a href=":Category:Duo" class="wikilink" title=":Category:Duo">:Category:Duo</a> is the category for sprites for double battles.
 
 # People
 

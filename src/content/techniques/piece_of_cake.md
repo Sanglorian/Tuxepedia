@@ -1,7 +1,7 @@
 ---
 title: Piece of Cake
 txmn_id: 228
-blurb: The user enters a state of effortless ease, healing their wounds and restoring their vitality as everything becomes as simple as enjoying a delicious cake.
+blurb: A restorative snack heals the user and puts them in a state where everything feels effortless.
 completed:
 - Complete
 category:
