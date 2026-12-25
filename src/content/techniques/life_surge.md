@@ -21,7 +21,7 @@ effects:
   - own_monster
 - type: healing
   parameters:
-  - own_monster
+  - enemy_monster
 target:
   enemy_monster: true
   enemy_team: false
