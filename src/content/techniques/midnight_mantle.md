@@ -16,7 +16,6 @@ speed: Very Fast
 accuracy: 0.8
 power: 1.25
 effects:
-- type: damage
 - type: splash
   parameters:
   - '8'
