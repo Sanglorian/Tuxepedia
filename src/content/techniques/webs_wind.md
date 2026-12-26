@@ -18,13 +18,13 @@ speed: Normal
 accuracy: 0.9
 power: 0.5
 effects:
+- type: multiattack
+  parameters:
+  - '5'
 - type: give
   parameters:
   - slow
   - enemy_monster
-- type: multiattack
-  parameters:
-  - '5'
 target:
   enemy_monster: true
   enemy_team: false

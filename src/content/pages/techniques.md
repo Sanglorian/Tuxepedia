@@ -76,6 +76,22 @@ An attack targeting both enemies in a double battle has its damage reduced to 75
 
 <x-ask query="effects"></x-ask>
 
+### Order of effects
+
+A technique's effects happen one after another, in the order they are listed in the technique file.
+
+In practice, we aim for all techniques to follow this order:
+
+1.  Removing or moving conditions, swapping or sharing HP, changing the technique's type, and disappearing or reappearing
+2.  Doing damage
+3.  Changing stats and recharge
+4.  Giving conditions
+5.  Healing
+6.  Changing a tuxemon's type
+7.  Leaving the battle
+
+Conditions come before healing. <a href="Festering" class="wikilink" title="Festering">Festering</a> blocks healing, but if a technique gives a positive condition and then heals, it will clear Festering and therefore allow the monster to heal. 
+
 # Related links
 
 - <a href="Other_technique_ideas" class="wikilink" title="Other technique ideas">Other technique ideas</a>

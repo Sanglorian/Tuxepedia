@@ -16,13 +16,13 @@ speed: Extremely Slow
 accuracy: 0.8
 power: 2.25
 effects:
+- type: splash
+  parameters:
+  - '8'
 - type: give
   parameters:
   - exhausted
   - enemy_monster
-- type: splash
-  parameters:
-  - '8'
 target:
   enemy_monster: true
   enemy_team: false

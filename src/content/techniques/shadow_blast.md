@@ -16,11 +16,11 @@ speed: Very Fast
 accuracy: 0.95
 power: 2.8
 effects:
+- type: damage
 - type: prop_healing
   parameters:
   - own_monster
   - '0.2'
-- type: damage
 target:
   enemy_monster: true
   enemy_team: false

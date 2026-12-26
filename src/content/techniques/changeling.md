@@ -13,14 +13,14 @@ family:
 speed: Normal
 accuracy: 1.0
 effects:
-- type: switch
-  parameters:
-  - own_monster
-  - cosmic
 - type: give
   parameters:
   - recover
   - own_monster
+- type: switch
+  parameters:
+  - own_monster
+  - cosmic
 target:
   enemy_monster: false
   enemy_team: false

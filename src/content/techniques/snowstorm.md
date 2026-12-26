@@ -18,13 +18,13 @@ speed: Normal
 accuracy: 0.6
 power: 3
 effects:
+- type: splash
+  parameters:
+  - '8'
 - type: give
   parameters:
   - exhausted
   - enemy_monster
-- type: splash
-  parameters:
-  - '8'
 target:
   enemy_monster: true
   enemy_team: false

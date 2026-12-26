@@ -16,13 +16,13 @@ speed: Normal
 accuracy: 0.8
 power: 2
 effects:
+- type: splash
+  parameters:
+  - '8'
 - type: give
   parameters:
   - recover
   - own_monster
-- type: splash
-  parameters:
-  - '8'
 target:
   enemy_monster: true
   enemy_team: false

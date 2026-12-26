@@ -15,13 +15,13 @@ family:
 speed: Extremely Slow
 accuracy: 1.0
 effects:
+- type: sacrifice
+  parameters:
+  - '1'
 - type: give
   parameters:
   - prickly
   - enemy_monster
-- type: sacrifice
-  parameters:
-  - '1'
 target:
   enemy_monster: true
   enemy_team: false

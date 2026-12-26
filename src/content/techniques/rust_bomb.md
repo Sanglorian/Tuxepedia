@@ -16,13 +16,13 @@ speed: Normal
 accuracy: 0.6
 power: 2.25
 effects:
+- type: splash
+  parameters:
+  - '8'
 - type: give
   parameters:
   - poison
   - enemy_monster
-- type: splash
-  parameters:
-  - '8'
 target:
   enemy_monster: true
   enemy_team: false
