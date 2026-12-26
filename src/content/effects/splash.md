@@ -3,7 +3,7 @@ title: Splash
 for_techniques: true
 ---
 
-`splash x` If the attack misses, do damage divided by x (usually 8, but 2 for <a href="Midnight_Mantle" class="wikilink" title="Midnight Mantle">Midnight Mantle</a>). <a href="Surf" class="wikilink" title="Surf">Surf</a> is such an example.
+`splash x` If the attack misses, do damage divided by x (always 8 in the conditions implemented so far). <a href="Surf" class="wikilink" title="Surf">Surf</a> is such an example.
 
 ## In the game's code
 

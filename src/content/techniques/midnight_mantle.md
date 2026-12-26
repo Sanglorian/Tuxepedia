@@ -19,7 +19,7 @@ effects:
 - type: damage
 - type: splash
   parameters:
-  - '2'
+  - '8'
 target:
   enemy_monster: true
   enemy_team: false
