@@ -39,14 +39,14 @@ First appearance: <a href="Nudimind" class="wikilink" title="Nudimind">Nudimind<
 
 <a href="Swimmer" class="wikilink" title="Swimmer">Swimmer</a> River
 
-- Manosting was wrapped around me ... I couldn't swim ... My last hope ... The <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Device</a> I stashed in my swimming costume!
+- Manosting was wrapped around me ... I couldn't swim ... My last hope ... The <a href="Tuxeball" class="wikilink" title="Tuxeball">Tuxeball</a> I stashed in my swimming costume!
 - <a href="Manosting" class="wikilink" title="Manosting">Manosting</a> level 24
 - Suffice to say, it worked!
 
 <a href="Beachgoer" class="wikilink" title="Beachgoer">Beachgoer</a> Wade
 
 - I'm the world-record holder for holding your breath! Hold onto your hats ...
-- <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20, <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20, <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20, <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20, <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20, <a href="Fishbot" class="wikilink" title="Fishbot">Fishbot</a> level 20
+- <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 20
 - \*splutter\*
 
 <a href="Swimmer" class="wikilink" title="Swimmer">Swimmer</a> Gil

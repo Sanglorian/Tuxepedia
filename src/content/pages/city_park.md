@@ -26,8 +26,8 @@ game_maps:
 
 ## Items
 
-- a\. <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Device</a>
-- b\. <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Device</a>
+- a\. <a href="Tuxeball" class="wikilink" title="Tuxeball">Tuxeball</a>
+- b\. <a href="Tuxeball" class="wikilink" title="Tuxeball">Tuxeball</a>
 - c\. <a href="Restoration" class="wikilink" title="Restoration">Restoration</a>
 - d\. <a href="Potion" class="wikilink" title="Potion">Potion</a>
 - e\. <a href="Potion" class="wikilink" title="Potion">Potion</a>
