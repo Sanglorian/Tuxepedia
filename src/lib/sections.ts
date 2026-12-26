@@ -33,6 +33,7 @@ export const SECTIONS: Section[] = [
       { key: 'properties', title: 'Properties', links: [
         { title: 'Elements', href: '/types/' },
         { title: 'Body shapes', href: '/body-shapes/' },
+        { title: 'Balance reports', href: '/balance/' },
         { title: 'Tastes', href: '/tastes/' },
         { title: 'Flairs', href: '/flairs/' },
         { title: 'Capturing', href: '/pages/capturing/' },

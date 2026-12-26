@@ -64,7 +64,8 @@ Other tools:
 - `tools/type_report.py`, `tools/double_type_report.py`, `tools/shape_report.py`: balance reports in
   Markdown for the types' damage chart, every pairing of two types, and the body shapes' multipliers
   (`npm run report:types` / `report:dual-types` / `report:shapes`; add `-- --matrix` to the first for
-  the full table). Every build adds them to its summary on GitHub.
+  the full table). The site's Balance reports page (`/balance/`, `src/pages/balance.astro`) runs them at
+  build time, so building the site needs `python3`; every build on GitHub also adds them to its summary.
 
 ## Old addresses
 

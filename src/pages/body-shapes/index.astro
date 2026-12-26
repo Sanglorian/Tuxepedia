@@ -1,7 +1,7 @@
 ---
 import ListCategoryText from '../../components/ListCategoryText.astro';
 import SimpleList from '../../components/SimpleList.astro';
-import { sorted, bodyShapeUrl, slugify, allMonsters, filesWhere } from '../../lib/wiki';
+import { sorted, bodyShapeUrl, slugify, allMonsters, filesWhere, url } from '../../lib/wiki';
 const [bs, ms] = await Promise.all([sorted('body_shapes'), allMonsters()]);
 const n = (v?: number | null) => (v == null ? '' : String(v));
 const overland = new Map(await Promise.all(bs.map(async (b) => [b.id, (await filesWhere(b.id, ['Overland Sprite', '16px']))[0]?.src] as const)));
@@ -18,5 +18,6 @@ const overland = new Map(await Promise.all(bs.map(async (b) => [b.id, (await fil
     ],
   }))}>
   <ListCategoryText slot="before" category="Body Shape" upTo="Damage multipliers, body shape vs body shape" />
+  <p slot="before">How the multipliers compare between shapes: <a href={url('/balance/#body-shapes')}>Balance reports</a>.</p>
   <ListCategoryText category="Body Shape" from="Damage multipliers, body shape vs body shape" />
 </SimpleList>

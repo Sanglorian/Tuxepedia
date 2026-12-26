@@ -1,0 +1,83 @@
+---
+// Balance reports: tools/type_report.py, double_type_report.py and shape_report.py, run at build
+// time on the Elements and Body shapes pages, so the reports always match what the site shows.
+// The same scripts print Markdown on the command line (npm run report:types and so on).
+import { execFileSync } from 'node:child_process';
+import { join } from 'node:path';
+import { Marked } from 'marked';
+import Base from '../layouts/Base.astro';
+import { sorted, typeUrl, bodyShapeUrl, url } from '../lib/wiki';
+
+const [types, shapes] = await Promise.all([sorted('types'), sorted('body_shapes')]);
+const typeIds = new Set(types.map((t) => t.id));
+const shapeIds = new Set(shapes.map((s) => s.id));
+
+const marked = new Marked({ gfm: true });
+
+// Python is needed to build this page (the build on GitHub has it). Without it, `npm run dev`
+// shows a note here rather than stopping, but a production build fails, so the live page is
+// never published empty.
+function run(script: string, args: string[] = []): string | null {
+  try {
+    return execFileSync('python3', [join(process.cwd(), 'tools', script), ...args], { encoding: 'utf8' });
+  } catch (e) {
+    if (import.meta.env.PROD) throw new Error(`Balance reports: tools/${script} failed: ${(e as Error).message}`);
+    console.warn(`[balance] tools/${script} failed; is python3 installed?`);
+    return null;
+  }
+}
+
+// The report's own "# Title" becomes this page's section heading; its "##" headings sit under it.
+// Bold element or body shape names ("fire", "Fire", "fire/water") link to their pages.
+function render(markdown: string, ids: Set<string>, href: (id: string) => string): string {
+  const body = markdown.replace(/^# .*\n+/, '').replace(/^(#+) /gm, '#$1 ');
+  const linkName = (name: string) => (ids.has(name.toLowerCase()) ? `<a href="${href(name.toLowerCase())}">${name}</a>` : name);
+  return (marked.parse(body) as string)
+    .replace(/<strong>([A-Za-z]+(?:\/[A-Za-z]+)?)<\/strong>/g, (all, names: string) => {
+      const parts = names.split('/');
+      return parts.every((p) => ids.has(p.toLowerCase())) ? `<strong>${parts.map(linkName).join('/')}</strong>` : all;
+    })
+    .replace(/<table>/g, '<div class="scroll"><table class="balance-table">')
+    .replace(/<\/table>/g, '</table></div>');
+}
+
+const reports = [
+  { id: 'elements', title: 'Elements', md: run('type_report.py', ['--matrix']), ids: typeIds, href: typeUrl,
+    about: 'How each element does in attack and defence against every other element in the damage chart.' },
+  { id: 'dual-elements', title: 'Pairs of elements', md: run('double_type_report.py'), ids: typeIds, href: typeUrl,
+    about: 'Every pairing of two elements: how much damage a monster with both takes and deals.' },
+  { id: 'body-shapes', title: 'Body shapes', md: run('shape_report.py'), ids: shapeIds, href: bodyShapeUrl,
+    about: 'How the body shapes’ stat multipliers compare.' },
+];
+---
+<Base title="Balance reports" description="Balance reports for Tuxemon's elements and body shapes, worked out from the damage chart and stat multipliers.">
+  <h1>Balance reports</h1>
+  <p>
+    These reports are worked out from the <a href={url('/types/')}>Elements</a> pages’ damage chart
+    (“does more damage against” counts as 2×, “does less damage against” as 0.5×, anything else as 1×)
+    and the <a href={url('/body-shapes/')}>Body shapes</a> pages’ multipliers, each time the site is built.
+    Correct those pages and the reports follow. Elements with no damage chart yet are left out.
+  </p>
+  <nav class="balance-toc" aria-label="Reports">
+    <ul>{reports.map((r) => <li><a href={`#${r.id}`}>{r.title}</a></li>)}</ul>
+  </nav>
+  {reports.map((r) => (
+    <section class="balance">
+      <h2 id={r.id}>{r.title}</h2>
+      <p class="muted">{r.about}</p>
+      {r.md == null
+        ? <p class="muted">Not available: building this report needs Python 3 (<code>python3</code>).</p>
+        : <Fragment set:html={render(r.md, r.ids, r.href)} />}
+    </section>
+  ))}
+  <p class="muted">
+    The same reports print as Markdown on the command line: <code>npm run report:types</code>,
+    <code>report:dual-types</code> and <code>report:shapes</code>. The scripts are in <code>tools/</code>.
+  </p>
+</Base>
+<style>
+  .balance-toc ul { display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; padding:0; list-style:none; }
+  .balance :global(.balance-table) { width:auto; font-size:.9rem; }
+  .balance :global(.balance-table td), .balance :global(.balance-table th) { white-space:nowrap; }
+  .balance :global(li) { margin:.15rem 0; }
+</style>

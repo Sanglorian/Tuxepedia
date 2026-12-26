@@ -2,7 +2,7 @@
 import ListCategoryText from '../../components/ListCategoryText.astro';
 import { elementBadges } from '../../lib/elements';
 import SimpleList from '../../components/SimpleList.astro';
-import { sorted, sprite, typeUrl } from '../../lib/wiki';
+import { sorted, sprite, typeUrl, url } from '../../lib/wiki';
 const ts = await sorted('types');
 ---
 <SimpleList title="Types" columns={['Type', 'Icon', 'Present in', 'More damage against (13)', 'Less damage against (13)']}
@@ -17,4 +17,5 @@ const ts = await sorted('types');
     ],
   }))}>
   <ListCategoryText slot="before" category="Type" />
+  <p slot="before">How the damage chart balances out, element by element and in pairs: <a href={url('/balance/#elements')}>Balance reports</a>.</p>
 </SimpleList>
