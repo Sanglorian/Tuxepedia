@@ -21,9 +21,9 @@ A tuxemon can also learn techniques through other ways, most notably by having a
 
 ### Accuracy and Potency
 
-Accuracy (0 to 100): Accuracy is the chance of the technique succeeding.
+Accuracy (0 to 100%): Accuracy is the chance of the technique succeeding.
 
-Potency (0 to 100; only for techniques with a User or Target Condition, or both): Potency is the chance of the conditions being applied.
+Potency (0 to 100%; only for techniques that apply conditions or change stats): Potency is the chance of the conditions or stat changes being applied.
 
 User Condition: The condition that the user receives (if Potency is successful)
 
@@ -58,7 +58,13 @@ Multiply damage by the technique's Power.
 
 A damaging technique does damage based on the below formula:
 
-`   (User Melee or Ranged/Target Armor or Dodge OR 1 if Reliable) * (7 + User Level) * Technique Power * Weakness or Resistance Multiplier`
+`   (User Melee or Ranged/Target Armor or Dodge OR 1 if Reliable) * (7 + User Level) * Technique Power * Weakness or Resistance Multiplier`
+
+The Weakness or Resistance Multiplier is never lower than 0.25 or higher than 4.
+
+A healing technique restores HP based on the below formula:
+
+`   7 + (Level of the healed monster * Healing Power)`
 
 ### Targeting
 

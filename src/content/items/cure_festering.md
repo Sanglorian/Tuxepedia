@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: Rinse out the wound and you'll be right.
 spyder_campaign: Given randomly by Eliane in Candy Town
 immunity_to_status:

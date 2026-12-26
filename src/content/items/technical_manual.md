@@ -159,6 +159,17 @@ variants:
     - tags
     - bird
     operator: is
+- technique: salamander
+  sprite: Fire
+  place: dragons_cave
+  obtain: Found on ground
+  cost: 2500
+  conditions:
+  - type: base
+    parameters:
+    - tags
+    - amphibian:flame:toxic
+    operator: is
 - technique: surf
   sprite: Water
   cost: 2500

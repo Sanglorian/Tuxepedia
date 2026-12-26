@@ -25,30 +25,14 @@ Has some thoughts that haven't been reproduced here yet.
 
 ## Current implementation
 
-Morphing occurs immediately for a monster when activated from a terminal.
+Whether a monster can morph is checked:
+* When it levels up
+* When it has walked far enough (if it morphs by steps)
+* When an item is used on it. 
 
-### Proposed procedures
+If a monster levels up in battle, the morph happens after the battle. In all cases, the player has the option to cancel the morph.
 
-#### After battle
-
-`   At the end of each battle the player wins, check each of the player’s monsters that increased in level during that battle.`  
-`   If one of them has a morph-option specified that is “triggered by: level”, check the “trigger” for that morph option.`  
-`   If the number in the trigger is less than or equal to the monster’s level, check any further conditions.`  
-`   If those conditions are also met, play the animation.`  
-`   If the player presses “cancel” at any point during the animation, end this process and check the next eligible monster, if any. The current monster does not morph.`  
-`   Otherwise, delete the monster and replace it with the monster listed as “destination” under the morph-option. The new monster has the same position in the party, experience point total and custom name (if any) as the old monster.`  
-`   Check the next eligible monster, if any.`
-
-#### When an item is used
-
-`   If an item from the Morph Items category is used on a monster, check if that monster has a morph-option specified that is "triggered by: item".`  
-`   -- If it doesn't, show the dialogue: "It doesn't seem to respond."`  
-`   If it is triggered by item, check if the "trigger" for that morph option is the item's name.`  
-`   -- If it doesn't, show the dialogue: "It doesn't seem to respond to that item."`  
-`   If the item does match the trigger, check any further conditions.`  
-`   If those conditions are also met, play the animation.`  
-`   If the player presses “cancel” at any point during the animation, end this process and check the next eligible monster, if any. The current monster does not morph.`  
-`   Otherwise, delete the monster and replace it with the monster listed as “destination” under the morph-option. The new monster has the same position in the party, experience point total and custom name (if any) as the old monster.`
+A monster that morphs keeps its level, experience points, tastes, IVs, Training Points, bond, techniques, held item and custom name (if any).
 
 ### Leveling up
 
@@ -60,10 +44,10 @@ In this model, a tuxemon changes Life Stage when some special condition is met. 
 
 - Tuxemon of different genders may morph into different tuxemon, or only one gender may morph. For example, <a href="Aerodin" class="wikilink" title="Aerodin">Aerodin</a> morph from level 24 - into <a href="Aerostag" class="wikilink" title="Aerostag">Aerostag</a> if male and <a href="Aerodeer" class="wikilink" title="Aerodeer">Aerodeer</a> if female.
 - Tuxemon may morph when levelling up, but only if a tuxemon of a particular <a href="Type" class="wikilink" title="Type">Type</a> is in the same party. For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> requires a Wood type to be in their team to morph into <a href="Viviphyta" class="wikilink" title="Viviphyta">Viviphyta</a>.
-- Tuxemon may morph when levelling up, but into a different tuxemon depending on their <a href="Stats" class="wikilink" title="Stats">Stats</a>. For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> evolves into <a href="Sumchon" class="wikilink" title="Sumchon">Sumchon</a> if its <a href="Stats" class="wikilink" title="Stats">Speed</a> Stat is higher than its <a href="Stats" class="wikilink" title="Stats">Dodge</a> Stat, and into <a href="Bugnin" class="wikilink" title="Bugnin">Bugnin</a> if the opposite is true, and into <a href="Dynastor" class="wikilink" title="Dynastor">Dynastor</a> if they are tied. This kind of morphing requires <a href="Stats#Experiences" class="wikilink" title="Stat increases from Experiences">Stat increases from Experiences</a> to be implemented, which is not currently the case.
-- <a href="Fuzzlet" class="wikilink" title="Fuzzlet">Fuzzlet</a> was intended by its creator to morph into <a href="Fuzzina" class="wikilink" title="Fuzzina">Fuzzina</a> when it became happy enough, but happiness is not a part of the Tuxemon mechanics.
+- Tuxemon may morph when levelling up, but into a different tuxemon depending on their <a href="Stats" class="wikilink" title="Stats">Stats</a>. For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> evolves into <a href="Sumchon" class="wikilink" title="Sumchon">Sumchon</a> if its <a href="Stats" class="wikilink" title="Stats">Speed</a> Stat is higher than its <a href="Stats" class="wikilink" title="Stats">Dodge</a> Stat, and into <a href="Bugnin" class="wikilink" title="Bugnin">Bugnin</a> if the opposite is true, and into <a href="Dynastor" class="wikilink" title="Dynastor">Dynastor</a> if they are tied.
+- <a href="Fuzzlet" class="wikilink" title="Fuzzlet">Fuzzlet</a> morphs into <a href="Fuzzina" class="wikilink" title="Fuzzina">Fuzzina</a> when its <a href="Bonding" class="wikilink" title="Bonding">bond</a> is 80 or more.
 - Tuxemon may morph when leveling up in a particular location.
-- Tuxemon may morph when leveling up if they know a particular technique.
+- Tuxemon may morph when leveling up if a monster in the party knows a particular technique.
 
 <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a>'s gimmick is that its morphs are all conditional. It morphs into <a href="Vivitron" class="wikilink" title="Vivitron">Vivitron</a> at level 26, which does not sound conditional, except that it morphs into <a href="Vivisource" class="wikilink" title="Vivisource">Vivisource</a> or <a href="Viviteel" class="wikilink" title="Viviteel">Viviteel</a> (depending on gender) at level 24, meaning that it would only morph into Vivitron if it is deliberately stopped from morphing at level 24.
 
@@ -83,7 +67,7 @@ Eventually the protagonist gets access to <a href="Booster_Tech" class="wikilink
 
 ## Evolution methods
 
-Evolution methods and how you can recognize them in the JSON file.
+Evolution methods and how you can recognize them in the YAML file.
 
 ### **standard**
 
@@ -104,8 +88,10 @@ This is the second most common method. Monsters that evolve by this method often
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
-`       "item": "item_slug"`  
+`       "item": {"item_slug": 1.0}`  
 `   }`
+
+If one monster has several different morph options, all from the same item, then weight is used to specify what the odds are of one morph over another. For example, <a href="Booster_Tech" class="wikilink" title="Booster Tech">Booster Tech</a> turns <a href="Botbot" class="wikilink" title="Botbot">Botbot</a> into one of five forms. Since all are weight 1.0, there is a 20% chance of each.
 
 ### **gender**
 
@@ -138,8 +124,8 @@ For example, <a href="Cackleen" class="wikilink" title="Cackleen">Cackleen</a> m
 `   {`  
 `       "monster_slug": "monster_slug",`  
 `       "variables": [`  
-`           {"daytime": "false"},`  
-`           {"season": "summer"}`  
+`           {"key": "daytime", "value": "false"},`  
+`           {"key": "season", "value": "summer"}`  
 `       ]`  
 `   }`
 
@@ -151,7 +137,7 @@ For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> m
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
-`       "stats": "speed:greater_than:dodge"`  
+`       "stats": {"stat_type": "speed", "comparison": "greater_than", "target_stat": "dodge"}`  
 `   }`
 
 ### **tech**
@@ -180,23 +166,28 @@ For example, <a href="Chenipode" class="wikilink" title="Chenipode">Chenipode</a
 
 Evolves only if the bond value comparison is met.
 
-For example, <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a> morphs into <a href="Delfeco" class="wikilink" title="Delfeco">Delfeco</a> at maximum bond of 100. <a href="Sheye" class="wikilink" title="Sheye">Sheye</a> morphs into <a href="Shrab" class="wikilink" title="Shrab">Shrab</a> when bond exceeds 40.
+For example, <a href="Dollfin" class="wikilink" title="Dollfin">Dollfin</a> morphs into <a href="Delfeco" class="wikilink" title="Delfeco">Delfeco</a> at maximum bond of 100. <a href="Sheye" class="wikilink" title="Sheye">Sheye</a> morphs into <a href="Shrab" class="wikilink" title="Shrab">Shrab</a> when bond is 40 or more.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
-`       "bond": "equals:100"`  
+`       "bond": {"comparison": "equals", "value": 100}`  
 `   }`
 
 ### **party**
 
-Evolves only if certain monsters are present in the party.
+Evolves only if the party meets certain conditions, such as having certain monsters or types in it.
 
 For example, <a href="Duggot" class="wikilink" title="Duggot">Duggot</a> morphs into <a href="Breem" class="wikilink" title="Breem">Breem</a> when <a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> is in the party. <a href="Weedsea" class="wikilink" title="Weedsea">Weedsea</a> morphs into <a href="Weedlantis" class="wikilink" title="Weedlantis">Weedlantis</a> if <a href="Shrab" class="wikilink" title="Shrab">Shrab</a> or <a href="Lesmagu" class="wikilink" title="Lesmagu">Lesmagu</a> are in the party.
 
 `   {`  
-`       "monster_slug": "monster_slug1",`  
-`       "party": ["monster_slug2", "monster_slug3", "monster_slug4"]`  
+`       "monster_slug": "monster_slug1",`  
+`       "party_conditions": {`  
+`           "monster_slugs": {"monster_slug2": 1},`  
+`           "monster_types": {"wood": 1}`  
+`       }`  
 `   }`
+
+The numbers are how many are needed. The other options are `alignment`, `genders`, `party_size`, `party_level` (the party's average level) and `party_stages`.
 
 ### **taste_cold**
 
@@ -206,7 +197,7 @@ No examples yet.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
-`       "taste_cold": "mild"`  
+`       "tastes": {"cold": "mild"}`  
 `   }`
 
 ### **taste_warm**
@@ -217,7 +208,7 @@ Evolves only if it has a specific warm taste preference.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
-`       "taste_warm": "peppy"`  
+`       "tastes": {"warm": "peppy"}`  
 `   }`
 
 ### **moves**
@@ -233,18 +224,40 @@ No examples yet.
 
 ### **element**
 
-Evolves only if the monster matches a specific elemental type.
+Evolves only if the monster matches a specific elemental type (for example, because its type was changed by a technique like <a href="Chameleon" class="wikilink" title="Chameleon">Chameleon</a>).
 
-For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Viviphyta" class="wikilink" title="Viviphyta">Viviphyta</a> if it ever gains the Wood <a href="Type" class="wikilink" title="Type">Type</a> (for example, by use of the <a href="Chameleon" class="wikilink" title="Chameleon">Chameleon</a> technique).
+No examples yet.
 
 `   {`  
-`       "monster_slug": "monster_slug",`  
-`       "element": "fire"`  
+`       "monster_slug": "monster_slug",`  
+`       "element": "fire"`  
+`   }`
+
+### **held_item**
+
+Evolves only if the monster is holding a specific item.
+
+No examples yet.
+
+`   {`  
+`       "monster_slug": "monster_slug",`  
+`       "held_item": "item_slug"`  
+`   }`
+
+### **probability**
+
+Evolves only some of the time, when any other conditions are met.
+
+No examples yet.
+
+`   {`  
+`       "monster_slug": "monster_slug",`  
+`       "probability": 0.5`  
 `   }`
 
 ### **acquisition**
 
-Evolves only if the monster was obtained in a specific way (e.g. **caught**, **bred**, **gifted**, **traded**).
+Evolves only if the monster was obtained in a specific way (e.g. **captured**, **bred**, **gifted**, **traded**).
 
 No examples yet.
 

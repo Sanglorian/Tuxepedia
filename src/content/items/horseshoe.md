@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: On the wrong foot? Put a horseshoe on it!
 immunity_to_status:
 - all

@@ -567,6 +567,20 @@ is current_state <state>
 - `eg`: "is current_state CombatState"
 - `eg`: "is current_state CombatState:DialogState"
 
+### DaycareSizeCondition
+
+Check how many of the character's monsters are in the daycare.
+
+**Usage** <code>
+
+is daycare_size <character>,<operator>,<value>
+
+</code> **Parameters**
+
+- `character`: Either "player" or npc slug name (e.g. "npc_maple").
+- `operator`: Numeric comparison operator. Accepted values are "less_than", "less_or_equal", "greater_than", "greater_or_equal", "equals" and "not_equals".
+- `value`: The value to compare the number of monsters with.
+
 ### EnvironmentIsCondition
 
 Check that the currently active environment slug corresponds to the expected value.
@@ -668,18 +682,6 @@ is has_monster <character>,<monster>
 
 - `character`: Either "player" or npc slug name (e.g. "npc_maple").
 - `monster`: Monster slug name (e.g. "rockitten").
-
-### HasPartyBreederCondition
-
-Check to see if the character has a male and female monsters not basic (first evolution stage) in the party.
-
-**Usage** <code>
-
-is has_party_breeder <character>
-
-</code> **Parameters**
-
-- `character`: Either "player" or npc slug name (e.g. "npc_maple").
 
 ### HasTechCondition
 

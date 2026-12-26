@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: Never lose your marbles again!
 consumable: true
 immunity_to_status:

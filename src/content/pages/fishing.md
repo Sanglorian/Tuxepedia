@@ -25,9 +25,9 @@ Filters can be by: <a href="Morphing" class="wikilink" title="Morphing">Morphing
 ``` yaml
 fishing_rod:
   trigger: 0.6
-  lower_bound: 5
-  upper_bound: 15
+  level_bounds: [5, 15]
   exp_req_mod: 2.0
+  failure_dialog: fishing_rod_failure
   stages:
     - basic
   shapes:
@@ -45,9 +45,11 @@ fishing_rod:
 
 The **trigger** field means only 60% of casts actually result in an encounter.
 
-The **lower_bound** and **upper_bound** limits ensure the monster's level will be between levels 5 and 15.
+The **level_bounds** limits ensure the monster's level will be between levels 5 and 15.
 
 **exp_req_mod** means the monster will, if defeated, give double XP.
+
+**failure_dialog** is the message shown when nothing is caught.
 
 **shape_weights** makes Polliwogs more common than Piscine ones.
 
@@ -69,7 +71,7 @@ It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> 
 
 ### Neptune
 
-It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> or a <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> Tuxemon in the <a href="Basic" class="wikilink" title="Basic">Basic</a> or <a href="Stage1" class="wikilink" title="Stage1">Stage1</a> evolution stage in a level range (15, 25).
+It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> or a <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> Tuxemon in the <a href="Basic" class="wikilink" title="Basic">Basic</a> or <a href="Stage1" class="wikilink" title="Stage1">Stage1</a> evolution stage in a level range (10, 25).
 
 **Can catch:**
 
@@ -77,8 +79,8 @@ It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a> 
 
 ### Poseidon
 
-It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a>, <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> or a <a href="Leviathan" class="wikilink" title="Leviathan">Leviathan</a> Tuxemon in the <a href="Standalone" class="wikilink" title="Standalone">Standalone</a>, <a href="Stage1" class="wikilink" title="Stage1">Stage1</a> or <a href="Stage2" class="wikilink" title="Stage2">Stage2</a> evolution stage in a level range (25, 35).
+It'll catch a <a href="Polliwog" class="wikilink" title="Polliwog">Polliwog</a>, <a href="Piscine" class="wikilink" title="Piscine">Piscine</a> or a <a href="Leviathan" class="wikilink" title="Leviathan">Leviathan</a> Tuxemon in the <a href="Stage1" class="wikilink" title="Stage1">Stage1</a> or <a href="Stage2" class="wikilink" title="Stage2">Stage2</a> evolution stage in a level range (15, 40).
 
 **Can catch:**
 
-<x-ask query="monsters" body_shape="Polliwog,Piscine,Leviathan" stage="Standalone,Stage1,Stage2"></x-ask>
+<x-ask query="monsters" body_shape="Polliwog,Piscine,Leviathan" stage="Stage1,Stage2"></x-ask>

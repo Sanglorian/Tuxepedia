@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: Confused? Roll the die and do whatever it says!
 effects:
 - type: die

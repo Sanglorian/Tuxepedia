@@ -7,26 +7,25 @@ contributors:
 wiki_title: Combat AI
 ---
 
-Combat monster AI is a work in progress right now. Any thoughtful suggestions are welcome. Currently, the only implemented and useful AI simply does actions randomly. Once you implement AI for your monster, the AI class will be used in combat without any further changes needed.
+In battle, wild monsters and other trainers choose their actions with a scoring system.
 
-## Developing your own AI
+## How a technique is chosen
 
-- Develop an AI class that follows the AI api
-- Change a monster to use the AI: edit the json
-- Edit core.components.ai to recognize the new one
+Every available technique is scored against the opponents it could target, accounting for power, accuracy and type effectiveness. The settings also control how random the choice is: whether the best-scoring technique is always picked, or only picked more often.
 
-## Develop AI Class
+## Trainers
 
-AI.make_decison should just return a tuple of a monster's technique and the target of the action.
+Trainers will use items based on their monsters' HP and conditions.
 
-<https://github.com/Tuxemon/Tuxemon/blob/development/tuxemon/core/components/ai.py>
+There are also overrides, for example a trainer can be instructed to use a set technique on turn 1 or when HP is low. 
 
-## Change monster AI
+## Changing the AI
 
-Open the json file for the monster from tuxemon/resources/db/monster and change the "ai" value to the class name of the AI class that you want the monster to use.
+Settings are in the `mods` folder:
 
-## Edit the monster class
+- `ai_techniques.yaml`: how techniques are scored. There can be separate settings for a trainer or a wild species.
+- `ai_opponent.yaml`: how opponents are scored.
+- `ai_items.yaml`: when trainers use each item.
+- `ai_trainers.yaml`: set tactics for particular trainers.
 
-This step may change in the future. Currently, you will need to add an elif statement to test the ai value in the json you just edited. Just follow the other statements to add your AI Class.
-
-<https://github.com/Tuxemon/Tuxemon/blob/development/tuxemon/core/components/monster.py#L220-L226>
+The code is in <https://github.com/Tuxemon/Tuxemon/tree/development/tuxemon/ai>.

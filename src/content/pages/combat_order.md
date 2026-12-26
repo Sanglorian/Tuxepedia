@@ -13,6 +13,18 @@ Combat actions are sorted by category (healing, swapping, attacking, etc) and mo
 
 To ensure that multiplayer is compatible, rules can't be things like "Protagonist goes first".
 
+### Order
+
+1.  Healing items
+2.  Other items, including <a href="Capture_Devices" class="wikilink" title="Capture Devices">Capture Devices</a>
+3.  Running away from battle and switching tuxemon
+4.  Techniques, from the fastest tuxemon to the slowest (see <a href="Stats#Speed" class="wikilink" title="Stats#Speed">Speed</a>)
+5.  End-of-round conditions, such as <a href="Poisoned" class="wikilink" title="Poisoned">Poisoned</a>
+
+Within steps 1, 2, 3 and 5, the order is random. 
+
+A tuxemon that faints loses its action, and its replacement tuxemon is chosen at the start of the next round. XP is given as soon as an individual opponent monster is defeated.
+
 ### Categories
 
 - Item use

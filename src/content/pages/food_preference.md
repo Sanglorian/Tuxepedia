@@ -5,21 +5,27 @@ section: monsters
 subsection: properties
 contributors:
 - Jaskrendix
+- Sanglorian
 wiki_title: Food Preference
 ---
 
 ## Food Preference Effect
 
-This effect triggers when a trainer feeds a food item to a monster. Each monster has two taste attributes:
-
-- **Warm Taste**: Their preferred flavor type.
-- **Cold Taste**: Their secondary flavor aversion or affinity.
+This effect triggers when a trainer feeds a food item to a monster. Each monster has two tastes they prefer, one chosen from the six **Warm Tastes** and one from the six **Cool Tastes**. These affect the monster's stats; the Warm Taste improves one stat and the Cold Taste reduces one.
 
 When food is given with specific taste tags, the effect compares those tags to the monster’s tastes and adjusts the bond between them accordingly.
 
+Feeding the right dish creates a strong emotional bond. Feeding the wrong dish… not so much.
+
 ### Taste Matching
 
-The comparison yields one of five outcomes:
+A tuxemon's tastes determine what foods it likes.
+
+All foods are associated with one warm taste and one cold one.
+
+If both tastes match, the tuxemon has a Great preference for the food. If one matches, a Good preference. If no matches, an Average preference.
+
+If the tastes are the opposite (for example, a Peppy and Dry tuxemon eats a Mild and Refined meal), it is a Bad or Terrible preference depending on whether both tastes are opposite, or just one.
 
 | Taste Alignment | Result | Bond Change |
 |----|----|----|
@@ -30,20 +36,6 @@ The comparison yields one of five outcomes:
 | Neither match nor oppose | **Average** | 0 |
 
 Opposite taste relationships are defined by the effect and can be viewed on <a href="#Taste_Food">Taste Food</a>.
-
-Feeding the right dish creates a strong emotional bond. Feeding the wrong dish… not so much.
-
-## Taste Food
-
-### Info
-
-A tuxemon's tastes could determine what foods it likes if we implement food.
-
-All foods are associated with one warm taste and one cold one.
-
-If both tastes match, the tuxemon has a Great preference for the food. If one matches, a Good preference. If no matches, an Average preference.
-
-If the tastes are the opposite (for example, a Peppy and Dry tuxemon eats a Dull and Refined meal), it is a Bad or Terrible preference depending on whether both tastes are opposite, or just one.
 
 ## Dishes (25 combinations)
 

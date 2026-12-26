@@ -211,6 +211,18 @@ afk_threshold <action> <level> \[duration\]
 - `level`: The threshold name (string)
 - `duration`: Required for "add" and "modify" (float, seconds)
 
+### AutosaveAction
+
+Save the game in the autosave slot.
+
+**Usage** <code>
+
+autosave
+
+</code> **Parameters**
+
+None
+
 ### BoundaryMoveAction
 
 Moves the current active boundary by the given delta values.
@@ -261,18 +273,6 @@ boundary_set <boundary_name>\[,shape\]\[,values\]
 - `values`: Optional. A colon-separated string of integers:
 - For "rectangle": x0:x1:y0:y1
 - For "circle": cx:cy:radius
-
-### BreedingAction
-
-Select a monster in the player party filtered by gender and store its id in a variables (breeding_father or breeding_mother)
-
-**Usage** <code>
-
-breeding <gender>
-
-</code> **Parameters**
-
-- `gender`: Gender (male or female).
 
 ### CallEventAction
 
@@ -512,24 +512,20 @@ char_face <character>,<direction>
 
 "player" or a character slug.
 
-### CharFacePlayerAction
+### CharFaceCharAction
 
-Make an NPC face the player when they come within a specified distance.
+Make an NPC face another character when they come within a specified distance.
 
 **Usage** <code>
 
-char_face_player <npc_slug>,<trigger_dist>,<persistent>
+char_face_char <npc_slug>,<target_slug>\[,trigger_dist\]\[,persistent\]
 
 </code> **Parameters**
 
-- `npc_slug`: Slug of the NPC that will face the player.
-- `trigger_dist`: Maximum tile distance at which the NPC will begin
-
-facing the player. Defaults to 3.
-
-- `persistent`: Whether the NPC should continue tracking the player
-
-after the first trigger. Defaults to True.
+- `npc_slug`: Slug of the NPC that will do the turning.
+- `target_slug`: Slug of the character (NPC or player) to look at.
+- `trigger_dist`: Maximum tile distance for the trigger. Defaults to 3.
+- `persistent`: Whether to continue tracking. Defaults to True.
 
 ### CharLookAction
 
@@ -938,6 +934,18 @@ create_npc <npc_slug>,<tile_pos_x>,<tile_pos_y>\[,<behavior>\]
 - `tile_pos_x`: X position to place the NPC on.
 - `tile_pos_y`: Y position to place the NPC on.
 - `behavior`: Behavior of the NPC (e.g. "wander"). Unused for now.
+
+### DaycareAction
+
+Open the daycare menu, where the player can leave monsters and take them back.
+
+**Usage** <code>
+
+daycare <character>
+
+</code> **Parameters**
+
+- `character`: Either "player" or npc slug name (e.g. "npc_maple").
 
 ### DojoMethodAction
 
@@ -2179,6 +2187,20 @@ screen_transition \[trans_time\]\[,rgb\]
 - `eg`: "screen_transition 3"
 - `eg`: "screen_transition 3,255:0:0:50" (red)
 
+### SetAppearanceLayerAction
+
+Change a layered appearance field (outfit, accessory, palette).
+
+**Usage** <code>
+
+set_appearance_layer <character>,<layer>,<value>
+
+</code> **Parameters**
+
+- `character`: Either "player" or npc slug name (e.g. "npc_maple").
+- `layer`: One of: outfit, accessory, palette, combat_sheet.
+- `value`: The sprite filename (without extension) to apply to the layer. Example: jacket_red, hat_blue, palette_dark.
+
 ### SetBattleAction
 
 Appends a new battle to the player's battle history.
@@ -2737,22 +2759,6 @@ monster_info_state <monster_variable>
 </code> **Parameters**
 
 - `monster_variable`: The name of the game variable holding the monster's UUID.
-
-### SpawnMonsterAction
-
-Breed a new monster.
-
-Add a new monster, created by breeding the two given mons (identified by instance_id, stored in a variable) and adds it to the given character's party (identified by slug). The parents must be in either the trainer's party, or a storage box owned by the trainer.
-
-**Usage** <code>
-
-spawn_monster \[npc_slug\]
-
-</code> **Parameters**
-
-- `character`: Either "player" or npc slug name (e.g. "npc_maple").
-
-the one who is going to receive the new born
 
 ### StartBattleAction
 

@@ -14,23 +14,23 @@ Monsters range in level from 1 to 100. The number of experience points (XP) a mo
 
 ## Current Implementation of Experience Points and Levelling
 
-- When an enemy monster is eliminated, all player monsters that dealt any damage to it receive an equal portion of:
+- When an enemy monster is eliminated, all player monsters that dealt any damage to it and have not fainted receive an equal portion of:
 
-` * `**`(Total XP / Enemy Level)`**` — equivalent to `**`Enemy Level²`**
+` * `**`(Total XP / Enemy Level) × Experience Required Modifier`**` — equivalent to `**`Enemy Level² × Experience Required Modifier`**
 
 - A monster levels up when its total XP meets or exceeds:
 
-` * `**`(Current Level × Experience Required Modifier)³`**
+` * `**`Experience Required Modifier × (Next Level)³`**
 
 - The **Experience Required Modifier** affects both levelling and XP rewards:
   - For levelling up, it is applied to the monster gaining experience. This value is currently hard-coded to **1** for all player monsters.
   - For XP rewards, it is applied to the **defeated** monster — not the one gaining XP.
   - Opponent monsters (NPCs and wild encounters) can have custom Experience Required Modifiers defined in their respective JSON files.
   - The XP awarded to participating player monsters is calculated as:
-    - **(Defeated Monster's Level × Defeated Monster's Experience Required Modifier)²**
+    - **Defeated Monster's Level² × Defeated Monster's Experience Required Modifier**
 - Monsters may increase multiple levels at once if enough XP is gained.
 - Monsters do **not** gain XP once they reach the maximum level (100).
-- Levelling up occurs **immediately**; morphing occurs **after the battle** if the player wins.
+- Levelling up occurs **immediately**; morphing occurs **after the battle**.
 
 ## Experience Multipliers
 
@@ -50,8 +50,8 @@ XP gained is adjusted based on the monster's origin:
 
 There are items that affect how XP is distributed:
 
-- **<a href="XP_Transmitter" class="wikilink" title="XP Transmitter">XP Transmitter</a>**: If in the player’s possession, half of the XP goes to participating monsters, and half to non-participating monsters.
-- **<a href="XP_Feeder" class="wikilink" title="XP Feeder">XP Feeder</a>**: Given to a specific monster. Half of the XP goes to participating monsters, and half to the designated monster (which may double-dip if it participated).
+- **<a href="XP_Transmitter" class="wikilink" title="XP Transmitter">XP Transmitter</a>**: If held by any monster in the party that has not fainted, half of the XP goes to participating monsters, and half to non-participating monsters. If every monster participated, XP is not halved before distributing. If one monster holds an XP Transmitter and another an XP Feeder, only the Transmitter works.
+- **<a href="XP_Feeder" class="wikilink" title="XP Feeder">XP Feeder</a>**: Given to a specific monster to hold. Half of the XP goes to that monster, whether or not it participated, and half to (other) participating monsters. If no other monster participated, the holder gets all of the XP.
 
 ## Experience Items
 

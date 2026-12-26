@@ -16,7 +16,7 @@ contributors:
 wiki_title: Confused
 ---
 
-Instead of the technique chosen, the Confused monster uses a random technique (from the ones they have available, other than the one chosen) 50% of the time.
+Instead of the technique chosen, the Confused monster uses a random technique 50% of the time. A technique that itself causes Confused is never chosen randomly.
 
 ## In the game's code
 

@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: Substitute this toy bear for yourself when your life energy is being sapped!
 immunity_to_status:
 - lifeleech

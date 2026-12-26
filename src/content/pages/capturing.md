@@ -22,7 +22,7 @@ Including capturing in combat adds a few features to the game:
 # How It Works
 
 1.  You buy or otherwise acquire a number of <a href="Capture_Device" class="wikilink" title="Capture Device">Capture Devices</a>
-2.  In battle, you weaken the tuxemon by damaging it, and potentially also by giving it a negative <a href="condition" class="wikilink" title="condition">condition</a>
+2.  In battle, you can make a tuxemon easier to capture by damaging it and/or by giving it a negative <a href="condition" class="wikilink" title="condition">condition</a> (which multiplies the catch_check by 1.2)
 3.  Instead of taking another action in a Round like using a technique, you use a Capture Device
 4.  It has a chance of succeeding. If it does, you catch the tuxemon. If it doesn't, then your Turn for the Round is over. You can try again later, however.
 
@@ -69,6 +69,10 @@ Every monster has a [Catch Rate](../catch_rate/) (`catch_rate` in the formula ab
 Every monster also has a [Catch Resistance](../catch_resistance/) range. The shake_check is multiplied by a random number chosen from within the monster's Catch Resistance range. The number is the same for each shake_check.
 
 <x-ask query="catch_resistances"></x-ask>
+
+## Where It Goes
+
+If there is room on the player's team (six slots), the captured monster immediately joins the team. Otherwise it is stored in a "kennel". Each kennel holds 30 monsters, and new ones are created when old kennels overflow.
 
 ## Dialogue
 

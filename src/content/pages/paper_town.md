@@ -156,7 +156,7 @@ There are pamphlets on the table:
 
 #### After Event 2
 
-Tuxemon left at the Daycare Center gain one XP point for every step the protagonist takes. The fee is \$1 per step (1 step = 1 XP = \$1).
+The player can leave tuxemon at the Daycare Center to gain XP or to <a href="Breeding" class="wikilink" title="Breeding">breed</a>.
 
 <a href="Granny_Piper" class="wikilink" title="Granny Piper">Granny Piper</a>:
 

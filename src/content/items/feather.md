@@ -4,8 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- combat
 description: Tickle your assailant and force them to relinquish their grip!
 immunity_to_status:
 - grabbed

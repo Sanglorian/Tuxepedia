@@ -16,7 +16,7 @@ contributors:
 wiki_title: Recovering
 ---
 
-At the end of the round, heal 1/16 maximum HP.
+At the end of the round, heal 1/16 maximum HP. The condition ends when the monster is at full HP.
 
 ## In the game's code
 

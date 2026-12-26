@@ -4,9 +4,6 @@ item_category:
 - Held Item
 target:
 - player
-usable_in:
-- world
-- combat
 description: Pop a few of these and you'll laugh in the face of poison! Delicious and detoxifying all in one bite.
 spyder_campaign: Given randomly by Eliane in Candy Town
 immunity_to_status:

@@ -5,8 +5,6 @@ item_category:
 - No Current Use
 target:
 - player
-usable_in:
-- combat
 description: Trainer doubles their winnings from any monster the holder helped defeat.
 sort: utility
 behaviors:

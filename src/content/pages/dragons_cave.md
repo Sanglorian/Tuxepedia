@@ -57,6 +57,8 @@ First appearance: <a href="Agnite" class="wikilink" title="Agnite">Agnite</a>, <
 
 5\. <a href="Super_Potion" class="wikilink" title="Super Potion">Super Potion</a>
 
+6\. <a href="Technical_Manual" class="wikilink" title="Technical Manual">TM: Salamander</a>
+
 ## Characters
 
 A. <a href="Dragonrider" class="wikilink" title="Dragonrider">Dragonrider</a> Tomas

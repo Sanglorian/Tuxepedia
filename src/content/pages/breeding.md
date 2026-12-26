@@ -7,27 +7,36 @@ contributors:
 wiki_title: Breeding
 ---
 
+## Breeding at the Daycare
+
+Monsters breed when they are left at the <a href="Paper_Town#Daycare_Center" class="wikilink" title="Paper Town#Daycare Center">Daycare Center in Paper Town</a>. A Daycare holds up to two monsters.
+
+- For breeding, one must be male and the other female, and neither can be at the <a href="Basic" class="wikilink" title="Basic">Basic</a> stage. Standalone monsters (those without evolutions) can breed.
+- The offspring is ready after 10,000 steps. There is an alert for the player at 5,000 steps and when the offspring is ready. .
+- A single monster, or a non-breeding pair, gain experience instead: 1 XP for every 4 steps. With every step, the player is charged \$1 per XP point gained, and the monsters stop gaining XP if the player runs out of money.
+
 ## Spawning Process Summary
 
-The `spawn_monster` event action manages the breeding of two "Tuxemons" (monsters) to create a new offspring. This process involves determining the genetic "seed" parent, inheriting tastes with a chance of mutation, and generating a unique name for the new monster.
+The Daycare creates one new offspring from its two parents. This process involves determining the genetic "seed" parent, inheriting tastes with a chance of mutation, and generating a unique name for the new monster.
 
 ---
 
 ### Determining the Genetic Seed Parent (`_determine_seed`)
 
-The `_determine_seed` function decides which of the two parent monsters (mother or father) will contribute its species (slug) as the basis for the offspring. The selection follows a hierarchical set of rules, prioritizing biological fitness:
+The `_determine_seed` function decides which of the two parent monsters (mother or father) will contribute its species (slug) as the basis for the offspring. The offspring is the Basic form of that species. The selection follows a hierarchical set of rules, prioritizing biological fitness:
 
 - **Evolution Stage:** The monster at a higher **evolutionary stage** is preferred. The stages are prioritized as `stage2` \> `stage1` \> `standalone`.
 - **Total Stats:** If evolution stages are the same, the monster with **higher total base stats** (sum of all `StatType` values) is chosen.
 - **Vitality Ratio (HP Ratio):** If total stats are also equal, the monster with a **greater vitality ratio** (current HP divided by max HP) is selected.
 - **Type Effectiveness:** If all the above are equal, the function considers **type effectiveness**. The parent whose types are more effective against the other parent's types is chosen.
+- **Type Resistance:** If that is tied as well, the parent that better resists the other's primary type is chosen.
 - **Random Selection:** If all previous criteria are tied, the seed parent is chosen **randomly** between the mother and the father.
 
 ---
 
 ### Determining the Offspring's Name (`_determine_name`)
 
-The `_determine_name` function generates a new name for the offspring by combining parts of the mother's and father's names. The process aims to create a blended name while avoiding awkward combinations:
+The `_determine_name` function generates a new name for the offspring by combining parts of the parents' names, starting with the seed parent's. The process aims to create a blended name while avoiding awkward combinations:
 
 - **Vowel-Based Combination (Preferred):**
   - If both parent names contain at least one vowel (a, e, i, o, u, y), the function finds the vowel closest to the midpoint of each name.
@@ -40,27 +49,25 @@ The `_determine_name` function generates a new name for the offspring by combini
 
 ---
 
+### Level, Stats and Tastes
+
+- **Level:** The average of the parents' levels, rounded down.
+- **IVs:** For each stat, the higher of the two parents' <a href="Stats#IVs" class="wikilink" title="Stats#IVs">IVs</a>.
+- **Tastes:** The warm and cold taste are each taken from a random parent. Each then has up to a 30% chance to change to a different taste; rarer tastes change less often.
+- **Bond and experience:** Bred monsters start with a <a href="Bonding" class="wikilink" title="Bonding">bond</a> of 40 and gain <a href="Experience" class="wikilink" title="Experience">experience</a> 1.2 times as fast.
+
+---
+
 ### Move Selection
 
-The offspring inherits one move directly from the father:
+The offspring inherits one move from the parent that is not the seed parent:
 
-- A **random move** is selected from the father's current moves.
-- This randomly selected move **replaces one of the child's initial moves** (specifically, at index 0 or 1, chosen randomly).
+- A **random move** is selected from that parent's current moves.
+- This move is **added** to the moves the offspring would normally know at its level.
 
 ## Ideas Spawning Process
 
-### Enhancing Genetic Inheritance & Stats
-
-#### Individual Values (IVs):
-
-- **IVs:** Introduce a system of "inherent potential" for each stat (HP, Attack, Defense, Speed, etc.). These values are primarily determined by the parents' genetic makeup. An offspring's IVs won't be purely random; instead, they'll often emerge as an average of the parents' strengths for each stat, alongside some inherited random elements. Players can also influence this by having parents pass down specific IVs (e.g., 3-5 guaranteed) or by using special items that ensure the inheritance of a particular high IV. This adds a "min-maxing" layer, allowing competitive players to cultivate genetically superior monsters.
-
-Process:
-
-- Get Parent IVs for that Stat: Mother's HP IV (let's say it's 20) and Father's HP IV (let's say it's 25)
-- Calculate a Base Value (Averaging Idea): a simple average: (20+25)/2=22.5 and let's say we round to the nearest: 23
-- Introduce Variability (making it less predictable): an exact average every time would be a bit boring, we want some "genetic drift", we can add a small random deviation to this base value.
-- Random deviation: take the base value (23) and add a random number between -2 and +2.
+### Enhancing Genetic Inheritance
 
 #### Recessive/Dominant Traits & Genetic Mutations:
 
@@ -73,11 +80,11 @@ Process:
 
 #### Egg Moves:
 
-- Instead of just one random move from the father, introduce "Egg Moves." These are specific moves that a monster can only learn if bred from parents who know those moves, even if the child species normally wouldn't learn them naturally. This encourages specific breeding combinations. (working on it)
+- Instead of just one random move from the non-seed parent, introduce "Egg Moves." These are specific moves that a monster can only learn if bred from parents who know those moves, even if the child species normally wouldn't learn them naturally. This encourages specific breeding combinations. (working on it)
 
 #### Move Pool Combining:
 
-- Perhaps the child has a chance to inherit moves from both parents' current move pools, not just the father.
+- Perhaps the child has a chance to inherit moves from both parents' current move pools, not just one.
 - Or, if a parent knows a move that the child could learn by leveling up later, the child might start with it earlier.
 
 ---

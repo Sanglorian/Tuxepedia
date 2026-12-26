@@ -7,6 +7,11 @@ usable_in:
 - world
 description: Sweetroot puffs filled with enchanted cream. Light, airy, and wickedly indulgent.
 consumable: true
+effects:
+- type: food_preference
+  parameters:
+  - refined
+  - sweet
 sort: utility
 behaviors:
   consumable: true
