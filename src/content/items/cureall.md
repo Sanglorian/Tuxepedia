@@ -12,11 +12,11 @@ description: Heals your tuxemon to full health and removes any conditions.
 consumable: true
 spyder_campaign: Found in Cotton Tunnel and Route A (boxes); given after the bee-sting event at Cott's Candy Inn; given randomly by Eliane in Candy Town; sold at Leather, Flower, Timber, and Candy Scoop
 effects:
+- type: restore
 - type: heal
   parameters:
   - '1.0'
   - percentage
-- type: restore
 conditions:
 - type: current_hp
   parameters:
