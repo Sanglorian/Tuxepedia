@@ -32,6 +32,11 @@ jobs:
       - run: npm ci
       - name: Check every file has credit/license metadata
         run: python3 tools/check_files.py
+      - name: Balance reports (types, dual types, body shapes)
+        run: |
+          python3 tools/type_report.py >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/double_type_report.py >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/shape_report.py >> "$GITHUB_STEP_SUMMARY"
       - name: Build
         run: npm run build
         env:

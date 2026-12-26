@@ -61,6 +61,10 @@ Other tools:
   (catch resistance, sex ratio, a condition's duration, an item's element resistances...) onto the monster,
   technique, item and condition pages, and report any field the game has that the wiki doesn't know yet
   (`npm run import:game-fields -- path/to/tuxemon`). Run it whenever the game changes.
+- `tools/type_report.py`, `tools/double_type_report.py`, `tools/shape_report.py`: balance reports in
+  Markdown for the types' damage chart, every pairing of two types, and the body shapes' multipliers
+  (`npm run report:types` / `report:dual-types` / `report:shapes`; add `-- --matrix` to the first for
+  the full table). Every build adds them to its summary on GitHub.
 
 ## Old addresses
 

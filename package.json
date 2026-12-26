@@ -13,7 +13,10 @@
     "import:effects": "python3 tools/import_effects.py",
     "import:game-tables": "python3 tools/import_game_tables.py",
     "import:game-fields": "python3 tools/import_game_fields.py",
-    "import:trainer-variants": "python3 tools/import_trainer_variants.py"
+    "import:trainer-variants": "python3 tools/import_trainer_variants.py",
+    "report:types": "python3 tools/type_report.py",
+    "report:dual-types": "python3 tools/double_type_report.py",
+    "report:shapes": "python3 tools/shape_report.py"
   },
   "dependencies": {
     "@fontsource/fredoka": "^5.3.1",

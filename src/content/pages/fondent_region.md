@@ -36,7 +36,25 @@ see <a href="The_Spyder_in_the_Cathedral" class="wikilink" title="The Spyder in 
 
 ### Xero campaign
 
-see <a href="Qiangong2&#39;s_plot" class="wikilink" title="Qiangong2&#39;s plot">Qiangong2's plot</a>
+Not completed. See <a href="Qiangong2&#39;s_plot" class="wikilink" title="Qiangong2&#39;s plot">Qiangong2's plot</a>, and the [forum thread](https://forum.tuxemon.org/thread.php?id=239).
+
+Maps: <a href="Cotton_Town" class="wikilink" title="Cotton Town">Cotton Town</a> – Route 1a – <a href="Route_1" class="wikilink" title="Route 1">Route 1</a>, which leads on to Taba Town and the Taba Battle Arena.
+
+### Eclipse campaign
+
+Not completed and not playable.
+
+After escaping his past in Fondent, Argon traverses <a href="Route_7" class="wikilink" title="Route 7">Route 7</a>, a desolate path symbolizing his inner conflict and transition. Haunted by mysterious voices, Argon confronts his guilt over the destruction of Chrome Robo while gaining cryptic hints about the <a href="Cathedral" class="wikilink" title="Cathedral">Cathedral</a>'s influence and Project Eclipse.
+
+Maps: <a href="Route_7" class="wikilink" title="Route 7">Route 7</a> → <a href="Crystal_Town" class="wikilink" title="Crystal Town">Crystal Town</a> (<a href="Bank_HQ" class="wikilink" title="Bank HQ">Bank HQ</a>) → <a href="Lion_Mountain" class="wikilink" title="Lion Mountain">Lion Mountain</a> (<a href="Pepper_Park" class="wikilink" title="Pepper Park">Pepper Park</a>) → <a href="Obsidian_Town" class="wikilink" title="Obsidian Town">Obsidian Town</a> → <a href="Blind_Shaft" class="wikilink" title="Blind Shaft">Blind Shaft</a> → <a href="Hydro-Plant" class="wikilink" title="Hydro-Plant">Hydro-Plant</a>
+
+### Water campaign
+
+No notes yet.
+
+### Dragon campaign
+
+An idea: see <a href="Dragon_Campaign" class="wikilink" title="Dragon Campaign">Dragon Campaign</a>
 
 ### Chimaera/Manticore campaign
 
