@@ -13,8 +13,18 @@ Formula:
 
 Money Modifier is set for each monster separately, via the `add_monster` event action.
 
-By default, this amount is paid once for each of the player's monsters that damaged the defeated monster and has not fainted. If two monsters took part, the player wins twice as much.
+How many times this is paid depends on the campaign's money method.
 
-A monster holding a <a href="Good_Penny" class="wikilink" title="Good Penny">Good Penny</a> doubles its own prize money.
+## Money methods
 
-A campaign can use a different rule by setting the game variable `method_money` to `conserved`. The amount is then paid only once, however many monsters took part, and a Good Penny doubles all of it.
+| | Conserved | Participant scaled |
+|----|----|----|
+| **Used by** | <a href="The_Spyder_in_the_Cathedral" class="wikilink" title="The Spyder in the Cathedral">The Spyder in the Cathedral</a> | Any campaign that doesn't choose a method |
+| **Paid** | Once for each monster defeated | Once for each of the player's monsters that damaged the defeated monster |
+| **If two monsters took part** | Normal amount | Twice the normal amount |
+| **If a monster that took part has fainted** | Makes no difference | Not paid for that monster |
+| **<a href="Good_Penny" class="wikilink" title="Good Penny">Good Penny</a> held by a monster that took part** | Doubles the whole amount (a second one has no effect) | Doubles that monster's share only |
+| **<a href="Good_Penny" class="wikilink" title="Good Penny">Good Penny</a> held by the defeated monster** | No effect | Doubles the whole amount |
+| **`method_money` value** | `conserved` | `participant_scaled` |
+
+A campaign chooses its method by setting the game variable `method_money` when it starts. The choice is saved with the game.
