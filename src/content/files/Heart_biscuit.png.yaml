@@ -1,0 +1,22 @@
+file: /files/Heart biscuit.png
+illustrates:
+  items:
+  - heart_biscuit
+kinds:
+- Main Sprite
+sizes:
+- 24px
+status: main
+game_files:
+- gfx/items/heart_biscuit.png
+based_on:
+- /files/Almost Weapons Icons.png
+credits:
+- Fleurman
+license: CC0-1.0
+license_stated: true
+description: 'Cut from [Almost Weapons Icons.png](/files/Almost%20Weapons%20Icons.png). [CC0](https://opengameart.org/content/almost-weapons-icons)'
+mime: image/png
+bytes: 547
+width: 24
+height: 24

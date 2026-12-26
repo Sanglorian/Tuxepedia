@@ -15,4 +15,7 @@ sort: utility
 behaviors:
   consumable: true
   resellable: true
+sources:
+- Fleurman
+source_explanation: Sprite by Fleurman.
 ---
