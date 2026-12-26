@@ -242,11 +242,7 @@ Approaching the Bins for the first time activates Event 1.
 
 Radio:
 
-- Morning: A Pop song is playing. It's called Omni Love: A Journey Through Channels of the Heart
-- Afternoon: A Rock song is playing. It's called Rise to Dominate: The Ultimate Trainer's Anthem
-- Dusk: A Country song is playing. It's called Breaking Chains, Finding Strength: From Fear to Enforcer
-- Dawn: A Metal song is playing. It's called Dragon's Roar: Percussive Fury
-- Night: A Techno song is playing. It's called Bot Revolution: Rise of the Botbots
+- Tuned to <a href="Radio" class="wikilink" title="Radio">Route 101 Rhythms.</a> 
 
 Weights:
 

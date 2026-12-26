@@ -1,5 +1,5 @@
 ---
-title: MRmOswitch
+title: mRmOswitch
 txmn_id: 128
 species: Gremlin
 alternative_names:
@@ -71,5 +71,3 @@ contributors:
 - ShadowApex
 wiki_title: MRmOswitch
 ---
-
-The name is **mRmOswitch**, but the wiki's limitations require a capital letter at the beginning.

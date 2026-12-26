@@ -221,11 +221,7 @@ The south-east is an outdoor Cafe.
 
 <a href="Radio" class="wikilink" title="Radio">Radio</a>
 
-- Morning: An R&B song is playing. It's called Possessuns, Part I
-- Afternoon: An R&B song is playing. It's called Possessuns, Part II
-- Dusk: An Electronic song is playing. It's called Beats Of Botbot
-- Dawn: A Country song is playing. It's called Heavyhearted At Losing My Rockat
-- Night: A song is playing. It's called Fondent Tango
+- Tuned to <a href="Radio" class="wikilink" title="Radio">Route 101 Rhythms.</a> 
 
 <a href="Florist" class="wikilink" title="Florist">Florist</a>
 

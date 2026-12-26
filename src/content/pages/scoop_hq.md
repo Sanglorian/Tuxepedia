@@ -46,7 +46,7 @@ When the protagonist gets into the storeroom, they will have to fight the escape
 B. <a href="Professor" class="wikilink" title="Professor">Professor</a> Lanth
 
 - Look how happy the tuxemon are, living so close to one another!
-- <a href="MRmOswitch" class="wikilink" title="MRmOswitch">MRmOswitch</a> level 35, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 35
+- <a href="mRmOswitch" class="wikilink" title="mRmOswitch">mRmOswitch</a> level 35, <a href="PiCC" class="wikilink" title="PiCC">PiCC</a> level 35
 - Typical activist troublemaker.
 
 C. <a href="Nurse" class="wikilink" title="Nurse">Nurse</a> Paine

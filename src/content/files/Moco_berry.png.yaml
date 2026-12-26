@@ -1,9 +1,14 @@
 file: /files/Moco berry.png
+illustrates:
+  items:
+  - moco_berry
 kinds:
 - Main Sprite
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/moco_berry.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

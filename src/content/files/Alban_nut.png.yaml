@@ -1,9 +1,14 @@
 file: /files/Alban nut.png
+illustrates:
+  items:
+  - alban_nut
 kinds:
 - Main Sprite
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/alban_nut.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

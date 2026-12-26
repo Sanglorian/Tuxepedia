@@ -1,9 +1,14 @@
 file: /files/Mocochinchi.png
+illustrates:
+  items:
+  - mocochinchi
 kinds:
 - Main Sprite
 sizes:
 - 24px
 status: main
+game_files:
+- gfx/items/mocochinchi.png
 credits:
 - Catch Challenger
 license: CC-BY-SA-3.0

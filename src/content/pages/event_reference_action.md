@@ -379,7 +379,7 @@ If omitted, defaults to "background".
 - Background images must be in \`gfx/ui/background/\`.
 - Background dimensions must be 256x144 pixels.
 
-### ChangeBgNpcAction
+### ChangeBgCharAction
 
 Displays an NPC sprite over a background image, using the NPC's base sprite located in \`\`gfx/sprites/player/<slug>.png\`\`.
 
@@ -2285,7 +2285,7 @@ set_char_attribute <character>,<attribute>,<value>
 - `attribute`: Name of the attribute.
 - `value`: Value of the attribute.
 
-### SetPlayerBirthdayAction
+### SetCharBirthdayAction
 
 Open the date picker to set the player's birthday.
 

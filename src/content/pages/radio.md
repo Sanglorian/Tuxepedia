@@ -32,7 +32,9 @@ Two radio sets:
 
 Both are tuned to **Route 101 Rhythms** on **94.7 MHz**, the only broadcasting station in the game so far.
 
-| Stage of day | Hours | Paper Town (rival's bedroom) | Leather Town (House 1) |
+Both play the same broadcasts, which depend on the time of day and whether it is a weekday or the weekend:
+
+| Stage of day | Hours | Weekday | Weekend (Saturday and Sunday) |
 |----|----|----|----|
 | Dawn | 04:00–07:59 | Metal – *Dragon's Roar: Percussive Fury* | Country – *Heavyhearted At Losing My Rockat* |
 | Morning | 08:00–11:59 | Pop – *Omni Love: A Journey Through Channels of the Heart* | R&B – *Possessuns, Part I* |
@@ -43,9 +45,9 @@ Both are tuned to **Route 101 Rhythms** on **94.7 MHz**, the only broadcasting s
 ### Modding
 
 - `radio_map_lists.yaml` specifies which stations can be picked up on which map.
-- `radio_data.yaml` is each station's frequency, its `default` broadcast, and a list of `conditional_broadcasts`. Each conditional broadcast can be limited based on `map_slugs` and game `variables` (such as `stage_of_day`). A conditional broadcast can also `set_variables` once the dialogue closes, allowing for one-off broadcasts.
+- `radio_data.yaml` is each station's frequency, its `default` broadcast, and a list of `conditional_broadcasts`. Each conditional broadcast can be limited based on `map_slugs` and game `variables` (such as `stage_of_day` or `weekday`). Each of these can be a single value or a list, such as `weekday: [saturday, sunday]`. A conditional broadcast can also `set_variables` once the dialogue closes, allowing for one-off broadcasts.
 
-The first conditional broadcast whose conditions all match is the one that plays; if none match, the station falls back to its `default`, and a station with no frequency (like the Scrambled Frequency) can never be reached with the dial.
+The first conditional broadcast whose conditions all match is the one that plays, so the most specific ones should be listed first; if none match, the station falls back to its `default`, and a station with no frequency (like the Scrambled Frequency) can never be reached with the dial.
 
 Place a radio event with `tune_radio` event action:
 

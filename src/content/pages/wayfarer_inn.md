@@ -49,7 +49,7 @@ if yes <a href="Flashbacks_Spyder#Quarantine_Protocol:_The_Tuxemon_Outbreak" cla
 <a href="Beachcomber" class="wikilink" title="Beachcomber">Beachcomber</a> Morton:
 
 - I'm stuck in this room until my tuxemon gets better, so there's nothing to do but battle!
-- <a href="MRmOswitch" class="wikilink" title="MRmOswitch">MRmOswitch</a> level 14
+- <a href="mRmOswitch" class="wikilink" title="mRmOswitch">mRmOswitch</a> level 14
 - Now there's nothing to do!
 
 <a href="Nurse" class="wikilink" title="Nurse">Nurse</a> Jessie:

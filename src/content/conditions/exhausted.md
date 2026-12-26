@@ -2,6 +2,7 @@
 title: Exhausted
 txmn_id: 11
 positive_or_negative: Negative
+response_to_positive_condition: Block
 response_to_negative_condition: Replace
 response_to_technique_use: Remove
 text_when_gained: NAME is exhausted.
