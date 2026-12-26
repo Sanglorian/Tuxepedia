@@ -46,10 +46,25 @@ In this model, a tuxemon changes Life Stage when some special condition is met. 
 - Tuxemon may morph when levelling up, but only if a tuxemon of a particular <a href="Type" class="wikilink" title="Type">Type</a> is in the same party. For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> requires a Wood type to be in their team to morph into <a href="Viviphyta" class="wikilink" title="Viviphyta">Viviphyta</a>.
 - Tuxemon may morph when levelling up, but into a different tuxemon depending on their <a href="Stats" class="wikilink" title="Stats">Stats</a>. For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> evolves into <a href="Sumchon" class="wikilink" title="Sumchon">Sumchon</a> if its <a href="Stats" class="wikilink" title="Stats">Speed</a> Stat is higher than its <a href="Stats" class="wikilink" title="Stats">Dodge</a> Stat, and into <a href="Bugnin" class="wikilink" title="Bugnin">Bugnin</a> if the opposite is true, and into <a href="Dynastor" class="wikilink" title="Dynastor">Dynastor</a> if they are tied.
 - <a href="Fuzzlet" class="wikilink" title="Fuzzlet">Fuzzlet</a> morphs into <a href="Fuzzina" class="wikilink" title="Fuzzina">Fuzzina</a> when its <a href="Bonding" class="wikilink" title="Bonding">bond</a> is 80 or more.
-- Tuxemon may morph when leveling up in a particular location.
-- Tuxemon may morph when leveling up if a monster in the party knows a particular technique.
+- Tuxemon may morph when leveling up inside a building, or only when outside. For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivitrans" class="wikilink" title="Vivitrans">Vivitrans</a> inside a building.
+- Tuxemon may morph when leveling up if they know a particular technique. For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivicinder" class="wikilink" title="Vivicinder">Vivicinder</a> if it knows <a href="Salamander" class="wikilink" title="Salamander">Salamander</a>.
+- Tuxemon may morph when leveling up at a particular time of day, or in a particular season. For example, <a href="Cackleen" class="wikilink" title="Cackleen">Cackleen</a> morphs into <a href="Brumi" class="wikilink" title="Brumi">Brumi</a> at night, and <a href="Chromeye" class="wikilink" title="Chromeye">Chromeye</a> has a different morph for each season.
+- Tuxemon may morph after walking a certain number of steps. For example, <a href="Chenipode" class="wikilink" title="Chenipode">Chenipode</a> morphs into <a href="Exapode" class="wikilink" title="Exapode">Exapode</a> after 2,500 steps.
+- Tuxemon may morph when leveling up if they have a particular taste. For example, <a href="Claymorior" class="wikilink" title="Claymorior">Claymorior</a> morphs into <a href="Regalance" class="wikilink" title="Regalance">Regalance</a> if it has the Hearty taste.
+- Tuxemon may morph when leveling up if a particular tuxemon is in the same party. For example, <a href="Duggot" class="wikilink" title="Duggot">Duggot</a> morphs into <a href="Breem" class="wikilink" title="Breem">Breem</a> if <a href="Tumbleworm" class="wikilink" title="Tumbleworm">Tumbleworm</a> is in the party, and <a href="Weedsea" class="wikilink" title="Weedsea">Weedsea</a> morphs into <a href="Weedlantis" class="wikilink" title="Weedlantis">Weedlantis</a> if <a href="Shrab" class="wikilink" title="Shrab">Shrab</a> or <a href="Lesmagu" class="wikilink" title="Lesmagu">Lesmagu</a> is.
 
 <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a>'s gimmick is that its morphs are all conditional. It morphs into <a href="Vivitron" class="wikilink" title="Vivitron">Vivitron</a> at level 26, which does not sound conditional, except that it morphs into <a href="Vivisource" class="wikilink" title="Vivisource">Vivisource</a> or <a href="Viviteel" class="wikilink" title="Viviteel">Viviteel</a> (depending on gender) at level 24, meaning that it would only morph into Vivitron if it is deliberately stopped from morphing at level 24.
+
+#### Supported but not used yet
+
+The game also supports these conditions, but no tuxemon uses them yet:
+
+- A monster in the party knows a particular technique
+- The tuxemon is holding a particular item
+- The tuxemon was obtained in a particular way, such as being bred or traded
+- The tuxemon itself is currently a particular type
+- Random chance
+- The party is a certain size, has a certain average level, leans towards a certain type, or includes enough monsters of a certain gender or stage
 
 #### Item morphing
 
@@ -144,7 +159,7 @@ For example, <a href="Katacoon" class="wikilink" title="Katacoon">Katacoon</a> m
 
 Evolves only if a party member knows a specific technique.
 
-For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivicinder" class="wikilink" title="Vivicinder">Vivicinder</a> if it knows <a href="Salamander" class="wikilink" title="Salamander">Salamander</a>.
+No examples yet.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
@@ -215,7 +230,7 @@ Evolves only if it has a specific warm taste preference.
 
 Evolves only if certain moves are among the learned ones.
 
-No examples yet.
+For example, <a href="Vivipere" class="wikilink" title="Vivipere">Vivipere</a> morphs into <a href="Vivicinder" class="wikilink" title="Vivicinder">Vivicinder</a> if it knows <a href="Salamander" class="wikilink" title="Salamander">Salamander</a>.
 
 `   {`  
 `       "monster_slug": "monster_slug",`  
