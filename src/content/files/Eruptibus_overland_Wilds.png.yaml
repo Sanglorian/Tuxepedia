@@ -1,0 +1,27 @@
+file: /files/Eruptibus overland Wilds.png
+illustrates:
+  monsters:
+  - eruptibus
+kinds:
+- Wilds Overland Sprite
+status: main
+animation:
+  columns: 4
+  rows: 4
+ai_assisted: true
+based_on:
+- /files/Volcanoturtle-front.png
+credits:
+- Burgersim
+license: CC-BY-SA-4.0
+license_stated: true
+description: |-
+  Follower sprite from [Tuxemon Wilds](https://github.com/Burgersim/tuxemon-wilds/blob/main/for-tuxemon/followers/eruptibus.png). Credit: Burgersim (Tuxemon Wilds), based on Tuxemon's monster designs and their original artists.
+
+  > they were made with AI help. For many monsters, PixelLab (an AI pixel-art tool) first turned the battle sprite into rough views from several sides. Those views were only templates and weren't used themselves. Every sheet was then drawn pixel by pixel as a text "letter picture" (one letter per pixel) by Claude, Anthropic's AI assistant, under Burgersim's direction, and rendered from that.
+
+  *From the [README](https://github.com/Burgersim/tuxemon-wilds/blob/main/for-tuxemon/README.md).*
+mime: image/png
+bytes: 2007
+width: 128
+height: 128

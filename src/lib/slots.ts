@@ -34,6 +34,7 @@ const SLOT_QUERIES: Record<string, string[][]> = {
     ...sized(['Front Sprite', 'Back Sprite'], ['64px', '48px', '56px', '80px']),
     ...sized(['Face Sprite 1', 'Face Sprite 2'], ['24px']),
     ...sized(['Overland Sprite'], ['16px', '32px']),
+    ['Wilds Overland Sprite', 'Main'],
     ...sized(['Menu Sprite 1', 'Menu Sprite 2'], ['32px', '24px', '16px']),
     ['Fusion Blank', '64px', 'Main']],
   techniques: [['Technique Animation', 'Main'], ['Call', 'Main']],
