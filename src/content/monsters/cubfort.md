@@ -1,8 +1,9 @@
 ---
 title: Cubfort
+txmn_id: 437
 species: Comfort
 types:
-- Metal
+- Lightning
 sub_elements:
 - Normal
 completed:
@@ -14,10 +15,17 @@ sexes:
 - Female
 stages:
 - Basic
+terrains:
+- Grassland
+- Mountains
 blurb: Its calming presence helps with healing, and those who sleep beside a Cubfort never have a nightmare.
 height_cm: 50
 weight_kg: 11
 catch_rate: 100
+tags:
+- Universal
+- Love
+- Healing
 fusion_first: Cub
 fusion_second: fort
 sources:
@@ -31,6 +39,27 @@ design_origin: Comforting teddies and ambulances
 evolutions:
 - to: ambearance
   at_level: 36
+techniques:
+- technique: Kiss
+  level: 1
+- technique: Buzz
+  level: 1
+- technique: Nursery Song
+  level: 4
+- technique: Punch
+  level: 7
+- technique: Battery Discharge
+  level: 13
+- technique: Amnesia
+  level: 16
+- technique: Energy Claws
+  level: 19
+- technique: Electric Multibite
+  level: 25
+- technique: Neutralize
+  level: 31
+- technique: Refresh
+  level: 37
 translations:
   de:
     name: Bäruhigung (Bär + Beruhigung)

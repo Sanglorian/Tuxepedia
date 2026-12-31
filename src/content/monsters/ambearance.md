@@ -1,7 +1,10 @@
 ---
 title: Ambearance
+txmn_id: 438
 types:
-- Metal
+- Lightning
+completed:
+- Complete
 body_shape:
 - Brute
 sexes:
@@ -23,6 +26,27 @@ first_url: http://fauxlens.deviantart.com/art/Fauxlens-Fakemon-Sale-I-ALL-SOLD-6
 evolves_from: cubfort
 name_origin: '*ambulance* + *bear*'
 design_origin: Teddies, defibrillators, hospital clowns.
+techniques:
+- technique: Kiss
+  level: 1
+- technique: Buzz
+  level: 1
+- technique: Nursery Song
+  level: 4
+- technique: Punch
+  level: 7
+- technique: Battery Discharge
+  level: 13
+- technique: Amnesia
+  level: 16
+- technique: Energy Claws
+  level: 19
+- technique: Electric Multibite
+  level: 25
+- technique: Neutralize
+  level: 31
+- technique: Refresh
+  level: 37
 translations:
   de:
     name: Defibärlator (Bär + Defibrillator)
